@@ -1,0 +1,38 @@
+﻿# Python
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+
+# Environment
+.env
+.env.local
+
+# IDE
+.vscode/
+.idea/
+
+# Generated datasets
+04_data/**/*.parquet
+04_data/**/*.json
+04_data/**/*.jsonl
+04_data/**/*.csv
+04_data/streaming/checkpoints/
+04_data/streaming/inbox/
+04_data/streaming/metrics/
+
+# Spark
+spark-warehouse/
+metastore_db/
+derby.log
+*.crc
+_SUCCESS
+
+# Logs
+08_logs/
+*.log
+
+# OS
+.DS_Store
+Thumbs.db

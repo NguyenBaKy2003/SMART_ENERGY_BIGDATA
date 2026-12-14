@@ -1,0 +1,49 @@
+project:
+  name: SMART_ENERGY_BIGDATA
+  version: "1.0.0"
+  timezone: Asia/Ho_Chi_Minh
+  storage_timezone: UTC
+  random_seed: 42
+
+simulation:
+  start_date: "2026-10-01"
+  zones: 10
+
+  customer_distribution:
+    RESIDENTIAL: 0.60
+    COMMERCIAL: 0.25
+    INDUSTRIAL: 0.15
+
+profiles:
+  DEV:
+    meters: 20
+    days: 7
+    interval_minutes: 30
+
+  TEST:
+    meters: 200
+    days: 14
+    interval_minutes: 30
+
+  LARGE:
+    meters: 2000
+    days: 60
+    interval_minutes: 30
+
+data_quality:
+  duplicate_rate: 0.01
+  missing_rate: 0.01
+  reset_rate: 0.005
+  spike_rate: 0.005
+  late_rate: 0.02
+
+business_rules:
+  gap_multiplier: 1.5
+  capacity_multiplier: 1.2
+  late_threshold_seconds: 60
+  baseline_days: 7
+  anomaly_zscore: 3.0
+
+streaming:
+  events_per_second: 1000
+  trigger_seconds: 5
