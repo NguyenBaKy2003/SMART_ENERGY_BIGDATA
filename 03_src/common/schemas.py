@@ -83,3 +83,19 @@ ANOMALY_SCHEMA = StructType([
     StructField("type", StringType(), True)
 
 ])
+
+STREAM_READING_SCHEMA = StructType([
+
+    StructField("event_id", LongType(), True),
+
+    StructField("meter_id", StringType(), True),
+
+    StructField("event_time", TimestampType(), True),
+
+    StructField("ingest_time", TimestampType(), True),
+
+    StructField("kwh_total", DoubleType(), True),
+
+    StructField("replay_time", TimestampType(), True)
+
+])

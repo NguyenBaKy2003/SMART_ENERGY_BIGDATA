@@ -1,0 +1,14 @@
+﻿{
+    "Project":  "SMART_ENERGY_BIGDATA",
+    "Version":  "1.0.0",
+    "ExportedAt":  "2026-12-15 21:24:44",
+    "OperatingSystem":  "Microsoft Windows 11 Home Single Language",
+    "Processor":  "12th Gen Intel(R) Core(TM) i5-12500H",
+    "PhysicalCores":  12,
+    "LogicalProcessors":  16,
+    "MemoryGB":  15.71,
+    "Python":  "Python 3.11.9",
+    "JavaHome":  "C:\\Program Files\\Eclipse Adoptium\\jdk-11.0.32.101-hotspot",
+    "HadoopHome":  "C:\\hadoop",
+    "SparkMode":  "Local Mode"
+}

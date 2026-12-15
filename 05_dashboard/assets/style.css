@@ -1,0 +1,59 @@
+.block-container {
+    padding-top: 2rem;
+    padding-bottom: 2rem;
+    max-width: 1600px;
+}
+
+[data-testid="stSidebar"] {
+    background-color: #101B2B;
+    border-right: 1px solid #29384B;
+}
+
+[data-testid="stMetric"] {
+    background-color: #162334;
+    border: 1px solid #29384B;
+    border-radius: 14px;
+    padding: 18px;
+    min-height: 125px;
+}
+
+[data-testid="stMetricValue"] {
+    color: #F1F5F9;
+    font-size: 30px;
+    font-weight: 650;
+}
+
+[data-testid="stMetricLabel"] {
+    color: #9EB0C6;
+}
+
+[data-testid="stDataFrame"] {
+    border-radius: 10px;
+    overflow: hidden;
+}
+
+h1 {
+    font-weight: 750;
+    letter-spacing: -1px;
+}
+
+h2, h3 {
+    color: #E5EDF5;
+}
+
+.energy-brand {
+    font-size: 24px;
+    font-weight: 750;
+    color: #2DD4BF;
+    letter-spacing: 1px;
+}
+
+.energy-subtitle {
+    font-size: 12px;
+    color: #94A3B8;
+}
+
+.stButton > button {
+    border-radius: 8px;
+    border: 1px solid #334155;
+}

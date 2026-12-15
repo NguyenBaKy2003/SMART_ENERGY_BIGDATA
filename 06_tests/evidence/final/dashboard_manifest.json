@@ -1,0 +1,178 @@
+{
+    "module": "M12",
+    "tests": 24,
+    "passed": 24,
+    "failed": 0,
+    "duration_seconds": 11.772,
+    "status": "PASS",
+    "results": [
+        {
+            "profile": "DEV",
+            "page": "01. Executive Overview",
+            "status": "PASS",
+            "duration_seconds": 0.175,
+            "errors": []
+        },
+        {
+            "profile": "DEV",
+            "page": "02. Consumption Analysis",
+            "status": "PASS",
+            "duration_seconds": 0.23,
+            "errors": []
+        },
+        {
+            "profile": "DEV",
+            "page": "03. Zone & Peak Demand",
+            "status": "PASS",
+            "duration_seconds": 0.183,
+            "errors": []
+        },
+        {
+            "profile": "DEV",
+            "page": "04. Tariff & Cost",
+            "status": "PASS",
+            "duration_seconds": 0.214,
+            "errors": []
+        },
+        {
+            "profile": "DEV",
+            "page": "05. Anomaly Detection",
+            "status": "PASS",
+            "duration_seconds": 0.166,
+            "errors": []
+        },
+        {
+            "profile": "DEV",
+            "page": "06. Realtime Monitoring",
+            "status": "PASS",
+            "duration_seconds": 0.007,
+            "errors": []
+        },
+        {
+            "profile": "DEV",
+            "page": "07. Data Quality & ETL",
+            "status": "PASS",
+            "duration_seconds": 0.203,
+            "errors": []
+        },
+        {
+            "profile": "DEV",
+            "page": "08. Energy Saving",
+            "status": "PASS",
+            "duration_seconds": 0.082,
+            "errors": []
+        },
+        {
+            "profile": "TEST",
+            "page": "01. Executive Overview",
+            "status": "PASS",
+            "duration_seconds": 0.127,
+            "errors": []
+        },
+        {
+            "profile": "TEST",
+            "page": "02. Consumption Analysis",
+            "status": "PASS",
+            "duration_seconds": 0.179,
+            "errors": []
+        },
+        {
+            "profile": "TEST",
+            "page": "03. Zone & Peak Demand",
+            "status": "PASS",
+            "duration_seconds": 0.244,
+            "errors": []
+        },
+        {
+            "profile": "TEST",
+            "page": "04. Tariff & Cost",
+            "status": "PASS",
+            "duration_seconds": 0.207,
+            "errors": []
+        },
+        {
+            "profile": "TEST",
+            "page": "05. Anomaly Detection",
+            "status": "PASS",
+            "duration_seconds": 0.246,
+            "errors": []
+        },
+        {
+            "profile": "TEST",
+            "page": "06. Realtime Monitoring",
+            "status": "PASS",
+            "duration_seconds": 0.006,
+            "errors": []
+        },
+        {
+            "profile": "TEST",
+            "page": "07. Data Quality & ETL",
+            "status": "PASS",
+            "duration_seconds": 0.14,
+            "errors": []
+        },
+        {
+            "profile": "TEST",
+            "page": "08. Energy Saving",
+            "status": "PASS",
+            "duration_seconds": 0.112,
+            "errors": []
+        },
+        {
+            "profile": "LARGE",
+            "page": "01. Executive Overview",
+            "status": "PASS",
+            "duration_seconds": 0.17,
+            "errors": []
+        },
+        {
+            "profile": "LARGE",
+            "page": "02. Consumption Analysis",
+            "status": "PASS",
+            "duration_seconds": 0.577,
+            "errors": []
+        },
+        {
+            "profile": "LARGE",
+            "page": "03. Zone & Peak Demand",
+            "status": "PASS",
+            "duration_seconds": 0.322,
+            "errors": []
+        },
+        {
+            "profile": "LARGE",
+            "page": "04. Tariff & Cost",
+            "status": "PASS",
+            "duration_seconds": 0.166,
+            "errors": []
+        },
+        {
+            "profile": "LARGE",
+            "page": "05. Anomaly Detection",
+            "status": "PASS",
+            "duration_seconds": 0.171,
+            "errors": []
+        },
+        {
+            "profile": "LARGE",
+            "page": "06. Realtime Monitoring",
+            "status": "PASS",
+            "duration_seconds": 3.039,
+            "errors": []
+        },
+        {
+            "profile": "LARGE",
+            "page": "07. Data Quality & ETL",
+            "status": "PASS",
+            "duration_seconds": 0.175,
+            "errors": []
+        },
+        {
+            "profile": "LARGE",
+            "page": "08. Energy Saving",
+            "status": "PASS",
+            "duration_seconds": 0.084,
+            "errors": []
+        }
+    ]
+}

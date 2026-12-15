@@ -321,6 +321,8 @@ def generate_meter_readings(
     )
 
     return readings, truth
+
+# Xây dựng Parquet Writer
 def generate(profile_name):
 
     started = time.perf_counter()

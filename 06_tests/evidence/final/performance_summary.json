@@ -1,0 +1,78 @@
+{
+    "profile": "LARGE",
+    "total_batch_seconds": 305.179,
+    "modules": [
+        {
+            "module": "M03",
+            "name": "Synthetic Data Generator",
+            "profile": "LARGE",
+            "rows": 5760000,
+            "duration_seconds": 8.736,
+            "rows_per_second": 659340.66,
+            "status": "VALIDATED_SEPARATELY"
+        },
+        {
+            "module": "M04",
+            "name": "Bronze Ingestion",
+            "profile": "LARGE",
+            "rows": 5760000,
+            "duration_seconds": 20.441,
+            "rows_per_second": 281786.61,
+            "status": "PASS"
+        },
+        {
+            "module": "M05",
+            "name": "Data Quality",
+            "profile": "LARGE",
+            "rows": 5760000,
+            "duration_seconds": 74.042,
+            "rows_per_second": 77793.68,
+            "status": "PASS"
+        },
+        {
+            "module": "M06",
+            "name": "Consumption Engine",
+            "profile": "LARGE",
+            "rows": 5702400,
+            "duration_seconds": 28.052,
+            "rows_per_second": 203279.62,
+            "status": "PASS"
+        },
+        {
+            "module": "M07",
+            "name": "Business Aggregation",
+            "profile": "LARGE",
+            "rows": 5702400,
+            "duration_seconds": 40.836,
+            "rows_per_second": 139641.49,
+            "status": "PASS"
+        },
+        {
+            "module": "M08",
+            "name": "Tariff and Cost",
+            "profile": "LARGE",
+            "rows": 5702400,
+            "duration_seconds": 61.117,
+            "rows_per_second": 93303.01,
+            "status": "PASS"
+        },
+        {
+            "module": "M09",
+            "name": "Anomaly Detection",
+            "profile": "LARGE",
+            "rows": 5702400,
+            "duration_seconds": 80.691,
+            "rows_per_second": 70669.59,
+            "status": "PASS"
+        },
+        {
+            "module": "M10",
+            "name": "Event Replay",
+            "profile": "LARGE",
+            "rows": 100000,
+            "duration_seconds": 100.003,
+            "rows_per_second": 999.97,
+            "status": "PASS"
+        }
+    ]
+}

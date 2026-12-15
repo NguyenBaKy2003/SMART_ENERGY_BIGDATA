@@ -1,0 +1,154 @@
+{
+    "profile": "LARGE",
+    "datasets": 21,
+    "total_schema_fields": 300,
+    "inventory": [
+        {
+            "dataset": "raw_reading",
+            "rows": 5760000,
+            "columns": 5,
+            "parquet_files": 1,
+            "size_mib": 117.3898
+        },
+        {
+            "dataset": "ground_truth",
+            "rows": 288000,
+            "columns": 5,
+            "parquet_files": 1,
+            "size_mib": 4.5182
+        },
+        {
+            "dataset": "bronze_reading",
+            "rows": 5760000,
+            "columns": 10,
+            "parquet_files": 60,
+            "size_mib": 76.596
+        },
+        {
+            "dataset": "silver_quality",
+            "rows": 5702400,
+            "columns": 23,
+            "parquet_files": 60,
+            "size_mib": 166.2811
+        },
+        {
+            "dataset": "silver_consumption",
+            "rows": 5702400,
+            "columns": 27,
+            "parquet_files": 60,
+            "size_mib": 253.2672
+        },
+        {
+            "dataset": "silver_cost",
+            "rows": 5702400,
+            "columns": 36,
+            "parquet_files": 60,
+            "size_mib": 300.3079
+        },
+        {
+            "dataset": "silver_anomaly",
+            "rows": 5702400,
+            "columns": 38,
+            "parquet_files": 60,
+            "size_mib": 456.1905
+        },
+        {
+            "dataset": "quarantine_reading",
+            "rows": 57600,
+            "columns": 11,
+            "parquet_files": 4,
+            "size_mib": 1.2317
+        },
+        {
+            "dataset": "gold_anomaly_daily",
+            "rows": 1800,
+            "columns": 10,
+            "parquet_files": 1,
+            "size_mib": 0.0219
+        },
+        {
+            "dataset": "gold_anomaly_events",
+            "rows": 237376,
+            "columns": 38,
+            "parquet_files": 6,
+            "size_mib": 18.5962
+        },
+        {
+            "dataset": "gold_anomaly_metrics",
+            "rows": 4,
+            "columns": 9,
+            "parquet_files": 4,
+            "size_mib": 0.0098
+        },
+        {
+            "dataset": "gold_cost_band",
+            "rows": 540,
+            "columns": 6,
+            "parquet_files": 1,
+            "size_mib": 0.0131
+        },
+        {
+            "dataset": "gold_cost_customer",
+            "rows": 180,
+            "columns": 5,
+            "parquet_files": 1,
+            "size_mib": 0.0056
+        },
+        {
+            "dataset": "gold_cost_daily",
+            "rows": 60,
+            "columns": 4,
+            "parquet_files": 1,
+            "size_mib": 0.0027
+        },
+        {
+            "dataset": "gold_cost_zone",
+            "rows": 600,
+            "columns": 5,
+            "parquet_files": 1,
+            "size_mib": 0.0127
+        },
+        {
+            "dataset": "gold_customer_daily",
+            "rows": 180,
+            "columns": 12,
+            "parquet_files": 1,
+            "size_mib": 0.0121
+        },
+        {
+            "dataset": "gold_daily",
+            "rows": 60,
+            "columns": 11,
+            "parquet_files": 1,
+            "size_mib": 0.0063
+        },
+        {
+            "dataset": "gold_meter_daily",
+            "rows": 120000,
+            "columns": 13,
+            "parquet_files": 1,
+            "size_mib": 1.5314
+        },
+        {
+            "dataset": "gold_zone_daily",
+            "rows": 600,
+            "columns": 12,
+            "parquet_files": 1,
+            "size_mib": 0.0227
+        },
+        {
+            "dataset": "gold_zone_interval",
+            "rows": 28800,
+            "columns": 11,
+            "parquet_files": 1,
+            "size_mib": 0.6204
+        },
+        {
+            "dataset": "gold_zone_peak",
+            "rows": 600,
+            "columns": 9,
+            "parquet_files": 1,
+            "size_mib": 0.0137
+        }
+    ]
+}
