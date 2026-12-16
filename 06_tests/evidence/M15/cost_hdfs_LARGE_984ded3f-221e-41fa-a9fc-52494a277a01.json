@@ -1,0 +1,405 @@
+{
+  "module": "M15.09",
+  "legacy_module": "M08",
+  "profile": "LARGE",
+  "batch_id": "984ded3f-221e-41fa-a9fc-52494a277a01",
+  "storage_mode": "HDFS",
+  "source_path": "hdfs://localhost:9000/smart_energy/silver/LARGE/consumption",
+  "tariff_path": "hdfs://localhost:9000/smart_energy/reference/LARGE/tariff.csv",
+  "target_path": "hdfs://localhost:9000/smart_energy/silver/LARGE/cost",
+  "status": "PASS",
+  "initialization_seconds": 6.629,
+  "consumption_batch_id": "a469dbf9-0c1c-4f51-b7bb-88bc96f9a7cc",
+  "silver_write_seconds": 27.997,
+  "gold_write_seconds": 4.516,
+  "costed_intervals": 5614998,
+  "total_estimated_cost_vnd": 142569989410.61166,
+  "observed_consumption_kwh": 64308206.825423375,
+  "costed_kwh": 64308206.825423375,
+  "uncosted_kwh": 0.0,
+  "filesystem": "hdfs",
+  "source_rows": 5702400,
+  "target_rows": 5702400,
+  "cost_status": {
+    "EXCLUDED_QUALITY": 87402,
+    "COSTED": 5614998
+  },
+  "tariff_rows": 9,
+  "gold_datasets": {
+    "gold_cost_daily": 60,
+    "gold_cost_zone": 600,
+    "gold_cost_customer": 180,
+    "gold_cost_band": 540
+  },
+  "gold_dataset_count": 4,
+  "total_gold_rows": 1380,
+  "date_partitions": 60,
+  "silver_parquet_files": 60,
+  "silver_storage": {
+    "size_bytes": 314972164,
+    "size_mib": 300.3809,
+    "file_count": 61,
+    "directory_count": 61,
+    "space_consumed_bytes": 314972164
+  },
+  "gold_inventory": {
+    "gold_cost_daily": {
+      "path": "hdfs://localhost:9000/smart_energy/gold/LARGE/gold_cost_daily",
+      "rows": 60,
+      "columns": 4,
+      "grain": [
+        "tariff_date"
+      ],
+      "parquet_files": 1,
+      "size_bytes": 2835,
+      "size_mib": 0.0027,
+      "file_count": 2,
+      "directory_count": 1,
+      "space_consumed_bytes": 2835
+    },
+    "gold_cost_zone": {
+      "path": "hdfs://localhost:9000/smart_energy/gold/LARGE/gold_cost_zone",
+      "rows": 600,
+      "columns": 5,
+      "grain": [
+        "tariff_date",
+        "zone_id"
+      ],
+      "parquet_files": 1,
+      "size_bytes": 13349,
+      "size_mib": 0.0127,
+      "file_count": 2,
+      "directory_count": 1,
+      "space_consumed_bytes": 13349
+    },
+    "gold_cost_customer": {
+      "path": "hdfs://localhost:9000/smart_energy/gold/LARGE/gold_cost_customer",
+      "rows": 180,
+      "columns": 5,
+      "grain": [
+        "tariff_date",
+        "customer_type"
+      ],
+      "parquet_files": 1,
+      "size_bytes": 5844,
+      "size_mib": 0.0056,
+      "file_count": 2,
+      "directory_count": 1,
+      "space_consumed_bytes": 5844
+    },
+    "gold_cost_band": {
+      "path": "hdfs://localhost:9000/smart_energy/gold/LARGE/gold_cost_band",
+      "rows": 540,
+      "columns": 6,
+      "grain": [
+        "tariff_date",
+        "customer_type",
+        "time_band"
+      ],
+      "parquet_files": 1,
+      "size_bytes": 13690,
+      "size_mib": 0.0131,
+      "file_count": 2,
+      "directory_count": 1,
+      "space_consumed_bytes": 13690
+    }
+  },
+  "total_gold_bytes": 35718,
+  "total_gold_mib": 0.0341,
+  "replication": 1,
+  "processing_seconds": 70.851,
+  "duration_seconds": 77.491,
+  "rows_per_second": 80483.93,
+  "executed_checks": 57,
+  "passed": 57,
+  "failed": 0,
+  "checks": [
+    {
+      "check": "SOURCE_EXISTS",
+      "status": "PASS",
+      "detail": "hdfs://localhost:9000/smart_energy/silver/LARGE/consumption"
+    },
+    {
+      "check": "SOURCE_SUCCESS_MARKER",
+      "status": "PASS",
+      "detail": "hdfs://localhost:9000/smart_energy/silver/LARGE/consumption"
+    },
+    {
+      "check": "TARIFF_EXISTS",
+      "status": "PASS",
+      "detail": "hdfs://localhost:9000/smart_energy/reference/LARGE/tariff.csv"
+    },
+    {
+      "check": "HDFS_SCHEME",
+      "status": "PASS",
+      "detail": "All input/output paths use HDFS"
+    },
+    {
+      "check": "CONSUMPTION_ACCEPTANCE",
+      "status": "PASS",
+      "detail": "a469dbf9-0c1c-4f51-b7bb-88bc96f9a7cc"
+    },
+    {
+      "check": "SOURCE_ROWS",
+      "status": "PASS",
+      "detail": "5702400"
+    },
+    {
+      "check": "TARIFF_COUNT",
+      "status": "PASS",
+      "detail": "9"
+    },
+    {
+      "check": "TARIFF_UNIQUE_KEY",
+      "status": "PASS",
+      "detail": "customer_type + time_band"
+    },
+    {
+      "check": "TARIFF_VALUE_RANGE",
+      "status": "PASS",
+      "detail": "0"
+    },
+    {
+      "check": "TARIFF_KEY_COVERAGE",
+      "status": "PASS",
+      "detail": "9"
+    },
+    {
+      "check": "JOIN_ROW_RECONCILIATION",
+      "status": "PASS",
+      "detail": "5702400"
+    },
+    {
+      "check": "COST_COLUMN_COUNT",
+      "status": "PASS",
+      "detail": "36"
+    },
+    {
+      "check": "UNIQUE_EVENT_ID",
+      "status": "PASS",
+      "detail": "5702400"
+    },
+    {
+      "check": "MISSING_TARIFF",
+      "status": "PASS",
+      "detail": "Violations=0"
+    },
+    {
+      "check": "NEGATIVE_COST",
+      "status": "PASS",
+      "detail": "Violations=0"
+    },
+    {
+      "check": "INVALID_INTERVAL_COST",
+      "status": "PASS",
+      "detail": "Violations=0"
+    },
+    {
+      "check": "COST_FORMULA_ERROR",
+      "status": "PASS",
+      "detail": "Violations=0"
+    },
+    {
+      "check": "NULL_COST_STATUS",
+      "status": "PASS",
+      "detail": "Violations=0"
+    },
+    {
+      "check": "SOURCE_ENERGY_RECONCILIATION",
+      "status": "PASS",
+      "detail": "64308206.825423375"
+    },
+    {
+      "check": "COSTED_ENERGY_RECONCILIATION",
+      "status": "PASS",
+      "detail": "64308206.825423375"
+    },
+    {
+      "check": "COST_STATUS_RECONCILIATION",
+      "status": "PASS",
+      "detail": "{'EXCLUDED_QUALITY': 87402, 'COSTED': 5614998}"
+    },
+    {
+      "check": "COSTED_INTERVAL_RECONCILIATION",
+      "status": "PASS",
+      "detail": "5614998"
+    },
+    {
+      "check": "gold_cost_daily_ROW_COUNT",
+      "status": "PASS",
+      "detail": "60"
+    },
+    {
+      "check": "gold_cost_daily_COLUMN_COUNT",
+      "status": "PASS",
+      "detail": "4"
+    },
+    {
+      "check": "gold_cost_daily_UNIQUE_GRAIN",
+      "status": "PASS",
+      "detail": "['tariff_date']"
+    },
+    {
+      "check": "gold_cost_daily_SUCCESS_MARKER",
+      "status": "PASS",
+      "detail": "hdfs://localhost:9000/smart_energy/gold/LARGE/gold_cost_daily"
+    },
+    {
+      "check": "gold_cost_daily_COST_RECONCILIATION",
+      "status": "PASS",
+      "detail": "142569989410.6128"
+    },
+    {
+      "check": "gold_cost_daily_ENERGY_RECONCILIATION",
+      "status": "PASS",
+      "detail": "64308206.82542295"
+    },
+    {
+      "check": "gold_cost_daily_INTERVAL_RECONCILIATION",
+      "status": "PASS",
+      "detail": "5614998"
+    },
+    {
+      "check": "gold_cost_daily_REPLICATION",
+      "status": "PASS",
+      "detail": "1 Parquet files"
+    },
+    {
+      "check": "gold_cost_zone_ROW_COUNT",
+      "status": "PASS",
+      "detail": "600"
+    },
+    {
+      "check": "gold_cost_zone_COLUMN_COUNT",
+      "status": "PASS",
+      "detail": "5"
+    },
+    {
+      "check": "gold_cost_zone_UNIQUE_GRAIN",
+      "status": "PASS",
+      "detail": "['tariff_date', 'zone_id']"
+    },
+    {
+      "check": "gold_cost_zone_SUCCESS_MARKER",
+      "status": "PASS",
+      "detail": "hdfs://localhost:9000/smart_energy/gold/LARGE/gold_cost_zone"
+    },
+    {
+      "check": "gold_cost_zone_COST_RECONCILIATION",
+      "status": "PASS",
+      "detail": "142569989410.61273"
+    },
+    {
+      "check": "gold_cost_zone_ENERGY_RECONCILIATION",
+      "status": "PASS",
+      "detail": "64308206.82542295"
+    },
+    {
+      "check": "gold_cost_zone_INTERVAL_RECONCILIATION",
+      "status": "PASS",
+      "detail": "5614998"
+    },
+    {
+      "check": "gold_cost_zone_REPLICATION",
+      "status": "PASS",
+      "detail": "1 Parquet files"
+    },
+    {
+      "check": "gold_cost_customer_ROW_COUNT",
+      "status": "PASS",
+      "detail": "180"
+    },
+    {
+      "check": "gold_cost_customer_COLUMN_COUNT",
+      "status": "PASS",
+      "detail": "5"
+    },
+    {
+      "check": "gold_cost_customer_UNIQUE_GRAIN",
+      "status": "PASS",
+      "detail": "['tariff_date', 'customer_type']"
+    },
+    {
+      "check": "gold_cost_customer_SUCCESS_MARKER",
+      "status": "PASS",
+      "detail": "hdfs://localhost:9000/smart_energy/gold/LARGE/gold_cost_customer"
+    },
+    {
+      "check": "gold_cost_customer_COST_RECONCILIATION",
+      "status": "PASS",
+      "detail": "142569989410.6128"
+    },
+    {
+      "check": "gold_cost_customer_ENERGY_RECONCILIATION",
+      "status": "PASS",
+      "detail": "64308206.82542306"
+    },
+    {
+      "check": "gold_cost_customer_INTERVAL_RECONCILIATION",
+      "status": "PASS",
+      "detail": "5614998"
+    },
+    {
+      "check": "gold_cost_customer_REPLICATION",
+      "status": "PASS",
+      "detail": "1 Parquet files"
+    },
+    {
+      "check": "gold_cost_band_ROW_COUNT",
+      "status": "PASS",
+      "detail": "540"
+    },
+    {
+      "check": "gold_cost_band_COLUMN_COUNT",
+      "status": "PASS",
+      "detail": "6"
+    },
+    {
+      "check": "gold_cost_band_UNIQUE_GRAIN",
+      "status": "PASS",
+      "detail": "['tariff_date', 'customer_type', 'time_band']"
+    },
+    {
+      "check": "gold_cost_band_SUCCESS_MARKER",
+      "status": "PASS",
+      "detail": "hdfs://localhost:9000/smart_energy/gold/LARGE/gold_cost_band"
+    },
+    {
+      "check": "gold_cost_band_COST_RECONCILIATION",
+      "status": "PASS",
+      "detail": "142569989410.61288"
+    },
+    {
+      "check": "gold_cost_band_ENERGY_RECONCILIATION",
+      "status": "PASS",
+      "detail": "64308206.82542298"
+    },
+    {
+      "check": "gold_cost_band_INTERVAL_RECONCILIATION",
+      "status": "PASS",
+      "detail": "5614998"
+    },
+    {
+      "check": "gold_cost_band_REPLICATION",
+      "status": "PASS",
+      "detail": "1 Parquet files"
+    },
+    {
+      "check": "SILVER_COST_PARTITIONS",
+      "status": "PASS",
+      "detail": "60"
+    },
+    {
+      "check": "SILVER_COST_REPLICATION",
+      "status": "PASS",
+      "detail": "60"
+    },
+    {
+      "check": "SILVER_COST_SUCCESS_MARKER",
+      "status": "PASS",
+      "detail": "hdfs://localhost:9000/smart_energy/silver/LARGE/cost"
+    }
+  ],
+  "hdfs_manifest_path": "hdfs://localhost:9000/smart_energy/manifests/LARGE/cost_984ded3f-221e-41fa-a9fc-52494a277a01.json",
+  "checked_at_utc": "2026-12-15T18:55:29.431541+00:00"
+}

@@ -1,0 +1,87 @@
+name: smart-energy-hdfs
+
+services:
+
+  namenode:
+    image: smart-energy/hadoop:3.3.4
+    container_name: smart-energy-namenode
+    hostname: namenode
+
+    environment:
+      HDFS_NAMENODE_OPTS: "-Xms256m -Xmx1024m"
+
+    ports:
+      - "127.0.0.1:9000:9000"
+      - "127.0.0.1:9870:9870"
+
+    volumes:
+      - namenode_data:/data/namenode
+      - ./config/core-site.xml:/opt/hadoop/etc/hadoop/core-site.xml:ro
+      - ./config/hdfs-site.xml:/opt/hadoop/etc/hadoop/hdfs-site.xml:ro
+
+    command:
+      - /bin/bash
+      - -c
+      - |
+        set -e
+        if [ ! -f /data/namenode/current/VERSION ]; then
+          echo "Initializing HDFS NameNode"
+          hdfs namenode -format -nonInteractive
+        fi
+        exec hdfs namenode
+
+    healthcheck:
+      test: ["CMD-SHELL", "curl -fsS http://localhost:9870/ >/dev/null"]
+      interval: 10s
+      timeout: 5s
+      retries: 12
+      start_period: 30s
+
+    restart: unless-stopped
+
+    networks:
+      - hdfs_network
+
+  datanode:
+    image: smart-energy/hadoop:3.3.4
+    container_name: smart-energy-datanode
+    hostname: datanode
+
+    environment:
+      HDFS_DATANODE_OPTS: "-Xms256m -Xmx1024m"
+
+    ports:
+      - "127.0.0.1:9864:9864"
+      - "127.0.0.1:9866:9866"
+      - "127.0.0.1:9867:9867"
+
+    volumes:
+      - datanode_data:/data/datanode
+      - ./config/core-site.xml:/opt/hadoop/etc/hadoop/core-site.xml:ro
+      - ./config/hdfs-site.xml:/opt/hadoop/etc/hadoop/hdfs-site.xml:ro
+
+    command: ["hdfs", "datanode"]
+
+    depends_on:
+      namenode:
+        condition: service_healthy
+
+    healthcheck:
+      test: ["CMD-SHELL", "curl -fsS http://localhost:9864/ >/dev/null"]
+      interval: 10s
+      timeout: 5s
+      retries: 12
+      start_period: 30s
+
+    restart: unless-stopped
+
+    networks:
+      - hdfs_network
+
+volumes:
+  namenode_data:
+  datanode_data:
+
+networks:
+  hdfs_network:
+    driver: bridge

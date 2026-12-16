@@ -1,0 +1,180 @@
+{
+  "module": "M15.06",
+  "legacy_module": "M05",
+  "profile": "LARGE",
+  "storage_mode": "HDFS",
+  "batch_id": "7cf30a96-b284-4c34-a1e2-f3a1877311cf",
+  "source_path": "hdfs://localhost:9000/smart_energy/bronze/LARGE/reading",
+  "quality_path": "hdfs://localhost:9000/smart_energy/silver/LARGE/quality",
+  "quarantine_path": "hdfs://localhost:9000/smart_energy/quarantine/LARGE/reading",
+  "status": "PASS",
+  "initialization_seconds": 6.388,
+  "bronze_batch_id": "825e0081-9c66-485a-913a-6fa43efae4c4",
+  "filesystem": "hdfs",
+  "source_rows": 5760000,
+  "clean_rows": 5702400,
+  "quarantine_rows": 57600,
+  "quality_status": {
+    "GAP": 56737,
+    "VALID": 5614998,
+    "RESET": 28665,
+    "FIRST": 2000
+  },
+  "reject_reasons": {
+    "DUPLICATE_EVENT_ID": 57600
+  },
+  "quality_statistics": {
+    "gap_events": 57021,
+    "reset_events": 28665,
+    "late_events": 115200,
+    "internal_missing": 57584
+  },
+  "date_partitions": 60,
+  "silver_parquet_files": 60,
+  "quarantine_parquet_files": 4,
+  "silver_storage": {
+    "size_bytes": 174257669,
+    "size_mib": 166.1851,
+    "file_count": 61,
+    "directory_count": 61,
+    "space_consumed_bytes": 174257669
+  },
+  "quarantine_storage": {
+    "size_bytes": 1290969,
+    "size_mib": 1.2312,
+    "file_count": 5,
+    "directory_count": 1,
+    "space_consumed_bytes": 1290969
+  },
+  "replication": 1,
+  "processing_seconds": 75.035,
+  "duration_seconds": 81.451,
+  "rows_per_second": 76763.69,
+  "executed_checks": 24,
+  "passed": 24,
+  "failed": 0,
+  "checks": [
+    {
+      "check": "BRONZE_EXISTS",
+      "status": "PASS",
+      "detail": "hdfs://localhost:9000/smart_energy/bronze/LARGE/reading"
+    },
+    {
+      "check": "BRONZE_SUCCESS_MARKER",
+      "status": "PASS",
+      "detail": "hdfs://localhost:9000/smart_energy/bronze/LARGE/reading"
+    },
+    {
+      "check": "METER_MASTER_EXISTS",
+      "status": "PASS",
+      "detail": "hdfs://localhost:9000/smart_energy/reference/LARGE/meter.csv"
+    },
+    {
+      "check": "HDFS_SOURCE_SCHEME",
+      "status": "PASS",
+      "detail": "hdfs://localhost:9000/smart_energy/bronze/LARGE/reading"
+    },
+    {
+      "check": "HDFS_OUTPUT_SCHEME",
+      "status": "PASS",
+      "detail": "Silver and Quarantine"
+    },
+    {
+      "check": "BRONZE_ACCEPTANCE",
+      "status": "PASS",
+      "detail": "825e0081-9c66-485a-913a-6fa43efae4c4"
+    },
+    {
+      "check": "SOURCE_ROWS",
+      "status": "PASS",
+      "detail": "5760000"
+    },
+    {
+      "check": "METER_COUNT",
+      "status": "PASS",
+      "detail": "2000"
+    },
+    {
+      "check": "METER_UNIQUE_KEY",
+      "status": "PASS",
+      "detail": "2000"
+    },
+    {
+      "check": "ROW_RECONCILIATION",
+      "status": "PASS",
+      "detail": "5760000 = 5702400 + 57600"
+    },
+    {
+      "check": "EXPECTED_UNIQUE_ROWS",
+      "status": "PASS",
+      "detail": "5702400"
+    },
+    {
+      "check": "UNIQUE_EVENT_ID",
+      "status": "PASS",
+      "detail": "5702400"
+    },
+    {
+      "check": "UNIQUE_METER_TIMESTAMP",
+      "status": "PASS",
+      "detail": "5702400"
+    },
+    {
+      "check": "SILVER_COLUMN_COUNT",
+      "status": "PASS",
+      "detail": "23"
+    },
+    {
+      "check": "QUARANTINE_COLUMN_COUNT",
+      "status": "PASS",
+      "detail": "11"
+    },
+    {
+      "check": "QUALITY_STATUS_RECONCILIATION",
+      "status": "PASS",
+      "detail": "{'GAP': 56737, 'VALID': 5614998, 'RESET': 28665, 'FIRST': 2000}"
+    },
+    {
+      "check": "REJECT_REASON_RECONCILIATION",
+      "status": "PASS",
+      "detail": "{'DUPLICATE_EVENT_ID': 57600}"
+    },
+    {
+      "check": "FIRST_READING_COUNT",
+      "status": "PASS",
+      "detail": "2000"
+    },
+    {
+      "check": "DUPLICATE_EVENT_COUNT",
+      "status": "PASS",
+      "detail": "{'DUPLICATE_EVENT_ID': 57600}"
+    },
+    {
+      "check": "EXPECTED_QUARANTINE_ROWS",
+      "status": "PASS",
+      "detail": "57600"
+    },
+    {
+      "check": "LATE_EVENT_COUNT",
+      "status": "PASS",
+      "detail": "115200"
+    },
+    {
+      "check": "SILVER_DATE_PARTITIONS",
+      "status": "PASS",
+      "detail": "60"
+    },
+    {
+      "check": "HDFS_PARQUET_FILES",
+      "status": "PASS",
+      "detail": "Silver=60, Quarantine=4"
+    },
+    {
+      "check": "HDFS_REPLICATION",
+      "status": "PASS",
+      "detail": "Replication factor = 1"
+    }
+  ],
+  "checked_at_utc": "2026-12-15T18:36:58.402681+00:00",
+  "hdfs_manifest_path": "hdfs://localhost:9000/smart_energy/manifests/LARGE/quality_7cf30a96-b284-4c34-a1e2-f3a1877311cf.json"
+}

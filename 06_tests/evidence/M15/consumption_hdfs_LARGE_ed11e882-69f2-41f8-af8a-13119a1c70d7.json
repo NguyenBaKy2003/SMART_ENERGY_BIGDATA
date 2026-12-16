@@ -1,0 +1,40 @@
+{
+  "module": "M15.07",
+  "legacy_module": "M06",
+  "profile": "LARGE",
+  "batch_id": "ed11e882-69f2-41f8-af8a-13119a1c70d7",
+  "storage_mode": "HDFS",
+  "source_path": "hdfs://localhost:9000/smart_energy/silver/LARGE/quality",
+  "target_path": "hdfs://localhost:9000/smart_energy/silver/LARGE/consumption",
+  "capacity_multiplier": 1.2,
+  "status": "FAIL",
+  "initialization_seconds": 6.171,
+  "error": "Output already exists: hdfs://localhost:9000/smart_energy/silver/LARGE/consumption",
+  "executed_checks": 4,
+  "passed": 4,
+  "failed": 0,
+  "checks": [
+    {
+      "check": "SOURCE_EXISTS",
+      "status": "PASS",
+      "detail": "hdfs://localhost:9000/smart_energy/silver/LARGE/quality"
+    },
+    {
+      "check": "SOURCE_SUCCESS_MARKER",
+      "status": "PASS",
+      "detail": "hdfs://localhost:9000/smart_energy/silver/LARGE/quality"
+    },
+    {
+      "check": "SOURCE_HDFS_SCHEME",
+      "status": "PASS",
+      "detail": "hdfs://localhost:9000/smart_energy/silver/LARGE/quality"
+    },
+    {
+      "check": "TARGET_HDFS_SCHEME",
+      "status": "PASS",
+      "detail": "hdfs://localhost:9000/smart_energy/silver/LARGE/consumption"
+    }
+  ],
+  "duration_seconds": 6.656,
+  "checked_at_utc": "2026-12-15T18:43:09.067151+00:00"
+}

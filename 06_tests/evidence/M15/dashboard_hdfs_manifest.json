@@ -1,0 +1,301 @@
+{
+  "module": "M15.12",
+  "test": "Dashboard Backend Integration",
+  "expected_tests": 32,
+  "executed_tests": 32,
+  "passed": 32,
+  "failed": 0,
+  "duration_seconds": 9.234,
+  "checked_at_utc": "2026-12-15T19:41:49.780848+00:00",
+  "status": "PASS",
+  "results": [
+    {
+      "backend": "HDFS",
+      "profile": "LARGE",
+      "page": "01. Executive Overview",
+      "expected_source": "HDFS GOLD",
+      "status": "PASS",
+      "errors": [],
+      "duration_seconds": 0.086
+    },
+    {
+      "backend": "HDFS",
+      "profile": "LARGE",
+      "page": "02. Consumption Analysis",
+      "expected_source": "HDFS GOLD",
+      "status": "PASS",
+      "errors": [],
+      "duration_seconds": 0.504
+    },
+    {
+      "backend": "HDFS",
+      "profile": "LARGE",
+      "page": "03. Zone & Peak Demand",
+      "expected_source": "HDFS GOLD",
+      "status": "PASS",
+      "errors": [],
+      "duration_seconds": 0.249
+    },
+    {
+      "backend": "HDFS",
+      "profile": "LARGE",
+      "page": "04. Tariff & Cost",
+      "expected_source": "HDFS GOLD",
+      "status": "PASS",
+      "errors": [],
+      "duration_seconds": 0.132
+    },
+    {
+      "backend": "HDFS",
+      "profile": "LARGE",
+      "page": "05. Anomaly Detection",
+      "expected_source": "HDFS GOLD",
+      "status": "PASS",
+      "errors": [],
+      "duration_seconds": 0.176
+    },
+    {
+      "backend": "HDFS",
+      "profile": "LARGE",
+      "page": "06. Realtime Monitoring",
+      "expected_source": "LOCAL Structured Streaming",
+      "status": "PASS",
+      "errors": [],
+      "duration_seconds": 0.229
+    },
+    {
+      "backend": "HDFS",
+      "profile": "LARGE",
+      "page": "07. Data Quality & ETL",
+      "expected_source": "HDFS GOLD",
+      "status": "PASS",
+      "errors": [],
+      "duration_seconds": 0.276
+    },
+    {
+      "backend": "HDFS",
+      "profile": "LARGE",
+      "page": "08. Energy Saving",
+      "expected_source": "HDFS GOLD",
+      "status": "PASS",
+      "errors": [],
+      "duration_seconds": 0.16
+    },
+    {
+      "backend": "LOCAL",
+      "profile": "LARGE",
+      "page": "01. Executive Overview",
+      "expected_source": "LOCAL GOLD V1.0",
+      "status": "PASS",
+      "errors": [],
+      "duration_seconds": 0.093
+    },
+    {
+      "backend": "LOCAL",
+      "profile": "LARGE",
+      "page": "02. Consumption Analysis",
+      "expected_source": "LOCAL GOLD V1.0",
+      "status": "PASS",
+      "errors": [],
+      "duration_seconds": 0.371
+    },
+    {
+      "backend": "LOCAL",
+      "profile": "LARGE",
+      "page": "03. Zone & Peak Demand",
+      "expected_source": "LOCAL GOLD V1.0",
+      "status": "PASS",
+      "errors": [],
+      "duration_seconds": 0.226
+    },
+    {
+      "backend": "LOCAL",
+      "profile": "LARGE",
+      "page": "04. Tariff & Cost",
+      "expected_source": "LOCAL GOLD V1.0",
+      "status": "PASS",
+      "errors": [],
+      "duration_seconds": 0.112
+    },
+    {
+      "backend": "LOCAL",
+      "profile": "LARGE",
+      "page": "05. Anomaly Detection",
+      "expected_source": "LOCAL GOLD V1.0",
+      "status": "PASS",
+      "errors": [],
+      "duration_seconds": 0.157
+    },
+    {
+      "backend": "LOCAL",
+      "profile": "LARGE",
+      "page": "06. Realtime Monitoring",
+      "expected_source": "LOCAL Structured Streaming",
+      "status": "PASS",
+      "errors": [],
+      "duration_seconds": 0.101
+    },
+    {
+      "backend": "LOCAL",
+      "profile": "LARGE",
+      "page": "07. Data Quality & ETL",
+      "expected_source": "LOCAL GOLD V1.0",
+      "status": "PASS",
+      "errors": [],
+      "duration_seconds": 0.239
+    },
+    {
+      "backend": "LOCAL",
+      "profile": "LARGE",
+      "page": "08. Energy Saving",
+      "expected_source": "LOCAL GOLD V1.0",
+      "status": "PASS",
+      "errors": [],
+      "duration_seconds": 0.244
+    },
+    {
+      "backend": "LOCAL",
+      "profile": "TEST",
+      "page": "01. Executive Overview",
+      "expected_source": "LOCAL GOLD V1.0",
+      "status": "PASS",
+      "errors": [],
+      "duration_seconds": 0.088
+    },
+    {
+      "backend": "LOCAL",
+      "profile": "TEST",
+      "page": "02. Consumption Analysis",
+      "expected_source": "LOCAL GOLD V1.0",
+      "status": "PASS",
+      "errors": [],
+      "duration_seconds": 0.095
+    },
+    {
+      "backend": "LOCAL",
+      "profile": "TEST",
+      "page": "03. Zone & Peak Demand",
+      "expected_source": "LOCAL GOLD V1.0",
+      "status": "PASS",
+      "errors": [],
+      "duration_seconds": 0.124
+    },
+    {
+      "backend": "LOCAL",
+      "profile": "TEST",
+      "page": "04. Tariff & Cost",
+      "expected_source": "LOCAL GOLD V1.0",
+      "status": "PASS",
+      "errors": [],
+      "duration_seconds": 0.106
+    },
+    {
+      "backend": "LOCAL",
+      "profile": "TEST",
+      "page": "05. Anomaly Detection",
+      "expected_source": "LOCAL GOLD V1.0",
+      "status": "PASS",
+      "errors": [],
+      "duration_seconds": 0.132
+    },
+    {
+      "backend": "LOCAL",
+      "profile": "TEST",
+      "page": "06. Realtime Monitoring",
+      "expected_source": "LOCAL Structured Streaming",
+      "status": "PASS",
+      "errors": [],
+      "duration_seconds": 0.007
+    },
+    {
+      "backend": "LOCAL",
+      "profile": "TEST",
+      "page": "07. Data Quality & ETL",
+      "expected_source": "LOCAL GOLD V1.0",
+      "status": "PASS",
+      "errors": [],
+      "duration_seconds": 0.175
+    },
+    {
+      "backend": "LOCAL",
+      "profile": "TEST",
+      "page": "08. Energy Saving",
+      "expected_source": "LOCAL GOLD V1.0",
+      "status": "PASS",
+      "errors": [],
+      "duration_seconds": 0.134
+    },
+    {
+      "backend": "LOCAL",
+      "profile": "DEV",
+      "page": "01. Executive Overview",
+      "expected_source": "LOCAL GOLD V1.0",
+      "status": "PASS",
+      "errors": [],
+      "duration_seconds": 0.085
+    },
+    {
+      "backend": "LOCAL",
+      "profile": "DEV",
+      "page": "02. Consumption Analysis",
+      "expected_source": "LOCAL GOLD V1.0",
+      "status": "PASS",
+      "errors": [],
+      "duration_seconds": 0.108
+    },
+    {
+      "backend": "LOCAL",
+      "profile": "DEV",
+      "page": "03. Zone & Peak Demand",
+      "expected_source": "LOCAL GOLD V1.0",
+      "status": "PASS",
+      "errors": [],
+      "duration_seconds": 0.174
+    },
+    {
+      "backend": "LOCAL",
+      "profile": "DEV",
+      "page": "04. Tariff & Cost",
+      "expected_source": "LOCAL GOLD V1.0",
+      "status": "PASS",
+      "errors": [],
+      "duration_seconds": 0.11
+    },
+    {
+      "backend": "LOCAL",
+      "profile": "DEV",
+      "page": "05. Anomaly Detection",
+      "expected_source": "LOCAL GOLD V1.0",
+      "status": "PASS",
+      "errors": [],
+      "duration_seconds": 0.126
+    },
+    {
+      "backend": "LOCAL",
+      "profile": "DEV",
+      "page": "06. Realtime Monitoring",
+      "expected_source": "LOCAL Structured Streaming",
+      "status": "PASS",
+      "errors": [],
+      "duration_seconds": 0.007
+    },
+    {
+      "backend": "LOCAL",
+      "profile": "DEV",
+      "page": "07. Data Quality & ETL",
+      "expected_source": "LOCAL GOLD V1.0",
+      "status": "PASS",
+      "errors": [],
+      "duration_seconds": 0.271
+    },
+    {
+      "backend": "LOCAL",
+      "profile": "DEV",
+      "page": "08. Energy Saving",
+      "expected_source": "LOCAL GOLD V1.0",
+      "status": "PASS",
+      "errors": [],
+      "duration_seconds": 0.157
+    }
+  ]
+}

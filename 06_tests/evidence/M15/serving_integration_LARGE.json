@@ -1,0 +1,235 @@
+{
+  "module": "M15.11",
+  "test": "DuckDB Serving Integration",
+  "profile": "LARGE",
+  "source_storage": "HDFS",
+  "query_storage": "LOCAL_SERVING",
+  "serving_root": "C:\\Hoc_Tap_TLU\\BigData\\SMART_ENERGY_BIGDATA\\04_data\\serving_hdfs\\LARGE",
+  "serving_run_id": "19f41b440dc34262916f175c06558941",
+  "duckdb_version": "1.1.3",
+  "expected_checks": 43,
+  "executed_checks": 43,
+  "passed": 43,
+  "failed": 0,
+  "error": null,
+  "checks": [
+    {
+      "check": "SERVING_MANIFEST",
+      "status": "PASS",
+      "detail": "19f41b440dc34262916f175c06558941"
+    },
+    {
+      "check": "DATASET_COUNT",
+      "status": "PASS",
+      "detail": "13/13 Gold datasets"
+    },
+    {
+      "check": "gold_daily/part-00000-f6361196-99ea-4808-ba28-50c54cb8982d-c000.snappy.parquet_SHA256",
+      "status": "PASS",
+      "detail": "Checksum and file size verified"
+    },
+    {
+      "check": "gold_daily_DUCKDB_ROWS",
+      "status": "PASS",
+      "detail": "60"
+    },
+    {
+      "check": "gold_zone_daily/part-00000-adbcd9e2-7a41-4a09-9d6b-a3760413cb45-c000.snappy.parquet_SHA256",
+      "status": "PASS",
+      "detail": "Checksum and file size verified"
+    },
+    {
+      "check": "gold_zone_daily_DUCKDB_ROWS",
+      "status": "PASS",
+      "detail": "600"
+    },
+    {
+      "check": "gold_customer_daily/part-00000-2dfbab99-a922-4a2d-86fa-45cedb88f448-c000.snappy.parquet_SHA256",
+      "status": "PASS",
+      "detail": "Checksum and file size verified"
+    },
+    {
+      "check": "gold_customer_daily_DUCKDB_ROWS",
+      "status": "PASS",
+      "detail": "180"
+    },
+    {
+      "check": "gold_meter_daily/part-00000-4c8ae4c9-e409-4506-863c-829e764452cc-c000.snappy.parquet_SHA256",
+      "status": "PASS",
+      "detail": "Checksum and file size verified"
+    },
+    {
+      "check": "gold_meter_daily_DUCKDB_ROWS",
+      "status": "PASS",
+      "detail": "120000"
+    },
+    {
+      "check": "gold_zone_interval/part-00000-1dfce010-cf3c-4316-a461-c08641589cbe-c000.snappy.parquet_SHA256",
+      "status": "PASS",
+      "detail": "Checksum and file size verified"
+    },
+    {
+      "check": "gold_zone_interval_DUCKDB_ROWS",
+      "status": "PASS",
+      "detail": "28800"
+    },
+    {
+      "check": "gold_zone_peak/part-00000-0ff45d7a-7abd-4cfd-8893-16f439ad01c9-c000.snappy.parquet_SHA256",
+      "status": "PASS",
+      "detail": "Checksum and file size verified"
+    },
+    {
+      "check": "gold_zone_peak_DUCKDB_ROWS",
+      "status": "PASS",
+      "detail": "600"
+    },
+    {
+      "check": "gold_cost_daily/part-00000-2f17e27b-f622-4125-bf45-4562ab170380-c000.snappy.parquet_SHA256",
+      "status": "PASS",
+      "detail": "Checksum and file size verified"
+    },
+    {
+      "check": "gold_cost_daily_DUCKDB_ROWS",
+      "status": "PASS",
+      "detail": "60"
+    },
+    {
+      "check": "gold_cost_zone/part-00000-af4504f0-2dce-45d4-9e3c-655a072aa749-c000.snappy.parquet_SHA256",
+      "status": "PASS",
+      "detail": "Checksum and file size verified"
+    },
+    {
+      "check": "gold_cost_zone_DUCKDB_ROWS",
+      "status": "PASS",
+      "detail": "600"
+    },
+    {
+      "check": "gold_cost_customer/part-00000-f3067c62-cb33-44a7-9a2b-9bbe36489426-c000.snappy.parquet_SHA256",
+      "status": "PASS",
+      "detail": "Checksum and file size verified"
+    },
+    {
+      "check": "gold_cost_customer_DUCKDB_ROWS",
+      "status": "PASS",
+      "detail": "180"
+    },
+    {
+      "check": "gold_cost_band/part-00000-813221e8-b36d-435d-af84-5d25c1887128-c000.snappy.parquet_SHA256",
+      "status": "PASS",
+      "detail": "Checksum and file size verified"
+    },
+    {
+      "check": "gold_cost_band_DUCKDB_ROWS",
+      "status": "PASS",
+      "detail": "540"
+    },
+    {
+      "check": "gold_anomaly_daily/part-00000-d5689353-43a2-4c57-b194-c9f9473fa17a-c000.snappy.parquet_SHA256",
+      "status": "PASS",
+      "detail": "Checksum and file size verified"
+    },
+    {
+      "check": "gold_anomaly_daily_DUCKDB_ROWS",
+      "status": "PASS",
+      "detail": "1800"
+    },
+    {
+      "check": "gold_anomaly_events/part-00000-b5ff7a57-88af-45a1-9711-999de0847d5c-c000.snappy.parquet_SHA256",
+      "status": "PASS",
+      "detail": "Checksum and file size verified"
+    },
+    {
+      "check": "gold_anomaly_events/part-00001-b5ff7a57-88af-45a1-9711-999de0847d5c-c000.snappy.parquet_SHA256",
+      "status": "PASS",
+      "detail": "Checksum and file size verified"
+    },
+    {
+      "check": "gold_anomaly_events/part-00002-b5ff7a57-88af-45a1-9711-999de0847d5c-c000.snappy.parquet_SHA256",
+      "status": "PASS",
+      "detail": "Checksum and file size verified"
+    },
+    {
+      "check": "gold_anomaly_events/part-00003-b5ff7a57-88af-45a1-9711-999de0847d5c-c000.snappy.parquet_SHA256",
+      "status": "PASS",
+      "detail": "Checksum and file size verified"
+    },
+    {
+      "check": "gold_anomaly_events/part-00004-b5ff7a57-88af-45a1-9711-999de0847d5c-c000.snappy.parquet_SHA256",
+      "status": "PASS",
+      "detail": "Checksum and file size verified"
+    },
+    {
+      "check": "gold_anomaly_events/part-00005-b5ff7a57-88af-45a1-9711-999de0847d5c-c000.snappy.parquet_SHA256",
+      "status": "PASS",
+      "detail": "Checksum and file size verified"
+    },
+    {
+      "check": "gold_anomaly_events_DUCKDB_ROWS",
+      "status": "PASS",
+      "detail": "237376"
+    },
+    {
+      "check": "gold_anomaly_metrics/part-00000-7264d02b-67c8-4e5b-9662-2c9af1ed3ed5-c000.snappy.parquet_SHA256",
+      "status": "PASS",
+      "detail": "Checksum and file size verified"
+    },
+    {
+      "check": "gold_anomaly_metrics/part-00001-7264d02b-67c8-4e5b-9662-2c9af1ed3ed5-c000.snappy.parquet_SHA256",
+      "status": "PASS",
+      "detail": "Checksum and file size verified"
+    },
+    {
+      "check": "gold_anomaly_metrics/part-00002-7264d02b-67c8-4e5b-9662-2c9af1ed3ed5-c000.snappy.parquet_SHA256",
+      "status": "PASS",
+      "detail": "Checksum and file size verified"
+    },
+    {
+      "check": "gold_anomaly_metrics/part-00003-7264d02b-67c8-4e5b-9662-2c9af1ed3ed5-c000.snappy.parquet_SHA256",
+      "status": "PASS",
+      "detail": "Checksum and file size verified"
+    },
+    {
+      "check": "gold_anomaly_metrics_DUCKDB_ROWS",
+      "status": "PASS",
+      "detail": "4"
+    },
+    {
+      "check": "TOTAL_GOLD_ROWS",
+      "status": "PASS",
+      "detail": "Rows=390800, Files=21"
+    },
+    {
+      "check": "TOTAL_CONSUMPTION",
+      "status": "PASS",
+      "detail": "64308206.82542299"
+    },
+    {
+      "check": "TOTAL_ESTIMATED_COST",
+      "status": "PASS",
+      "detail": "142569989410.6128"
+    },
+    {
+      "check": "MAXIMUM_ZONE_PEAK",
+      "status": "PASS",
+      "detail": "8177.492860000002"
+    },
+    {
+      "check": "ANOMALY_EVENTS",
+      "status": "PASS",
+      "detail": "237376"
+    },
+    {
+      "check": "CAPACITY_ALERTS",
+      "status": "PASS",
+      "detail": "28481"
+    },
+    {
+      "check": "CAPACITY_PRECISION",
+      "status": "PASS",
+      "detail": "1.0"
+    }
+  ],
+  "duration_seconds": 1.364,
+  "checked_at_utc": "2026-12-15T19:44:20.339477+00:00",
+  "status": "PASS"
+}

@@ -111,6 +111,14 @@ def create_spark(
         )
 
         .config(
+            "spark.hadoop.dfs.replication",
+            "1"
+        )
+        .config(
+            "spark.hadoop.dfs.client.use.datanode.hostname",
+            "true"
+        )
+        .config(
             "spark.driver.bindAddress",
             "127.0.0.1"
         )

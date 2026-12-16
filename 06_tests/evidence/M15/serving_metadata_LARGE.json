@@ -1,0 +1,45 @@
+{
+  "module": "M15.12",
+  "profile": "LARGE",
+  "serving_run_id": "19f41b440dc34262916f175c06558941",
+  "files": [
+    {
+      "source": "hdfs://localhost:9000/smart_energy/reference/LARGE/tariff.csv",
+      "target": "C:\\Hoc_Tap_TLU\\BigData\\SMART_ENERGY_BIGDATA\\04_data\\serving_hdfs\\LARGE\\reference\\tariff.csv",
+      "sha256": "4d3cb3ca1eb65a7cc4973c2ac7f37d78a70c14db0816b4f6a3d395c1c5039e1f",
+      "status": "PASS"
+    },
+    {
+      "source": "hdfs://localhost:9000/smart_energy/reference/LARGE/meter.csv",
+      "target": "C:\\Hoc_Tap_TLU\\BigData\\SMART_ENERGY_BIGDATA\\04_data\\serving_hdfs\\LARGE\\reference\\meter.csv",
+      "sha256": "da79869b42905c54c6881b000f12db810c50af2335c6afda18f552b7ddc71400",
+      "status": "PASS"
+    },
+    {
+      "source": "hdfs://localhost:9000/smart_energy/manifests/LARGE/generator_manifest.json",
+      "target": "C:\\Hoc_Tap_TLU\\BigData\\SMART_ENERGY_BIGDATA\\04_data\\serving_hdfs\\LARGE\\manifests\\generator_manifest.json",
+      "sha256": "bc32c65dd313a2b4a8722e740eeeea969276b3c58ea4eff14014755339471482",
+      "status": "PASS"
+    },
+    {
+      "source": "hdfs://localhost:9000/smart_energy/manifests/LARGE/bronze_825e0081-9c66-485a-913a-6fa43efae4c4.json",
+      "target": "C:\\Hoc_Tap_TLU\\BigData\\SMART_ENERGY_BIGDATA\\04_data\\serving_hdfs\\LARGE\\manifests\\bronze_manifest.json",
+      "sha256": "62867d02e6f4fcb58eb618295fb4125d1b29bcc83eb3e8e46e27869b3b413c6b",
+      "status": "PASS"
+    },
+    {
+      "source": "hdfs://localhost:9000/smart_energy/manifests/LARGE/quality_7cf30a96-b284-4c34-a1e2-f3a1877311cf.json",
+      "target": "C:\\Hoc_Tap_TLU\\BigData\\SMART_ENERGY_BIGDATA\\04_data\\serving_hdfs\\LARGE\\manifests\\quality_manifest.json",
+      "sha256": "6c4d7d826113a8a376809923970929715af3510ccdfc2ea625bd451406cffc42",
+      "status": "PASS"
+    },
+    {
+      "source": "hdfs://localhost:9000/smart_energy/manifests/LARGE/consumption_a469dbf9-0c1c-4f51-b7bb-88bc96f9a7cc.json",
+      "target": "C:\\Hoc_Tap_TLU\\BigData\\SMART_ENERGY_BIGDATA\\04_data\\serving_hdfs\\LARGE\\manifests\\consumption_manifest.json",
+      "sha256": "58d8d5bb113c320584e4da1b23e250fd9e7c2ee25a3af72763f991750ce31c5e",
+      "status": "PASS"
+    }
+  ],
+  "verified_files": 6,
+  "status": "PASS"
+}

@@ -36,3 +36,17 @@ _SUCCESS
 # OS
 .DS_Store
 Thumbs.db
+.venv/
+__pycache__/
+*.pyc
+
+04_data/
+08_logs/
+
+_archive/
+
+*.bak
+*.bak_*
+
+.env
+.env.local

@@ -1,0 +1,97 @@
+{
+  "module": "M15.02",
+  "name": "Storage Abstraction",
+  "run_id": "2b2b049f3d51",
+  "mode": "HDFS",
+  "hdfs_uri": "hdfs://localhost:9000",
+  "hdfs_test_path": "hdfs://localhost:9000/smart_energy/tests/storage_abstraction/2b2b049f3d51",
+  "expected_checks": 16,
+  "executed_checks": 16,
+  "passed": 16,
+  "failed": 0,
+  "error": null,
+  "status": "PASS",
+  "checked_at_utc": "2026-12-15T18:23:13.227458+00:00",
+  "checks": [
+    {
+      "check": "CONFIG_MODE",
+      "status": "PASS",
+      "detail": "HDFS"
+    },
+    {
+      "check": "LOCAL_PATH",
+      "status": "PASS",
+      "detail": "C:\\Hoc_Tap_TLU\\BigData\\SMART_ENERGY_BIGDATA\\04_data\\LARGE\\raw\\reading.parquet"
+    },
+    {
+      "check": "HDFS_PATH",
+      "status": "PASS",
+      "detail": "hdfs://localhost:9000/smart_energy/raw/LARGE/reading.parquet"
+    },
+    {
+      "check": "SERVING_ISOLATION",
+      "status": "PASS",
+      "detail": "C:\\Hoc_Tap_TLU\\BigData\\SMART_ENERGY_BIGDATA\\04_data\\serving_hdfs\\LARGE\\gold\\gold_daily"
+    },
+    {
+      "check": "HDFS_SCHEME",
+      "status": "PASS",
+      "detail": "hdfs://localhost:9000/smart_energy/tests/storage_abstraction/2b2b049f3d51"
+    },
+    {
+      "check": "LOCAL_SCHEME",
+      "status": "PASS",
+      "detail": "C:\\Hoc_Tap_TLU\\BigData\\SMART_ENERGY_BIGDATA\\06_tests\\evidence\\M15\\storage_test\\2b2b049f3d51"
+    },
+    {
+      "check": "HDFS_MKDIR",
+      "status": "PASS",
+      "detail": "hdfs://localhost:9000/smart_energy/tests/storage_abstraction/2b2b049f3d51"
+    },
+    {
+      "check": "HDFS_UPLOAD",
+      "status": "PASS",
+      "detail": "hdfs://localhost:9000/smart_energy/tests/storage_abstraction/2b2b049f3d51/uploaded.txt"
+    },
+    {
+      "check": "LOCAL_SOURCE_PRESERVED",
+      "status": "PASS",
+      "detail": "C:\\Hoc_Tap_TLU\\BigData\\SMART_ENERGY_BIGDATA\\06_tests\\evidence\\M15\\storage_test\\2b2b049f3d51\\source.txt"
+    },
+    {
+      "check": "HDFS_DOWNLOAD",
+      "status": "PASS",
+      "detail": "C:\\Hoc_Tap_TLU\\BigData\\SMART_ENERGY_BIGDATA\\06_tests\\evidence\\M15\\storage_test\\2b2b049f3d51\\downloaded.txt"
+    },
+    {
+      "check": "SHA256_RECONCILIATION",
+      "status": "PASS",
+      "detail": "cf10879a6736102591e8a2d654e2c67aebbb7358c18fd191c82772855a1ef9aa"
+    },
+    {
+      "check": "HDFS_CONTENT_SUMMARY",
+      "status": "PASS",
+      "detail": "{'size_bytes': 30, 'size_mib': 0.0, 'file_count': 1, 'directory_count': 0, 'space_consumed_bytes': 30}"
+    },
+    {
+      "check": "HDFS_OVERWRITE_PROTECTION",
+      "status": "PASS",
+      "detail": "Existing target must be preserved"
+    },
+    {
+      "check": "SPARK_PARQUET_RECONCILIATION",
+      "status": "PASS",
+      "detail": "Rows: 3"
+    },
+    {
+      "check": "HDFS_REPLICATION",
+      "status": "PASS",
+      "detail": "[{'path': 'hdfs://localhost:9000/smart_energy/tests/storage_abstraction/2b2b049f3d51/parquet/part-00000-10e64856-659a-41f7-8db3-420b76bf4874-c000.snappy.parquet', 'name': 'part-00000-10e64856-659a-41f7-8db3-420b76bf4874-c000.snappy.parquet', 'is_directory': False, 'size_bytes': 507, 'replication': 1}]"
+    },
+    {
+      "check": "LOCAL_OVERWRITE_PROTECTION",
+      "status": "PASS",
+      "detail": "Existing local file must be preserved"
+    }
+  ]
+}

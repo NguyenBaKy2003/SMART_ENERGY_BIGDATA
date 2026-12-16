@@ -1,0 +1,13 @@
+﻿{
+    "project":  "SMART_ENERGY_BIGDATA",
+    "module":  "M14",
+    "hdfs_uri":  "hdfs://localhost:9000",
+    "namenode_running":  true,
+    "datanode_running":  true,
+    "live_datanodes":  1,
+    "safe_mode":  "OFF",
+    "filesystem":  "HEALTHY",
+    "directories":  9,
+    "checked_at":  "2026-12-16 01:26:58",
+    "status":  "PASS"
+}

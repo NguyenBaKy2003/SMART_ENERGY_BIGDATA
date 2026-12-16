@@ -1,0 +1,31 @@
+﻿storage:
+
+  mode: HDFS
+
+  local:
+    root: 04_data
+
+  hdfs:
+    uri: hdfs://localhost:9000
+    root: /smart_energy
+    replication: 1
+    use_datanode_hostname: true
+
+  serving:
+    root: 04_data/serving_hdfs
+    format: parquet
+
+  layers:
+    raw: raw
+    reference: reference
+    bronze: bronze
+    silver: silver
+    gold: gold
+    quarantine: quarantine
+    ground_truth: ground_truth
+    streaming: streaming
+    benchmarks: benchmarks
+    manifests: manifests
+
+  safety:
+    preserve_local_data: true

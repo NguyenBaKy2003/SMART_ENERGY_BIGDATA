@@ -1,0 +1,41 @@
+﻿FSCK started by root (auth:SIMPLE) from /172.21.0.2 for path /smart_energy at Tue Dec 15 19:51:48 UTC 2026
+
+...
+Status: HEALTHY
+ Number of data-nodes:	1
+ Number of racks:		1
+ Total dirs:			351
+ Total symlinks:		0
+
+Replicated Blocks:
+ Total size:	1463957721 B
+ Total files:	376
+ Total blocks (validated):	351 (avg. block size 4170819 B)
+ Minimally replicated blocks:	351 (100.0 %)
+ Over-replicated blocks:	0 (0.0 %)
+ Under-replicated blocks:	0 (0.0 %)
+ Mis-replicated blocks:		0 (0.0 %)
+ Default replication factor:	1
+ Average block replication:	1.0
+ Missing blocks:		0
+ Corrupt blocks:		0
+ Missing replicas:		0 (0.0 %)
+ Blocks queued for replication:	0
+
+Erasure Coded Block Groups:
+ Total size:	0 B
+ Total files:	0
+ Total block groups (validated):	0
+ Minimally erasure-coded block groups:	0
+ Over-erasure-coded block groups:	0
+ Under-erasure-coded block groups:	0
+ Unsatisfactory placement block groups:	0
+ Average block group size:	0.0
+ Missing block groups:		0
+ Corrupt block groups:		0
+ Missing internal blocks:	0
+ Blocks queued for replication:	0
+FSCK ended at Tue Dec 15 19:51:48 UTC 2026 in 60 milliseconds
+
+
+The filesystem under path '/smart_energy' is HEALTHY

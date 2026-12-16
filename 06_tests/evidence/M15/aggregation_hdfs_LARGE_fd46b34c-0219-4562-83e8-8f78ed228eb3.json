@@ -1,0 +1,43 @@
+{
+  "module": "M15.08",
+  "legacy_module": "M07",
+  "profile": "LARGE",
+  "batch_id": "fd46b34c-0219-4562-83e8-8f78ed228eb3",
+  "storage_mode": "HDFS",
+  "source_path": "hdfs://localhost:9000/smart_energy/silver/LARGE/consumption",
+  "status": "FAIL",
+  "initialization_seconds": 6.262,
+  "error": "Gold destinations already exist: hdfs://localhost:9000/smart_energy/gold/LARGE/gold_daily, hdfs://localhost:9000/smart_energy/gold/LARGE/gold_zone_daily, hdfs://localhost:9000/smart_energy/gold/LARGE/gold_customer_daily, hdfs://localhost:9000/smart_energy/gold/LARGE/gold_meter_daily, hdfs://localhost:9000/smart_energy/gold/LARGE/gold_zone_interval, hdfs://localhost:9000/smart_energy/gold/LARGE/gold_zone_peak",
+  "executed_checks": 5,
+  "passed": 5,
+  "failed": 0,
+  "checks": [
+    {
+      "check": "SOURCE_EXISTS",
+      "status": "PASS",
+      "detail": "hdfs://localhost:9000/smart_energy/silver/LARGE/consumption"
+    },
+    {
+      "check": "SOURCE_SUCCESS_MARKER",
+      "status": "PASS",
+      "detail": "hdfs://localhost:9000/smart_energy/silver/LARGE/consumption"
+    },
+    {
+      "check": "METER_MASTER_EXISTS",
+      "status": "PASS",
+      "detail": "hdfs://localhost:9000/smart_energy/reference/LARGE/meter.csv"
+    },
+    {
+      "check": "SOURCE_HDFS_SCHEME",
+      "status": "PASS",
+      "detail": "hdfs://localhost:9000/smart_energy/silver/LARGE/consumption"
+    },
+    {
+      "check": "TARGET_HDFS_SCHEME",
+      "status": "PASS",
+      "detail": "All six Gold destinations"
+    }
+  ],
+  "duration_seconds": 6.681,
+  "checked_at_utc": "2026-12-15T18:49:49.138316+00:00"
+}
