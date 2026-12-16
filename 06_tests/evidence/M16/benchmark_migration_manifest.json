@@ -17,7 +17,7 @@
       "target": "hdfs://localhost:9000/smart_energy/benchmarks/generator_v2/SMALL/raw/reading.parquet",
       "size_bytes": 12384980,
       "sha256": "09766fb73e0fd52177eb7f58b29be6c9d90d6e23846a1ffdcacb221e2a7b60e2",
-      "action": "UPLOADED",
+      "action": "EXISTING_VERIFIED",
       "checksum_match": true,
       "status": "PASS"
     },
@@ -28,7 +28,7 @@
       "target": "hdfs://localhost:9000/smart_energy/benchmarks/generator_v2/SMALL/reference/meter.csv",
       "size_bytes": 7678,
       "sha256": "351c2be8ee89ef2694575075fa1fc1e157adf978e9204aa0d8fe2bfc460b80c1",
-      "action": "UPLOADED",
+      "action": "EXISTING_VERIFIED",
       "checksum_match": true,
       "status": "PASS"
     },
@@ -39,7 +39,7 @@
       "target": "hdfs://localhost:9000/smart_energy/benchmarks/generator_v2/SMALL/reference/tariff.csv",
       "size_bytes": 258,
       "sha256": "4d3cb3ca1eb65a7cc4973c2ac7f37d78a70c14db0816b4f6a3d395c1c5039e1f",
-      "action": "UPLOADED",
+      "action": "EXISTING_VERIFIED",
       "checksum_match": true,
       "status": "PASS"
     },
@@ -50,7 +50,7 @@
       "target": "hdfs://localhost:9000/smart_energy/benchmarks/generator_v2/SMALL/ground_truth/anomaly.parquet",
       "size_bytes": 312394,
       "sha256": "cd320b9a739d7d9ad785eabdce327101c0a776e8316f197c570fb76a7e7ffe38",
-      "action": "UPLOADED",
+      "action": "EXISTING_VERIFIED",
       "checksum_match": true,
       "status": "PASS"
     },
@@ -61,7 +61,7 @@
       "target": "hdfs://localhost:9000/smart_energy/benchmarks/generator_v2/SMALL/manifest.json",
       "size_bytes": 2560,
       "sha256": "e3dc8d6a9529799e287b19b6002126b89c49249305e24f6202f7df8d647ad74e",
-      "action": "UPLOADED",
+      "action": "EXISTING_VERIFIED",
       "checksum_match": true,
       "status": "PASS"
     },
@@ -72,7 +72,7 @@
       "target": "hdfs://localhost:9000/smart_energy/benchmarks/generator_v2/MEDIUM/raw/reading.parquet",
       "size_bytes": 61003515,
       "sha256": "a44d2c71812541c861d5fd491cdc44eb23705b88c601f187ab8c9d3d78229ae1",
-      "action": "UPLOADED",
+      "action": "EXISTING_VERIFIED",
       "checksum_match": true,
       "status": "PASS"
     },
@@ -83,7 +83,7 @@
       "target": "hdfs://localhost:9000/smart_energy/benchmarks/generator_v2/MEDIUM/reference/meter.csv",
       "size_bytes": 38224,
       "sha256": "6293abe8c2b6ff25b4c77ddf056401e92d5bd8f0274246bdb0154d683170fa10",
-      "action": "UPLOADED",
+      "action": "EXISTING_VERIFIED",
       "checksum_match": true,
       "status": "PASS"
     },
@@ -94,7 +94,7 @@
       "target": "hdfs://localhost:9000/smart_energy/benchmarks/generator_v2/MEDIUM/reference/tariff.csv",
       "size_bytes": 258,
       "sha256": "4d3cb3ca1eb65a7cc4973c2ac7f37d78a70c14db0816b4f6a3d395c1c5039e1f",
-      "action": "UPLOADED",
+      "action": "EXISTING_VERIFIED",
       "checksum_match": true,
       "status": "PASS"
     },
@@ -105,7 +105,7 @@
       "target": "hdfs://localhost:9000/smart_energy/benchmarks/generator_v2/MEDIUM/ground_truth/anomaly.parquet",
       "size_bytes": 1467195,
       "sha256": "00abcec7bda261b9313cdf071d27a5379bfe24a34bc3f9cc3487817c8c7268a8",
-      "action": "UPLOADED",
+      "action": "EXISTING_VERIFIED",
       "checksum_match": true,
       "status": "PASS"
     },
@@ -116,7 +116,7 @@
       "target": "hdfs://localhost:9000/smart_energy/benchmarks/generator_v2/MEDIUM/manifest.json",
       "size_bytes": 2581,
       "sha256": "f9683b8ff38ff217d6442bb66ff2739a8c863707865a0920ec28da84427729a8",
-      "action": "UPLOADED",
+      "action": "EXISTING_VERIFIED",
       "checksum_match": true,
       "status": "PASS"
     },
@@ -127,7 +127,7 @@
       "target": "hdfs://localhost:9000/smart_energy/benchmarks/generator_v2/LARGE/raw/reading.parquet",
       "size_bytes": 122339771,
       "sha256": "0cfad6d469d3a3008e8769eee9bff771e580db174e06ff67640141661d64659d",
-      "action": "UPLOADED",
+      "action": "EXISTING_VERIFIED",
       "checksum_match": true,
       "status": "PASS"
     },
@@ -138,7 +138,7 @@
       "target": "hdfs://localhost:9000/smart_energy/benchmarks/generator_v2/LARGE/reference/meter.csv",
       "size_bytes": 76383,
       "sha256": "9b3d1fc62cd97660ebaceb655b3c6cffcefc4a8285d9e0a5a594c23833601338",
-      "action": "UPLOADED",
+      "action": "EXISTING_VERIFIED",
       "checksum_match": true,
       "status": "PASS"
     },
@@ -149,7 +149,7 @@
       "target": "hdfs://localhost:9000/smart_energy/benchmarks/generator_v2/LARGE/reference/tariff.csv",
       "size_bytes": 258,
       "sha256": "4d3cb3ca1eb65a7cc4973c2ac7f37d78a70c14db0816b4f6a3d395c1c5039e1f",
-      "action": "UPLOADED",
+      "action": "EXISTING_VERIFIED",
       "checksum_match": true,
       "status": "PASS"
     },
@@ -160,7 +160,7 @@
       "target": "hdfs://localhost:9000/smart_energy/benchmarks/generator_v2/LARGE/ground_truth/anomaly.parquet",
       "size_bytes": 2903520,
       "sha256": "bd612fa5b9b7fed4b47ecdfc928a2bf96eae09935807d9c0656e372f3b68f7f5",
-      "action": "UPLOADED",
+      "action": "EXISTING_VERIFIED",
       "checksum_match": true,
       "status": "PASS"
     },
@@ -171,12 +171,12 @@
       "target": "hdfs://localhost:9000/smart_energy/benchmarks/generator_v2/LARGE/manifest.json",
       "size_bytes": 2593,
       "sha256": "c8421434c8c7b16516e7d8ae8d89b6ba7e3b1264c09289a27dd576aa1948189a",
-      "action": "UPLOADED",
+      "action": "EXISTING_VERIFIED",
       "checksum_match": true,
       "status": "PASS"
     }
   ],
-  "duration_seconds": 21.754,
-  "checked_at_utc": "2026-12-16T01:46:34.230969+00:00",
+  "duration_seconds": 13.554,
+  "checked_at_utc": "2026-12-16T04:40:55.963711+00:00",
   "status": "PASS"
 }
