@@ -1,0 +1,3 @@
+﻿target_rate,published_events,consumed_input_rows,processed_unique_events,expected_duplicate_rows,source_late_events,watermark_dropped_rows,actual_replay_rate,effective_throughput,mean_latency_ms,p50_latency_ms,p95_latency_ms,p99_latency_ms,max_latency_ms,max_observed_backlog,final_observed_backlog,replay_seconds,drain_seconds,total_seconds,status
+100,12000,12000,11894,106,183,0,99.999721,94.329773,4964.895830,4896.000000,7391.000000,8365.000000,8572,1000,0,120.000335,6.089224,126.089564,PASS
+1000,12000,12000,11894,106,183,0,999.951077,651.276582,4909.762233,4966.000000,6532.000000,6532.000000,6532,7000,0,12.000587,6.262004,18.262594,PASS

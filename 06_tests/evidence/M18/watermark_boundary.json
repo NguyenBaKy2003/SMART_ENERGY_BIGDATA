@@ -1,0 +1,39 @@
+{
+  "test": "watermark_boundary",
+  "executed_checks": 11,
+  "passed_checks": 11,
+  "failed_checks": 0,
+  "checks": {
+    "STAGE1_EXPECTED_IDS": true,
+    "SAME_BATCH_DEDUPLICATION": true,
+    "WATERMARK_ADVANCED": true,
+    "LATE_WITHIN_WATERMARK_ACCEPTED": true,
+    "LATE_OUTSIDE_WATERMARK_DROPPED": true,
+    "CROSS_BATCH_DEDUPLICATION": true,
+    "EXPECTED_OUTPUT_IDS": true,
+    "SOURCE_READ_RECONCILIATION": true,
+    "WATERMARK_DROP_METRIC": true,
+    "INPUT_OUTPUT_RECONCILIATION": true,
+    "DUPLICATE_DROP_METRIC": true
+  },
+  "details": {
+    "input_events": 6,
+    "output_events": 3,
+    "output_ids": [
+      1,
+      2,
+      3
+    ],
+    "expected_duplicate_drops": 2,
+    "watermark": "2026-10-01T10:00:00+00:00",
+    "progress_metrics": {
+      "consumed_rows": 6,
+      "watermark_drops": 1,
+      "duplicate_metric_available": true,
+      "duplicate_drops": 2
+    }
+  },
+  "runtime_directory": "04_data\\_stream_benchmark\\reliability\\cac471fc9640400aa1acafcac12b28ce\\watermark_boundary",
+  "checked_at_utc": "2026-12-16T02:17:33.360335+00:00",
+  "status": "PASS"
+}

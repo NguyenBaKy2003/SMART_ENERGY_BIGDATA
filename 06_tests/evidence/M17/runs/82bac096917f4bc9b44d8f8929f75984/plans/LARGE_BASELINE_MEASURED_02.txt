@@ -1,0 +1,16 @@
+*(6) HashAggregate(keys=[zone_id#1926, customer_type#1927], functions=[count(1), min(kwh_total#1915), max(kwh_total#1915), avg(kwh_total#1915), count(distinct meter_id#1912)], output=[zone_id#1926, customer_type#1927, reading_count#1948L, active_meters#1949L, min_register_kwh#1951, max_register_kwh#1953, avg_register_kwh#1955])
++- Exchange hashpartitioning(zone_id#1926, customer_type#1927, 16), ENSURE_REQUIREMENTS, [plan_id=2796]
+   +- *(5) HashAggregate(keys=[zone_id#1926, customer_type#1927], functions=[merge_count(1), merge_min(kwh_total#1915), merge_max(kwh_total#1915), merge_avg(kwh_total#1915), partial_count(distinct meter_id#1912)], output=[zone_id#1926, customer_type#1927, count#1965L, min#1967, max#1969, sum#1972, count#1973L, count#1976L])
+      +- *(5) HashAggregate(keys=[zone_id#1926, customer_type#1927, meter_id#1912], functions=[merge_count(1), merge_min(kwh_total#1915), merge_max(kwh_total#1915), merge_avg(kwh_total#1915)], output=[zone_id#1926, customer_type#1927, meter_id#1912, count#1965L, min#1967, max#1969, sum#1972, count#1973L])
+         +- *(5) HashAggregate(keys=[zone_id#1926, customer_type#1927, meter_id#1912], functions=[partial_count(1), partial_min(kwh_total#1915), partial_max(kwh_total#1915), partial_avg(kwh_total#1915)], output=[zone_id#1926, customer_type#1927, meter_id#1912, count#1965L, min#1967, max#1969, sum#1972, count#1973L])
+            +- *(5) Project [meter_id#1912, kwh_total#1915, zone_id#1926, customer_type#1927]
+               +- *(5) SortMergeJoin [meter_id#1912], [meter_id#1925], Inner
+                  :- *(2) Sort [meter_id#1912 ASC NULLS FIRST], false, 0
+                  :  +- Exchange hashpartitioning(meter_id#1912, 16), ENSURE_REQUIREMENTS, [plan_id=2777]
+                  :     +- *(1) Filter isnotnull(meter_id#1912)
+                  :        +- *(1) ColumnarToRow
+                  :           +- FileScan parquet [meter_id#1912,kwh_total#1915] Batched: true, DataFilters: [isnotnull(meter_id#1912)], Format: Parquet, Location: InMemoryFileIndex(1 paths)[hdfs://localhost:9000/smart_energy/benchmarks/generator_v2/LARGE/raw/r..., PartitionFilters: [], PushedFilters: [IsNotNull(meter_id)], ReadSchema: struct<meter_id:string,kwh_total:double>
+                  +- *(4) Sort [meter_id#1925 ASC NULLS FIRST], false, 0
+                     +- Exchange hashpartitioning(meter_id#1925, 16), ENSURE_REQUIREMENTS, [plan_id=2785]
+                        +- *(3) Filter isnotnull(meter_id#1925)
+                           +- FileScan csv [meter_id#1925,zone_id#1926,customer_type#1927] Batched: false, DataFilters: [isnotnull(meter_id#1925)], Format: CSV, Location: InMemoryFileIndex(1 paths)[hdfs://localhost:9000/smart_energy/benchmarks/generator_v2/LARGE/refer..., PartitionFilters: [], PushedFilters: [IsNotNull(meter_id)], ReadSchema: struct<meter_id:string,zone_id:string,customer_type:string>

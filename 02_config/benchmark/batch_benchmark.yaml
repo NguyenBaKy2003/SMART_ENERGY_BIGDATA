@@ -1,0 +1,71 @@
+benchmark:
+
+  name: SMART_ENERGY_BATCH_JOIN_BENCHMARK
+
+  version: "1.0.0"
+
+  storage: HDFS
+
+  hdfs_root: hdfs://localhost:9000/smart_energy/benchmarks/generator_v2
+
+  generator_version: "2.0.0"
+
+  seed: 42
+
+  profiles:
+
+    SMALL:
+      expected_rows: 576000
+      expected_meters: 200
+
+    MEDIUM:
+      expected_rows: 2880000
+      expected_meters: 1000
+
+    LARGE:
+      expected_rows: 5760000
+      expected_meters: 2000
+
+  strategies:
+
+    BASELINE:
+      join_hint: MERGE
+      expected_operator: SortMergeJoin
+
+    OPTIMIZED:
+      join_hint: BROADCAST
+      expected_operator: BroadcastHashJoin
+
+  execution:
+
+    master: "local[4]"
+
+    driver_memory: "2g"
+
+    shuffle_partitions: 16
+
+    adaptive_enabled: false
+
+    auto_broadcast_threshold: -1
+
+    prefer_sort_merge_join: true
+
+    cache_enabled: false
+
+    session_timezone: UTC
+
+    warmup_runs: 1
+
+    measured_runs: 3
+
+    alternate_strategy_order: true
+
+  validation:
+
+    absolute_tolerance: 0.000001
+
+    relative_tolerance: 0.000000001
+
+    require_plan_match: true
+
+    require_result_equality: true

@@ -1,0 +1,55 @@
+{
+  "test": "checkpoint_restart",
+  "executed_checks": 10,
+  "passed_checks": 10,
+  "failed_checks": 0,
+  "checks": {
+    "INITIAL_EVENTS_PROCESSED": true,
+    "CHECKPOINT_METADATA_EXISTS": true,
+    "QUERY_ID_PRESERVED": true,
+    "NEW_RUN_ID": true,
+    "NO_INPUT_RESTART_PRESERVES_SINK": true,
+    "OLD_BATCH_FILES_PRESERVED": true,
+    "DEDUP_STATE_RECOVERED": true,
+    "NEW_EVENT_PROCESSED": true,
+    "EXPECTED_FINAL_IDS": true,
+    "SOURCE_PROGRESS_RECONCILIATION": true
+  },
+  "details": {
+    "query_id_a": "4454512a-936c-4d73-ad19-5b219e9b361c",
+    "query_id_b": "4454512a-936c-4d73-ad19-5b219e9b361c",
+    "run_id_a": "d23a1577-a440-46f6-af1e-e90693fe8760",
+    "run_id_b": "e821bb94-c326-4d8d-91ea-4981795e44f1",
+    "input_events": 4,
+    "output_ids": [
+      101,
+      102,
+      103
+    ],
+    "original_sink_files": {
+      "batch_0000000000.json": "d58828f98bd46c882f8330f71d9cb7db5274258607644fbd08e3a84c97782ec2",
+      "batch_0000000001.json": "ce5e0f0d628762c2cdf3d33adbfbd4f590acd6fd025cd7b89336e6c82b18067c"
+    },
+    "final_sink_files": {
+      "batch_0000000000.json": "d58828f98bd46c882f8330f71d9cb7db5274258607644fbd08e3a84c97782ec2",
+      "batch_0000000001.json": "ce5e0f0d628762c2cdf3d33adbfbd4f590acd6fd025cd7b89336e6c82b18067c",
+      "batch_0000000002.json": "6e4bca17d625a5d89c182dbb74065b16335772d4b18d2dae2840e2d2eef46243",
+      "batch_0000000003.json": "a48b4a6c19125e4b5014aa4dedd68acf711d58692d71d6fe792112a8fca6940f"
+    },
+    "metrics_a": {
+      "consumed_rows": 2,
+      "watermark_drops": 0,
+      "duplicate_metric_available": true,
+      "duplicate_drops": 0
+    },
+    "metrics_b": {
+      "consumed_rows": 2,
+      "watermark_drops": 0,
+      "duplicate_metric_available": true,
+      "duplicate_drops": 1
+    }
+  },
+  "runtime_directory": "04_data\\_stream_benchmark\\reliability\\cac471fc9640400aa1acafcac12b28ce\\checkpoint_restart",
+  "checked_at_utc": "2026-12-16T02:17:50.540077+00:00",
+  "status": "PASS"
+}

@@ -1,0 +1,58 @@
+﻿{
+    "module":  "M16.02",
+    "test":  "Generator Reproducibility",
+    "generator_version":  "2.0.0",
+    "profile":  "DEV",
+    "seed":  42,
+    "source_a":  "C:\\Hoc_Tap_TLU\\BigData\\SMART_ENERGY_BIGDATA\\04_data\\_generator_tests\\20261216_030620_A",
+    "source_b":  "C:\\Hoc_Tap_TLU\\BigData\\SMART_ENERGY_BIGDATA\\04_data\\_generator_tests\\20261216_030620_B",
+    "run_id_a":  "82c933c63f1943a1a01408e3e4573509",
+    "run_id_b":  "0c301a0a8da44136a2c96aea9b81add5",
+    "configuration_match":  true,
+    "independent_runs":  true,
+    "raw_rows_per_run":  6720,
+    "ground_truth_rows_per_run":  336,
+    "executed_checks":  4,
+    "passed":  4,
+    "failed":  0,
+    "checks":  [
+                   {
+                       "file":  "raw/reading.parquet",
+                       "size_bytes":  151554,
+                       "sha256_a":  "a5c008887e583cc4cf2bd22b2e9d7f1a56760cf797d4b58da3e6d16f0fafec78",
+                       "sha256_b":  "a5c008887e583cc4cf2bd22b2e9d7f1a56760cf797d4b58da3e6d16f0fafec78",
+                       "hash_match":  true,
+                       "manifest_match":  true,
+                       "status":  "PASS"
+                   },
+                   {
+                       "file":  "reference/meter.csv",
+                       "size_bytes":  806,
+                       "sha256_a":  "18af33cd76c0042791f98524aac19af8f6209505babdaca7a77886fddcfdcae3",
+                       "sha256_b":  "18af33cd76c0042791f98524aac19af8f6209505babdaca7a77886fddcfdcae3",
+                       "hash_match":  true,
+                       "manifest_match":  true,
+                       "status":  "PASS"
+                   },
+                   {
+                       "file":  "reference/tariff.csv",
+                       "size_bytes":  258,
+                       "sha256_a":  "4d3cb3ca1eb65a7cc4973c2ac7f37d78a70c14db0816b4f6a3d395c1c5039e1f",
+                       "sha256_b":  "4d3cb3ca1eb65a7cc4973c2ac7f37d78a70c14db0816b4f6a3d395c1c5039e1f",
+                       "hash_match":  true,
+                       "manifest_match":  true,
+                       "status":  "PASS"
+                   },
+                   {
+                       "file":  "ground_truth/anomaly.parquet",
+                       "size_bytes":  7792,
+                       "sha256_a":  "8128e789f55a5cd7946e3f21a59fd53f3c6d5baf3aa1daac5bda648a6d85d6b3",
+                       "sha256_b":  "8128e789f55a5cd7946e3f21a59fd53f3c6d5baf3aa1daac5bda648a6d85d6b3",
+                       "hash_match":  true,
+                       "manifest_match":  true,
+                       "status":  "PASS"
+                   }
+               ],
+    "checked_at_utc":  "2026-12-16T01:51:26.6571517Z",
+    "status":  "PASS"
+}

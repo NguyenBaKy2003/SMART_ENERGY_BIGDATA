@@ -439,7 +439,7 @@
                        "detail":  "CAPACITY_SPIKE"
                    }
                ],
-    "duration_seconds":  8.923,
-    "checked_at_utc":  "2026-12-15T19:55:45.4299207Z",
+    "duration_seconds":  7.884,
+    "checked_at_utc":  "2026-12-15T20:00:24.2639941Z",
     "status":  "PASS"
 }

@@ -1,0 +1,100 @@
+﻿{
+    "project":  "SMART_ENERGY_BIGDATA",
+    "module":  "M19.01",
+    "target_release":  "1.1.0",
+    "project_root":  "C:\\Hoc_Tap_TLU\\BigData\\SMART_ENERGY_BIGDATA",
+    "source_files":  110,
+    "python_files":  78,
+    "python_physical_lines":  30977,
+    "source_bytes":  720285,
+    "python_version":  "Python 3.11.9",
+    "installed_dependencies":  53,
+    "git_branch":  "feature/M14-hdfs-infrastructure",
+    "git_commit":  "9edfd003554a2fa5d3e8a59235cec9c5636c0bfa",
+    "git_has_commit":  true,
+    "git_clean":  false,
+    "git_pending_changes":  123,
+    "git_tags":  [
+                     "v1.1.0-hdfs"
+                 ],
+    "acceptance_manifests":  4,
+    "batch_charts":  6,
+    "streaming_charts":  7,
+    "total_performance_charts":  13,
+    "source_summary":  [
+                           {
+                               "folder":  "01_docs",
+                               "files":  4,
+                               "size_bytes":  23674
+                           },
+                           {
+                               "folder":  "02_config",
+                               "files":  4,
+                               "size_bytes":  3499
+                           },
+                           {
+                               "folder":  "03_src",
+                               "files":  46,
+                               "size_bytes":  381843
+                           },
+                           {
+                               "folder":  "05_dashboard",
+                               "files":  12,
+                               "size_bytes":  58542
+                           },
+                           {
+                               "folder":  "06_tests",
+                               "files":  20,
+                               "size_bytes":  142173
+                           },
+                           {
+                               "folder":  "07_scripts",
+                               "files":  17,
+                               "size_bytes":  101074
+                           },
+                           {
+                               "folder":  "09_infrastructure",
+                               "files":  7,
+                               "size_bytes":  9480
+                           }
+                       ],
+    "upstream_acceptance":  [
+                                {
+                                    "module":  "M15",
+                                    "relative_path":  "06_tests/evidence/M15/M15_final_acceptance.json",
+                                    "sha256":  "73d0a234fbfc2d76c9961d89a1bbd99abf0f51a2c3e5347813f372d4c587e6d5",
+                                    "checked_at_utc":  "2026-12-15T20:00:24.2639941Z",
+                                    "status":  "PASS"
+                                },
+                                {
+                                    "module":  "M16",
+                                    "relative_path":  "06_tests/evidence/M16/M16_final_acceptance.json",
+                                    "sha256":  "0a7d40983293b3210d3a39b58a67a1eb2a7034f597cdf8130ae2a8bef67194d5",
+                                    "checked_at_utc":  "2026-12-16T01:51:45.4397269Z",
+                                    "status":  "PASS"
+                                },
+                                {
+                                    "module":  "M17",
+                                    "relative_path":  "06_tests/evidence/M17/M17_final_acceptance.json",
+                                    "sha256":  "09858c468bc5a5b85f7397872de3a6d4e146f49625fc7ff0e77ffc93ac182b16",
+                                    "checked_at_utc":  "2026-12-16T02:01:16.9776892Z",
+                                    "status":  "PASS"
+                                },
+                                {
+                                    "module":  "M18",
+                                    "relative_path":  "06_tests/evidence/M18/M18_final_acceptance.json",
+                                    "sha256":  "92cfd44493c277c5e941745b59dc2da793bfd073eb43309c29b3f257cfc65b3c",
+                                    "checked_at_utc":  "2026-12-16T02:19:38.7233766Z",
+                                    "status":  "PASS"
+                                }
+                            ],
+    "limitations":  [
+                        "Inventory does not execute all source files",
+                        "Filename filtering is not a secret scanner",
+                        "Git clean status is informational",
+                        "Release packaging is pending"
+                    ],
+    "duration_seconds":  2.694,
+    "checked_at_utc":  "2026-12-16T02:21:09.7368289Z",
+    "status":  "PASS"
+}

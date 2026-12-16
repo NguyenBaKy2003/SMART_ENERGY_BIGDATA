@@ -1,0 +1,30 @@
+streaming_benchmark:
+
+  version: "2.0.0"
+
+  source:
+    storage: HDFS
+    profile: LARGE
+    path: hdfs://localhost:9000/smart_energy/benchmarks/generator_v2/LARGE/raw/reading.parquet
+    requested_events: 12000
+
+  replay:
+    rates:
+      - 100
+      - 1000
+    publication_interval_seconds: 1
+
+  spark:
+    master: "local[4]"
+    driver_memory: "2g"
+    shuffle_partitions: 16
+    trigger_seconds: 2
+    watermark: "2 hours"
+    max_files_per_trigger: 20
+
+  quality:
+    late_threshold_seconds: 60
+
+  storage:
+    runtime_root: "04_data/_stream_benchmark"
+    evidence_root: "06_tests/evidence/M18"

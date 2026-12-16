@@ -1,0 +1,143 @@
+{
+  "module": "M18.06-M18.07",
+  "run_id": "cac471fc9640400aa1acafcac12b28ce",
+  "expected_tests": 3,
+  "completed_tests": 3,
+  "executed_checks": 30,
+  "passed_checks": 30,
+  "failed_checks": 0,
+  "tests": [
+    {
+      "test": "watermark_boundary",
+      "executed_checks": 11,
+      "passed_checks": 11,
+      "failed_checks": 0,
+      "checks": {
+        "STAGE1_EXPECTED_IDS": true,
+        "SAME_BATCH_DEDUPLICATION": true,
+        "WATERMARK_ADVANCED": true,
+        "LATE_WITHIN_WATERMARK_ACCEPTED": true,
+        "LATE_OUTSIDE_WATERMARK_DROPPED": true,
+        "CROSS_BATCH_DEDUPLICATION": true,
+        "EXPECTED_OUTPUT_IDS": true,
+        "SOURCE_READ_RECONCILIATION": true,
+        "WATERMARK_DROP_METRIC": true,
+        "INPUT_OUTPUT_RECONCILIATION": true,
+        "DUPLICATE_DROP_METRIC": true
+      },
+      "details": {
+        "input_events": 6,
+        "output_events": 3,
+        "output_ids": [
+          1,
+          2,
+          3
+        ],
+        "expected_duplicate_drops": 2,
+        "watermark": "2026-10-01T10:00:00+00:00",
+        "progress_metrics": {
+          "consumed_rows": 6,
+          "watermark_drops": 1,
+          "duplicate_metric_available": true,
+          "duplicate_drops": 2
+        }
+      },
+      "runtime_directory": "04_data\\_stream_benchmark\\reliability\\cac471fc9640400aa1acafcac12b28ce\\watermark_boundary",
+      "checked_at_utc": "2026-12-16T02:17:33.360335+00:00",
+      "status": "PASS"
+    },
+    {
+      "test": "checkpoint_restart",
+      "executed_checks": 10,
+      "passed_checks": 10,
+      "failed_checks": 0,
+      "checks": {
+        "INITIAL_EVENTS_PROCESSED": true,
+        "CHECKPOINT_METADATA_EXISTS": true,
+        "QUERY_ID_PRESERVED": true,
+        "NEW_RUN_ID": true,
+        "NO_INPUT_RESTART_PRESERVES_SINK": true,
+        "OLD_BATCH_FILES_PRESERVED": true,
+        "DEDUP_STATE_RECOVERED": true,
+        "NEW_EVENT_PROCESSED": true,
+        "EXPECTED_FINAL_IDS": true,
+        "SOURCE_PROGRESS_RECONCILIATION": true
+      },
+      "details": {
+        "query_id_a": "4454512a-936c-4d73-ad19-5b219e9b361c",
+        "query_id_b": "4454512a-936c-4d73-ad19-5b219e9b361c",
+        "run_id_a": "d23a1577-a440-46f6-af1e-e90693fe8760",
+        "run_id_b": "e821bb94-c326-4d8d-91ea-4981795e44f1",
+        "input_events": 4,
+        "output_ids": [
+          101,
+          102,
+          103
+        ],
+        "original_sink_files": {
+          "batch_0000000000.json": "d58828f98bd46c882f8330f71d9cb7db5274258607644fbd08e3a84c97782ec2",
+          "batch_0000000001.json": "ce5e0f0d628762c2cdf3d33adbfbd4f590acd6fd025cd7b89336e6c82b18067c"
+        },
+        "final_sink_files": {
+          "batch_0000000000.json": "d58828f98bd46c882f8330f71d9cb7db5274258607644fbd08e3a84c97782ec2",
+          "batch_0000000001.json": "ce5e0f0d628762c2cdf3d33adbfbd4f590acd6fd025cd7b89336e6c82b18067c",
+          "batch_0000000002.json": "6e4bca17d625a5d89c182dbb74065b16335772d4b18d2dae2840e2d2eef46243",
+          "batch_0000000003.json": "a48b4a6c19125e4b5014aa4dedd68acf711d58692d71d6fe792112a8fca6940f"
+        },
+        "metrics_a": {
+          "consumed_rows": 2,
+          "watermark_drops": 0,
+          "duplicate_metric_available": true,
+          "duplicate_drops": 0
+        },
+        "metrics_b": {
+          "consumed_rows": 2,
+          "watermark_drops": 0,
+          "duplicate_metric_available": true,
+          "duplicate_drops": 1
+        }
+      },
+      "runtime_directory": "04_data\\_stream_benchmark\\reliability\\cac471fc9640400aa1acafcac12b28ce\\checkpoint_restart",
+      "checked_at_utc": "2026-12-16T02:17:50.540077+00:00",
+      "status": "PASS"
+    },
+    {
+      "test": "fault_recovery",
+      "executed_checks": 9,
+      "passed_checks": 9,
+      "failed_checks": 0,
+      "checks": {
+        "EXPECTED_FAILURE_OBSERVED": true,
+        "SINK_WRITTEN_BEFORE_FAILURE": true,
+        "FAILED_BATCH_NOT_COMMITTED": true,
+        "FAILED_BATCH_REPLAYED": true,
+        "REPLAYED_BATCH_COMMITTED": true,
+        "ORIGINAL_SINK_SHA256_PRESERVED": true,
+        "NO_DUPLICATE_AFTER_REPLAY": true,
+        "NEW_EVENT_AFTER_RECOVERY": true,
+        "EXPECTED_FINAL_OUTPUT": true
+      },
+      "details": {
+        "injected_failure": "M18_INJECTED_POST_SINK_FAILURE",
+        "failure_message": "[STREAM_FAILED] Query [id = a4148345-3830-4767-bde4-32b608979afb, runId = b83bef2c-a6e2-4b08-be6a-4babd3ad7270] terminated with exception: An exception was raised by the Python Proxy. Return Message: Traceback (most recent call last):\n  File \"C:\\Hoc_Tap_TLU\\BigData\\SMART_ENERGY_BIGDATA\\.venv\\Lib\\site-packages\\py4j\\clientserver.py\", line 617, in _call_proxy\n    return_value = getattr(self.pool[obj_id], method)(*params)\n                   ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"C:\\Hoc_Tap_TLU\\BigData\\SMART_ENERGY_BIGDATA\\.venv\\Lib\\site-packages\\pyspark\\sql\\utils.py\", line 120, in call\n    raise e\n  File \"C:\\Hoc_Tap_TLU\\BigData\\SMART_ENERGY_BIGDATA\\.venv\\Lib\\site-packages\\pyspark\\sql\\utils.py\", line 117, in call\n    self.func(DataFrame(jdf, wrapped_session_jdf), batch_id)\n  File \"C:\\Hoc_Tap_TLU\\BigData\\SMART_ENERGY_BIGDATA\\06_tests\\integration\\test_streaming_reliability.py\", line 777, in failing_writer\n    raise RuntimeError(marker)\nRuntimeError: M18_INJECTED_POST_SINK_FAILURE\n",
+        "failed_batch_id": 0,
+        "committed_before_restart": false,
+        "committed_after_restart": true,
+        "sink_sha256_before": "ad7ef1a2b03ce2cdaea2fef47b5b8f341388cd895dcd5e63d6e8448727564296",
+        "sink_sha256_after": "ad7ef1a2b03ce2cdaea2fef47b5b8f341388cd895dcd5e63d6e8448727564296",
+        "output_ids": [
+          201,
+          202
+        ]
+      },
+      "runtime_directory": "04_data\\_stream_benchmark\\reliability\\cac471fc9640400aa1acafcac12b28ce\\fault_recovery",
+      "checked_at_utc": "2026-12-16T02:18:05.357680+00:00",
+      "status": "PASS"
+    }
+  ],
+  "runtime_directory": "04_data\\_stream_benchmark\\reliability\\cac471fc9640400aa1acafcac12b28ce",
+  "duration_seconds": 59.414,
+  "error": null,
+  "checked_at_utc": "2026-12-16T02:18:05.815500+00:00",
+  "status": "PASS"
+}
