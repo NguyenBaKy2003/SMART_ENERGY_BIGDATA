@@ -24,9 +24,9 @@ sys.path.insert(0, str(SRC_ROOT))
 
 from common.config import load_config
 
-from generator.generate_reference import generate_tariffs
+from generator.reference_rules import generate_tariffs
 
-from generator.generate_readings import (
+from generator.reading_engine import (
     generate_meter_readings,
     READING_SCHEMA,
     ANOMALY_SCHEMA

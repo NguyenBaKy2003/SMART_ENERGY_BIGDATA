@@ -5,8 +5,8 @@
   "executed_tests": 32,
   "passed": 32,
   "failed": 0,
-  "duration_seconds": 9.234,
-  "checked_at_utc": "2026-12-15T19:41:49.780848+00:00",
+  "duration_seconds": 15.759,
+  "checked_at_utc": "2026-12-16T02:32:01.783327+00:00",
   "status": "PASS",
   "results": [
     {
@@ -16,97 +16,97 @@
       "expected_source": "HDFS GOLD",
       "status": "PASS",
       "errors": [],
-      "duration_seconds": 0.086
+      "duration_seconds": 0.112
     },
     {
       "backend": "HDFS",
       "profile": "LARGE",
       "page": "02. Consumption Analysis",
       "expected_source": "HDFS GOLD",
+      "status": "PASS",
+      "errors": [],
+      "duration_seconds": 0.789
+    },
+    {
+      "backend": "HDFS",
+      "profile": "LARGE",
+      "page": "03. Zone & Peak Demand",
+      "expected_source": "HDFS GOLD",
+      "status": "PASS",
+      "errors": [],
+      "duration_seconds": 0.287
+    },
+    {
+      "backend": "HDFS",
+      "profile": "LARGE",
+      "page": "04. Tariff & Cost",
+      "expected_source": "HDFS GOLD",
+      "status": "PASS",
+      "errors": [],
+      "duration_seconds": 0.328
+    },
+    {
+      "backend": "HDFS",
+      "profile": "LARGE",
+      "page": "05. Anomaly Detection",
+      "expected_source": "HDFS GOLD",
+      "status": "PASS",
+      "errors": [],
+      "duration_seconds": 0.345
+    },
+    {
+      "backend": "HDFS",
+      "profile": "LARGE",
+      "page": "06. Realtime Monitoring",
+      "expected_source": "LOCAL Structured Streaming",
+      "status": "PASS",
+      "errors": [],
+      "duration_seconds": 3.1
+    },
+    {
+      "backend": "HDFS",
+      "profile": "LARGE",
+      "page": "07. Data Quality & ETL",
+      "expected_source": "HDFS GOLD",
+      "status": "PASS",
+      "errors": [],
+      "duration_seconds": 0.439
+    },
+    {
+      "backend": "HDFS",
+      "profile": "LARGE",
+      "page": "08. Energy Saving",
+      "expected_source": "HDFS GOLD",
+      "status": "PASS",
+      "errors": [],
+      "duration_seconds": 0.256
+    },
+    {
+      "backend": "LOCAL",
+      "profile": "LARGE",
+      "page": "01. Executive Overview",
+      "expected_source": "LOCAL GOLD V1.0",
+      "status": "PASS",
+      "errors": [],
+      "duration_seconds": 0.133
+    },
+    {
+      "backend": "LOCAL",
+      "profile": "LARGE",
+      "page": "02. Consumption Analysis",
+      "expected_source": "LOCAL GOLD V1.0",
       "status": "PASS",
       "errors": [],
       "duration_seconds": 0.504
     },
     {
-      "backend": "HDFS",
-      "profile": "LARGE",
-      "page": "03. Zone & Peak Demand",
-      "expected_source": "HDFS GOLD",
-      "status": "PASS",
-      "errors": [],
-      "duration_seconds": 0.249
-    },
-    {
-      "backend": "HDFS",
-      "profile": "LARGE",
-      "page": "04. Tariff & Cost",
-      "expected_source": "HDFS GOLD",
-      "status": "PASS",
-      "errors": [],
-      "duration_seconds": 0.132
-    },
-    {
-      "backend": "HDFS",
-      "profile": "LARGE",
-      "page": "05. Anomaly Detection",
-      "expected_source": "HDFS GOLD",
-      "status": "PASS",
-      "errors": [],
-      "duration_seconds": 0.176
-    },
-    {
-      "backend": "HDFS",
-      "profile": "LARGE",
-      "page": "06. Realtime Monitoring",
-      "expected_source": "LOCAL Structured Streaming",
-      "status": "PASS",
-      "errors": [],
-      "duration_seconds": 0.229
-    },
-    {
-      "backend": "HDFS",
-      "profile": "LARGE",
-      "page": "07. Data Quality & ETL",
-      "expected_source": "HDFS GOLD",
-      "status": "PASS",
-      "errors": [],
-      "duration_seconds": 0.276
-    },
-    {
-      "backend": "HDFS",
-      "profile": "LARGE",
-      "page": "08. Energy Saving",
-      "expected_source": "HDFS GOLD",
-      "status": "PASS",
-      "errors": [],
-      "duration_seconds": 0.16
-    },
-    {
-      "backend": "LOCAL",
-      "profile": "LARGE",
-      "page": "01. Executive Overview",
-      "expected_source": "LOCAL GOLD V1.0",
-      "status": "PASS",
-      "errors": [],
-      "duration_seconds": 0.093
-    },
-    {
-      "backend": "LOCAL",
-      "profile": "LARGE",
-      "page": "02. Consumption Analysis",
-      "expected_source": "LOCAL GOLD V1.0",
-      "status": "PASS",
-      "errors": [],
-      "duration_seconds": 0.371
-    },
-    {
       "backend": "LOCAL",
       "profile": "LARGE",
       "page": "03. Zone & Peak Demand",
       "expected_source": "LOCAL GOLD V1.0",
       "status": "PASS",
       "errors": [],
-      "duration_seconds": 0.226
+      "duration_seconds": 0.205
     },
     {
       "backend": "LOCAL",
@@ -115,7 +115,7 @@
       "expected_source": "LOCAL GOLD V1.0",
       "status": "PASS",
       "errors": [],
-      "duration_seconds": 0.112
+      "duration_seconds": 0.141
     },
     {
       "backend": "LOCAL",
@@ -124,7 +124,7 @@
       "expected_source": "LOCAL GOLD V1.0",
       "status": "PASS",
       "errors": [],
-      "duration_seconds": 0.157
+      "duration_seconds": 0.224
     },
     {
       "backend": "LOCAL",
@@ -133,7 +133,7 @@
       "expected_source": "LOCAL Structured Streaming",
       "status": "PASS",
       "errors": [],
-      "duration_seconds": 0.101
+      "duration_seconds": 0.187
     },
     {
       "backend": "LOCAL",
@@ -142,7 +142,7 @@
       "expected_source": "LOCAL GOLD V1.0",
       "status": "PASS",
       "errors": [],
-      "duration_seconds": 0.239
+      "duration_seconds": 0.311
     },
     {
       "backend": "LOCAL",
@@ -151,7 +151,7 @@
       "expected_source": "LOCAL GOLD V1.0",
       "status": "PASS",
       "errors": [],
-      "duration_seconds": 0.244
+      "duration_seconds": 0.215
     },
     {
       "backend": "LOCAL",
@@ -160,7 +160,7 @@
       "expected_source": "LOCAL GOLD V1.0",
       "status": "PASS",
       "errors": [],
-      "duration_seconds": 0.088
+      "duration_seconds": 0.13
     },
     {
       "backend": "LOCAL",
@@ -169,7 +169,7 @@
       "expected_source": "LOCAL GOLD V1.0",
       "status": "PASS",
       "errors": [],
-      "duration_seconds": 0.095
+      "duration_seconds": 0.136
     },
     {
       "backend": "LOCAL",
@@ -178,7 +178,7 @@
       "expected_source": "LOCAL GOLD V1.0",
       "status": "PASS",
       "errors": [],
-      "duration_seconds": 0.124
+      "duration_seconds": 0.218
     },
     {
       "backend": "LOCAL",
@@ -187,7 +187,7 @@
       "expected_source": "LOCAL GOLD V1.0",
       "status": "PASS",
       "errors": [],
-      "duration_seconds": 0.106
+      "duration_seconds": 0.149
     },
     {
       "backend": "LOCAL",
@@ -196,7 +196,7 @@
       "expected_source": "LOCAL GOLD V1.0",
       "status": "PASS",
       "errors": [],
-      "duration_seconds": 0.132
+      "duration_seconds": 0.211
     },
     {
       "backend": "LOCAL",
@@ -205,7 +205,7 @@
       "expected_source": "LOCAL Structured Streaming",
       "status": "PASS",
       "errors": [],
-      "duration_seconds": 0.007
+      "duration_seconds": 0.012
     },
     {
       "backend": "LOCAL",
@@ -214,7 +214,7 @@
       "expected_source": "LOCAL GOLD V1.0",
       "status": "PASS",
       "errors": [],
-      "duration_seconds": 0.175
+      "duration_seconds": 0.334
     },
     {
       "backend": "LOCAL",
@@ -223,7 +223,7 @@
       "expected_source": "LOCAL GOLD V1.0",
       "status": "PASS",
       "errors": [],
-      "duration_seconds": 0.134
+      "duration_seconds": 0.17
     },
     {
       "backend": "LOCAL",
@@ -232,7 +232,7 @@
       "expected_source": "LOCAL GOLD V1.0",
       "status": "PASS",
       "errors": [],
-      "duration_seconds": 0.085
+      "duration_seconds": 0.1
     },
     {
       "backend": "LOCAL",
@@ -241,7 +241,7 @@
       "expected_source": "LOCAL GOLD V1.0",
       "status": "PASS",
       "errors": [],
-      "duration_seconds": 0.108
+      "duration_seconds": 0.117
     },
     {
       "backend": "LOCAL",
@@ -250,7 +250,7 @@
       "expected_source": "LOCAL GOLD V1.0",
       "status": "PASS",
       "errors": [],
-      "duration_seconds": 0.174
+      "duration_seconds": 0.144
     },
     {
       "backend": "LOCAL",
@@ -259,7 +259,7 @@
       "expected_source": "LOCAL GOLD V1.0",
       "status": "PASS",
       "errors": [],
-      "duration_seconds": 0.11
+      "duration_seconds": 0.137
     },
     {
       "backend": "LOCAL",
@@ -268,7 +268,7 @@
       "expected_source": "LOCAL GOLD V1.0",
       "status": "PASS",
       "errors": [],
-      "duration_seconds": 0.126
+      "duration_seconds": 0.282
     },
     {
       "backend": "LOCAL",
@@ -277,7 +277,7 @@
       "expected_source": "LOCAL Structured Streaming",
       "status": "PASS",
       "errors": [],
-      "duration_seconds": 0.007
+      "duration_seconds": 0.022
     },
     {
       "backend": "LOCAL",
@@ -286,7 +286,7 @@
       "expected_source": "LOCAL GOLD V1.0",
       "status": "PASS",
       "errors": [],
-      "duration_seconds": 0.271
+      "duration_seconds": 0.418
     },
     {
       "backend": "LOCAL",
@@ -295,7 +295,7 @@
       "expected_source": "LOCAL GOLD V1.0",
       "status": "PASS",
       "errors": [],
-      "duration_seconds": 0.157
+      "duration_seconds": 0.182
     }
   ]
 }

@@ -1,52 +1,68 @@
-﻿# Python
+﻿@'
+# ==========================================
+# SMART ENERGY BIG DATA V2
+# ==========================================
+
+# Python
 .venv/
 venv/
 __pycache__/
 *.py[cod]
 .pytest_cache/
-
-# Environment
-.env
-.env.local
+.mypy_cache/
+.ruff_cache/
 
 # IDE
 .vscode/
 .idea/
 
-# Generated datasets
-04_data/**/*.parquet
-04_data/**/*.json
-04_data/**/*.jsonl
-04_data/**/*.csv
-04_data/streaming/checkpoints/
-04_data/streaming/inbox/
-04_data/streaming/metrics/
+# Environment and credentials
+.env
+.env.*
+!.env.example
+*.pem
+*.pfx
+*.key
 
-# Spark
+# Generated data and streaming checkpoints
+/04_data/
+
+# Logs and runtime
+/08_logs/
 spark-warehouse/
 metastore_db/
 derby.log
 *.crc
 _SUCCESS
-
-# Logs
-08_logs/
 *.log
+*.tmp
 
-# OS
-.DS_Store
-Thumbs.db
-.venv/
-__pycache__/
-*.pyc
-
-04_data/
-08_logs/
-
+# Backup and archive
 _archive/
-
+backup/
 *.bak
 *.bak_*
+*.patch
+*.bundle
 
-.env
-.env.local
+# Release packages
+/10_release/
+/01_docs/delivery/
+*.zip
+
+# Large generated benchmark artifacts
+/06_tests/evidence/M17/charts/
+/06_tests/evidence/M17/runs/
+/06_tests/evidence/M18/charts/
+/06_tests/evidence/M15/storage_test/
+
+# Failed intermediate evidence
+**/failed_attempt.json
+
+# Operating system
+.DS_Store
+Thumbs.db
+Desktop.ini
+'@ | Set-Content .gitignore -Encoding ASCII
+
+Write-Host "V2_GITIGNORE_PASS"

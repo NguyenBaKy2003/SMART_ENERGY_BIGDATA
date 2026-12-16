@@ -16,7 +16,7 @@ sys.path.insert(0, str(ROOT / "03_src"))
 
 from common.spark_session import create_spark
 
-from batch.bronze_ingestion import validate_schema
+from batch.bronze_rules import validate_schema
 
 from storage.storage_paths import StoragePaths
 

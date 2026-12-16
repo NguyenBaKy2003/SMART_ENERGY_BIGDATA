@@ -1,2 +1,0 @@
-﻿profile,input_rows,raw_size_mib,meter_size_mib,input_partitions,baseline_runs,optimized_runs,baseline_median_seconds,optimized_median_seconds,baseline_median_total_seconds,optimized_median_total_seconds,baseline_mean_seconds,optimized_mean_seconds,baseline_stdev_seconds,optimized_stdev_seconds,baseline_throughput,optimized_throughput,speedup,runtime_reduction_pct,result_equal,status
-SMALL,576000,11.8112,0.0073,3,3,3,1.189796,1.068658,1.505162,1.435632,1.372401,1.179638,0.346865,0.343953,484116.6,538993.77,1.1134,10.1814,True,PASS
