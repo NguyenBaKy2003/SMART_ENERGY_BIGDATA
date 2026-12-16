@@ -1,0 +1,12 @@
+{
+  "module": "M14",
+  "hdfs_uri": "hdfs://localhost:9000",
+  "output": "hdfs://localhost:9000/smart_energy/tests/spark_parquet",
+  "filesystem": "hdfs",
+  "spark_version": "3.5.3",
+  "source_rows": 3,
+  "readback_rows": 3,
+  "data_reconciliation": "PASS",
+  "checked_at_utc": "2026-12-15T17:55:36.214079+00:00",
+  "status": "PASS"
+}

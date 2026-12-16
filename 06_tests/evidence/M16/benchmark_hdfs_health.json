@@ -1,0 +1,34 @@
+﻿{
+    "module":  "M16.06",
+    "hdfs_path":  "/smart_energy/benchmarks/generator_v2",
+    "total_directories":  13,
+    "total_files":  15,
+    "total_bytes":  200542168,
+    "total_mib":  191.2519,
+    "healthy":  true,
+    "zero_missing_blocks":  true,
+    "zero_corrupt_blocks":  true,
+    "zero_under_replicated":  true,
+    "profiles":  [
+                     {
+                         "profile":  "LARGE",
+                         "logical_bytes":  125322525,
+                         "physical_bytes":  125322525,
+                         "size_mib":  119.5169
+                     },
+                     {
+                         "profile":  "MEDIUM",
+                         "logical_bytes":  62511773,
+                         "physical_bytes":  62511773,
+                         "size_mib":  59.6159
+                     },
+                     {
+                         "profile":  "SMALL",
+                         "logical_bytes":  12707870,
+                         "physical_bytes":  12707870,
+                         "size_mib":  12.1192
+                     }
+                 ],
+    "checked_at_utc":  "2026-12-16T01:49:34.1858929Z",
+    "status":  "PASS"
+}

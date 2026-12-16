@@ -1,0 +1,42 @@
+﻿Configured Capacity: 1081101176832 (1006.85 GB)
+Present Capacity: 1006839963648 (937.69 GB)
+DFS Remaining: 1006710870016 (937.57 GB)
+DFS Used: 129093632 (123.11 MB)
+DFS Used%: 0.01%
+Replicated Blocks:
+	Under replicated blocks: 0
+	Blocks with corrupt replicas: 0
+	Missing blocks: 0
+	Missing blocks (with replication factor 1): 0
+	Low redundancy blocks with highest priority to recover: 0
+	Pending deletion blocks: 0
+Erasure Coded Block Groups: 
+	Low redundancy block groups: 0
+	Block groups with corrupt internal blocks: 0
+	Missing block groups: 0
+	Low redundancy blocks with highest priority to recover: 0
+	Pending deletion blocks: 0
+
+-------------------------------------------------
+Live datanodes (1):
+
+Name: 172.21.0.3:9866 (smart-energy-datanode.smart-energy-hdfs_hdfs_network)
+Hostname: localhost
+Decommission Status : Normal
+Configured Capacity: 1081101176832 (1006.85 GB)
+DFS Used: 129093632 (123.11 MB)
+Non DFS Used: 19268857856 (17.95 GB)
+DFS Remaining: 1006710870016 (937.57 GB)
+DFS Used%: 0.01%
+DFS Remaining%: 93.12%
+Configured Cache Capacity: 0 (0 B)
+Cache Used: 0 (0 B)
+Cache Remaining: 0 (0 B)
+Cache Used%: 100.00%
+Cache Remaining%: 0.00%
+Xceivers: 0
+Last contact: Tue Dec 15 18:26:34 UTC 2026
+Last Block Report: Tue Dec 15 17:40:40 UTC 2026
+Num of Blocks: 20
+
+

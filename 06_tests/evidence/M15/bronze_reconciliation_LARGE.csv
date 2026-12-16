@@ -1,0 +1,7 @@
+﻿"Metric","LOCAL","HDFS","Status"
+"source_rows","5760000","5760000","PASS"
+"target_rows","5760000","5760000","PASS"
+"unique_events","5702400","5702400","PASS"
+"duplicate_rows","57600","57600","PASS"
+"meters","2000","2000","PASS"
+"date_partitions","60","60","PASS"

@@ -1,4 +1,4 @@
-import argparse
+﻿import argparse
 import json
 import sys
 import time
@@ -322,7 +322,7 @@ def generate_meter_readings(
 
     return readings, truth
 
-# Xây dựng Parquet Writer
+# XÃ¢y dá»±ng Parquet Writer
 def generate(profile_name):
 
     started = time.perf_counter()
@@ -750,15 +750,7 @@ if __name__ == "__main__":
 
         "--profile",
 
-        choices=[
-
-            "DEV",
-
-            "TEST",
-
-            "LARGE"
-
-        ],
+        choices=list(load_config()["profiles"].keys()),
 
         default="DEV"
 

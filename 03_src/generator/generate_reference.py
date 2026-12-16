@@ -1,4 +1,4 @@
-import argparse 
+﻿import argparse 
 import sys
 from pathlib import Path
 
@@ -183,7 +183,7 @@ def main():
     parser.add_argument(
         "--profile",
         default="DEV",
-        choices=["DEV", "TEST", "LARGE"]
+        choices=list(load_config()["profiles"].keys())
     )
 
     args = parser.parse_args()

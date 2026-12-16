@@ -1,0 +1,14 @@
+{
+  "module": "M15.05",
+  "legacy_module": "M04",
+  "profile": "LARGE",
+  "storage_mode": "HDFS",
+  "batch_id": "e582f1a4-f52f-4869-b5ee-bac78f68be34",
+  "source_path": "hdfs://localhost:9000/smart_energy/raw/LARGE/reading.parquet",
+  "target_path": "hdfs://localhost:9000/smart_energy/bronze/LARGE/reading",
+  "status": "FAIL",
+  "initialization_seconds": 7.059,
+  "error": "Bronze output already exists. Review before rerunning: hdfs://localhost:9000/smart_energy/bronze/LARGE/reading",
+  "duration_seconds": 7.604,
+  "checked_at_utc": "2026-12-15T18:30:45.896522+00:00"
+}

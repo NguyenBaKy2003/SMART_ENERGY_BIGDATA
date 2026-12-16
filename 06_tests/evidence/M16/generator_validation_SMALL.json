@@ -1,0 +1,240 @@
+{
+  "module": "M16.05",
+  "profile": "SMALL",
+  "path": "C:\\Hoc_Tap_TLU\\BigData\\SMART_ENERGY_BIGDATA\\04_data\\SMALL",
+  "generator_version": "2.0.0",
+  "generator_run_id": "8d52fbaf12264150a992b3f43d296ed9",
+  "random_seed": 42,
+  "meters": 200,
+  "expected_readings": 576000,
+  "raw_rows": 576000,
+  "unique_rows": 570240,
+  "duplicate_rows": 5760,
+  "missing_rows": 5760,
+  "ground_truth_rows": 28800,
+  "anomaly_distribution": {
+    "LATE": 11520,
+    "DUPLICATE": 5760,
+    "RESET": 2880,
+    "SPIKE": 2880,
+    "MISSING": 5760
+  },
+  "customer_distribution": {
+    "COMMERCIAL": 50,
+    "INDUSTRIAL": 30,
+    "RESIDENTIAL": 120
+  },
+  "zone_count": 10,
+  "tariff_count": 9,
+  "time_range_utc": {
+    "minimum": "2026-09-30T17:00:00Z",
+    "maximum": "2026-11-29T16:30:00Z"
+  },
+  "raw_size_bytes": 12384980,
+  "raw_size_mib": 11.8112,
+  "parquet_files": 1,
+  "parquet_row_groups": 6,
+  "spark_input_partitions": 3,
+  "generation_seconds": 0.88,
+  "source_files": [
+    {
+      "relative_path": "raw/reading.parquet",
+      "size_bytes": 12384980,
+      "sha256": "09766fb73e0fd52177eb7f58b29be6c9d90d6e23846a1ffdcacb221e2a7b60e2"
+    },
+    {
+      "relative_path": "ground_truth/anomaly.parquet",
+      "size_bytes": 312394,
+      "sha256": "cd320b9a739d7d9ad785eabdce327101c0a776e8316f197c570fb76a7e7ffe38"
+    },
+    {
+      "relative_path": "reference/meter.csv",
+      "size_bytes": 7678,
+      "sha256": "351c2be8ee89ef2694575075fa1fc1e157adf978e9204aa0d8fe2bfc460b80c1"
+    },
+    {
+      "relative_path": "reference/tariff.csv",
+      "size_bytes": 258,
+      "sha256": "4d3cb3ca1eb65a7cc4973c2ac7f37d78a70c14db0816b4f6a3d395c1c5039e1f"
+    }
+  ],
+  "executed_checks": 34,
+  "passed": 34,
+  "failed": 0,
+  "error": null,
+  "checks": [
+    {
+      "check": "GENERATOR_VERSION",
+      "status": "PASS",
+      "detail": "2.0.0"
+    },
+    {
+      "check": "MANIFEST_CONFIGURATION",
+      "status": "PASS",
+      "detail": "576000"
+    },
+    {
+      "check": "FILE_INVENTORY",
+      "status": "PASS",
+      "detail": "4"
+    },
+    {
+      "check": "SHA256_raw/reading.parquet",
+      "status": "PASS",
+      "detail": "12384980"
+    },
+    {
+      "check": "SHA256_ground_truth/anomaly.parquet",
+      "status": "PASS",
+      "detail": "312394"
+    },
+    {
+      "check": "SHA256_reference/meter.csv",
+      "status": "PASS",
+      "detail": "7678"
+    },
+    {
+      "check": "SHA256_reference/tariff.csv",
+      "status": "PASS",
+      "detail": "258"
+    },
+    {
+      "check": "GROUND_TRUTH_PHYSICAL_SCHEMA",
+      "status": "PASS",
+      "detail": "{'event_id': 'bigint', 'meter_id': 'string', 'start': 'timestamp', 'end': 'timestamp', 'type': 'string'}"
+    },
+    {
+      "check": "READING_SCHEMA",
+      "status": "PASS",
+      "detail": "{'event_id': 'bigint', 'meter_id': 'string', 'event_time': 'timestamp', 'ingest_time': 'timestamp', 'kwh_total': 'double'}"
+    },
+    {
+      "check": "RAW_ROWS",
+      "status": "PASS",
+      "detail": "576000"
+    },
+    {
+      "check": "GROUND_TRUTH_ROWS",
+      "status": "PASS",
+      "detail": "28800"
+    },
+    {
+      "check": "INVALID_RAW_ROWS",
+      "status": "PASS",
+      "detail": "0"
+    },
+    {
+      "check": "UNIQUE_EVENT_IDS",
+      "status": "PASS",
+      "detail": "570240"
+    },
+    {
+      "check": "DUPLICATE_ROWS",
+      "status": "PASS",
+      "detail": "5760"
+    },
+    {
+      "check": "EXACT_DUPLICATE_CONTENT",
+      "status": "PASS",
+      "detail": "570240"
+    },
+    {
+      "check": "MISSING_READINGS",
+      "status": "PASS",
+      "detail": "5760"
+    },
+    {
+      "check": "METER_REFERENCE",
+      "status": "PASS",
+      "detail": "200"
+    },
+    {
+      "check": "CUSTOMER_DISTRIBUTION",
+      "status": "PASS",
+      "detail": "{'COMMERCIAL': 50, 'INDUSTRIAL': 30, 'RESIDENTIAL': 120}"
+    },
+    {
+      "check": "ZONE_COUNT",
+      "status": "PASS",
+      "detail": "10"
+    },
+    {
+      "check": "READING_METER_FOREIGN_KEY",
+      "status": "PASS",
+      "detail": "0"
+    },
+    {
+      "check": "TARIFF_REFERENCE",
+      "status": "PASS",
+      "detail": "9"
+    },
+    {
+      "check": "UTC_TIME_RANGE",
+      "status": "PASS",
+      "detail": "{'minimum': '2026-09-30T17:00:00Z', 'maximum': '2026-11-29T16:30:00Z'}"
+    },
+    {
+      "check": "READING_INTERVAL_ALIGNMENT",
+      "status": "PASS",
+      "detail": "0"
+    },
+    {
+      "check": "LOCAL_OBSERVATION_DAYS",
+      "status": "PASS",
+      "detail": "60"
+    },
+    {
+      "check": "GROUND_TRUTH_REQUIRED_COLUMNS",
+      "status": "PASS",
+      "detail": "['event_id', 'meter_id', 'start', 'end', 'anomaly_type']"
+    },
+    {
+      "check": "GROUND_TRUTH_DISTRIBUTION",
+      "status": "PASS",
+      "detail": "{'LATE': 11520, 'DUPLICATE': 5760, 'RESET': 2880, 'SPIKE': 2880, 'MISSING': 5760}"
+    },
+    {
+      "check": "GROUND_TRUTH_UNIQUE_IDS",
+      "status": "PASS",
+      "detail": "28800"
+    },
+    {
+      "check": "GROUND_TRUTH_VALID_IDS",
+      "status": "PASS",
+      "detail": "0"
+    },
+    {
+      "check": "GROUND_TRUTH_METER_FK",
+      "status": "PASS",
+      "detail": "0"
+    },
+    {
+      "check": "MISSING_TRUTH_NOT_IN_RAW",
+      "status": "PASS",
+      "detail": "0"
+    },
+    {
+      "check": "NONMISSING_TRUTH_PRESENT",
+      "status": "PASS",
+      "detail": "0"
+    },
+    {
+      "check": "DUPLICATE_TRUTH_RECONCILIATION",
+      "status": "PASS",
+      "detail": "{'unmatched_duplicate': 0, 'missing_duplicate': 0, 'invalid_multiplicity': 0}"
+    },
+    {
+      "check": "LATE_TRUTH_RECONCILIATION",
+      "status": "PASS",
+      "detail": "{'false_positive': 0, 'false_negative': 0}"
+    },
+    {
+      "check": "PARQUET_METADATA_ROWS",
+      "status": "PASS",
+      "detail": "576000"
+    }
+  ],
+  "duration_seconds": 25.063,
+  "checked_at_utc": "2026-12-16T01:41:32.300353+00:00",
+  "status": "PASS"
+}

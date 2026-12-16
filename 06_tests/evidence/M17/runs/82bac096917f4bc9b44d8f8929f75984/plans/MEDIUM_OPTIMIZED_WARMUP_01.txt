@@ -1,0 +1,14 @@
+*(4) HashAggregate(keys=[zone_id#834, customer_type#835], functions=[count(1), min(kwh_total#823), max(kwh_total#823), avg(kwh_total#823), count(distinct meter_id#820)], output=[zone_id#834, customer_type#835, reading_count#856L, active_meters#857L, min_register_kwh#859, max_register_kwh#861, avg_register_kwh#863])
++- Exchange hashpartitioning(zone_id#834, customer_type#835, 16), ENSURE_REQUIREMENTS, [plan_id=1257]
+   +- *(3) HashAggregate(keys=[zone_id#834, customer_type#835], functions=[merge_count(1), merge_min(kwh_total#823), merge_max(kwh_total#823), merge_avg(kwh_total#823), partial_count(distinct meter_id#820)], output=[zone_id#834, customer_type#835, count#873L, min#875, max#877, sum#880, count#881L, count#884L])
+      +- *(3) HashAggregate(keys=[zone_id#834, customer_type#835, meter_id#820], functions=[merge_count(1), merge_min(kwh_total#823), merge_max(kwh_total#823), merge_avg(kwh_total#823)], output=[zone_id#834, customer_type#835, meter_id#820, count#873L, min#875, max#877, sum#880, count#881L])
+         +- Exchange hashpartitioning(zone_id#834, customer_type#835, meter_id#820, 16), ENSURE_REQUIREMENTS, [plan_id=1252]
+            +- *(2) HashAggregate(keys=[zone_id#834, customer_type#835, meter_id#820], functions=[partial_count(1), partial_min(kwh_total#823), partial_max(kwh_total#823), partial_avg(kwh_total#823)], output=[zone_id#834, customer_type#835, meter_id#820, count#873L, min#875, max#877, sum#880, count#881L])
+               +- *(2) Project [meter_id#820, kwh_total#823, zone_id#834, customer_type#835]
+                  +- *(2) BroadcastHashJoin [meter_id#820], [meter_id#833], Inner, BuildRight, false
+                     :- *(2) Filter isnotnull(meter_id#820)
+                     :  +- *(2) ColumnarToRow
+                     :     +- FileScan parquet [meter_id#820,kwh_total#823] Batched: true, DataFilters: [isnotnull(meter_id#820)], Format: Parquet, Location: InMemoryFileIndex(1 paths)[hdfs://localhost:9000/smart_energy/benchmarks/generator_v2/MEDIUM/raw/..., PartitionFilters: [], PushedFilters: [IsNotNull(meter_id)], ReadSchema: struct<meter_id:string,kwh_total:double>
+                     +- BroadcastExchange HashedRelationBroadcastMode(List(input[0, string, false]),false), [plan_id=1246]
+                        +- *(1) Filter isnotnull(meter_id#833)
+                           +- FileScan csv [meter_id#833,zone_id#834,customer_type#835] Batched: false, DataFilters: [isnotnull(meter_id#833)], Format: CSV, Location: InMemoryFileIndex(1 paths)[hdfs://localhost:9000/smart_energy/benchmarks/generator_v2/MEDIUM/refe..., PartitionFilters: [], PushedFilters: [IsNotNull(meter_id)], ReadSchema: struct<meter_id:string,zone_id:string,customer_type:string>

@@ -1,0 +1,159 @@
+{
+  "module": "M15.07",
+  "legacy_module": "M06",
+  "profile": "LARGE",
+  "batch_id": "a469dbf9-0c1c-4f51-b7bb-88bc96f9a7cc",
+  "storage_mode": "HDFS",
+  "source_path": "hdfs://localhost:9000/smart_energy/silver/LARGE/quality",
+  "target_path": "hdfs://localhost:9000/smart_energy/silver/LARGE/consumption",
+  "capacity_multiplier": 1.2,
+  "status": "PASS",
+  "initialization_seconds": 6.426,
+  "quality_batch_id": "7cf30a96-b284-4c34-a1e2-f3a1877311cf",
+  "write_seconds": 24.364,
+  "rows": 5702400,
+  "valid_intervals": 5614998,
+  "total_consumption_kwh": 64308206.82542345,
+  "unallocated_gap_kwh": 1303874.358720999,
+  "max_meter_kw": 897.0345200000011,
+  "mean_meter_kw": 22.905869895384985,
+  "capacity_alerts": 28481,
+  "filesystem": "hdfs",
+  "source_rows": 5702400,
+  "date_partitions": 60,
+  "parquet_file_count": 60,
+  "storage": {
+    "size_bytes": 265554842,
+    "size_mib": 253.2528,
+    "file_count": 61,
+    "directory_count": 61,
+    "space_consumed_bytes": 265554842
+  },
+  "replication": 1,
+  "business_tests_passed": 8,
+  "executed_checks": 23,
+  "passed": 23,
+  "failed": 0,
+  "checks": [
+    {
+      "check": "SOURCE_EXISTS",
+      "status": "PASS",
+      "detail": "hdfs://localhost:9000/smart_energy/silver/LARGE/quality"
+    },
+    {
+      "check": "SOURCE_SUCCESS_MARKER",
+      "status": "PASS",
+      "detail": "hdfs://localhost:9000/smart_energy/silver/LARGE/quality"
+    },
+    {
+      "check": "SOURCE_HDFS_SCHEME",
+      "status": "PASS",
+      "detail": "hdfs://localhost:9000/smart_energy/silver/LARGE/quality"
+    },
+    {
+      "check": "TARGET_HDFS_SCHEME",
+      "status": "PASS",
+      "detail": "hdfs://localhost:9000/smart_energy/silver/LARGE/consumption"
+    },
+    {
+      "check": "QUALITY_ACCEPTANCE",
+      "status": "PASS",
+      "detail": "7cf30a96-b284-4c34-a1e2-f3a1877311cf"
+    },
+    {
+      "check": "SOURCE_ROW_COUNT",
+      "status": "PASS",
+      "detail": "5702400"
+    },
+    {
+      "check": "ROW_RECONCILIATION",
+      "status": "PASS",
+      "detail": "5702400"
+    },
+    {
+      "check": "NEGATIVE_CONSUMPTION",
+      "status": "PASS",
+      "detail": "Violations=0"
+    },
+    {
+      "check": "INVALID_INTERVAL_ALLOCATION",
+      "status": "PASS",
+      "detail": "Violations=0"
+    },
+    {
+      "check": "INCOMPLETE_VALID_INTERVAL",
+      "status": "PASS",
+      "detail": "Violations=0"
+    },
+    {
+      "check": "POWER_FORMULA_ERROR",
+      "status": "PASS",
+      "detail": "Violations=0"
+    },
+    {
+      "check": "GAP_ALLOCATION_ERROR",
+      "status": "PASS",
+      "detail": "Violations=0"
+    },
+    {
+      "check": "RESET_ALLOCATION_ERROR",
+      "status": "PASS",
+      "detail": "Violations=0"
+    },
+    {
+      "check": "CAPACITY_ALERT_ERROR",
+      "status": "PASS",
+      "detail": "Violations=0"
+    },
+    {
+      "check": "VALID_INTERVAL_COUNT",
+      "status": "PASS",
+      "detail": "5614998"
+    },
+    {
+      "check": "CONSUMPTION_COLUMN_COUNT",
+      "status": "PASS",
+      "detail": "27"
+    },
+    {
+      "check": "UNIQUE_EVENT_ID",
+      "status": "PASS",
+      "detail": "5702400"
+    },
+    {
+      "check": "UNIQUE_METER_TIMESTAMP",
+      "status": "PASS",
+      "detail": "5702400"
+    },
+    {
+      "check": "POSITIVE_TOTAL_CONSUMPTION",
+      "status": "PASS",
+      "detail": "64308206.82542345"
+    },
+    {
+      "check": "DATE_PARTITIONS",
+      "status": "PASS",
+      "detail": "60"
+    },
+    {
+      "check": "HDFS_PARQUET_FILES",
+      "status": "PASS",
+      "detail": "60"
+    },
+    {
+      "check": "HDFS_REPLICATION",
+      "status": "PASS",
+      "detail": "Replication factor = 1"
+    },
+    {
+      "check": "TARGET_SUCCESS_MARKER",
+      "status": "PASS",
+      "detail": "hdfs://localhost:9000/smart_energy/silver/LARGE/consumption"
+    }
+  ],
+  "processing_seconds": 43.957,
+  "duration_seconds": 50.389,
+  "rows_per_second": 129726.1,
+  "hdfs_manifest_path": "hdfs://localhost:9000/smart_energy/manifests/LARGE/consumption_a469dbf9-0c1c-4f51-b7bb-88bc96f9a7cc.json",
+  "checked_at_utc": "2026-12-15T18:42:11.461407+00:00"
+}

@@ -1,0 +1,398 @@
+{
+  "module": "M15.11",
+  "profile": "LARGE",
+  "run_id": "19f41b440dc34262916f175c06558941",
+  "source_storage": "HDFS",
+  "target_storage": "LOCAL_SERVING",
+  "serving_root": "C:\\Hoc_Tap_TLU\\BigData\\SMART_ENERGY_BIGDATA\\04_data\\serving_hdfs\\LARGE",
+  "status": "PASS",
+  "dataset_count": 13,
+  "total_rows": 390800,
+  "total_parquet_files": 21,
+  "total_bytes": 21919173,
+  "total_mib": 20.9038,
+  "upstream_manifests": [
+    {
+      "filename": "aggregation_manifest.json",
+      "source": "hdfs://localhost:9000/smart_energy/manifests/LARGE/aggregation_1435fee1-aa84-4f3b-8773-d762b35d4b8f.json",
+      "size_bytes": 11095,
+      "sha256": "9958bbef3945f5d1828edb5648d654dafea3e47970f11e6356524727a1f1efd3",
+      "checksum_match": true
+    },
+    {
+      "filename": "cost_manifest.json",
+      "source": "hdfs://localhost:9000/smart_energy/manifests/LARGE/cost_984ded3f-221e-41fa-a9fc-52494a277a01.json",
+      "size_bytes": 10611,
+      "sha256": "cc7a9ad0cb8970c2b25e8b76c0054b62b6ed1c9cc3cebb5fa79fbea93a8cf405",
+      "checksum_match": true
+    },
+    {
+      "filename": "anomaly_manifest.json",
+      "source": "hdfs://localhost:9000/smart_energy/manifests/LARGE/anomaly_a6b222fc-f359-4c99-93f2-0e02edfde013.json",
+      "size_bytes": 11980,
+      "sha256": "38f512dbeddcc527925b7f00fb1562d47ecbe23c16b250f3d840716e340ae5e0",
+      "checksum_match": true
+    }
+  ],
+  "datasets": [
+    {
+      "dataset": "gold_daily",
+      "hdfs_path": "hdfs://localhost:9000/smart_energy/gold/LARGE/gold_daily",
+      "hdfs_rows": 60,
+      "serving_rows": 60,
+      "columns": 11,
+      "parquet_files": 1,
+      "size_bytes": 6647,
+      "size_mib": 0.0063,
+      "schema_match": true,
+      "checksum_match": true,
+      "files": [
+        {
+          "filename": "part-00000-f6361196-99ea-4808-ba28-50c54cb8982d-c000.snappy.parquet",
+          "source": "hdfs://localhost:9000/smart_energy/gold/LARGE/gold_daily/part-00000-f6361196-99ea-4808-ba28-50c54cb8982d-c000.snappy.parquet",
+          "size_bytes": 6647,
+          "sha256": "79223aec7faaa5f379039e8e0682152b15304510b50acdfe845dec27c397f5e3",
+          "checksum_match": true
+        }
+      ],
+      "duration_seconds": 5.518,
+      "status": "PASS"
+    },
+    {
+      "dataset": "gold_zone_daily",
+      "hdfs_path": "hdfs://localhost:9000/smart_energy/gold/LARGE/gold_zone_daily",
+      "hdfs_rows": 600,
+      "serving_rows": 600,
+      "columns": 12,
+      "parquet_files": 1,
+      "size_bytes": 23773,
+      "size_mib": 0.0227,
+      "schema_match": true,
+      "checksum_match": true,
+      "files": [
+        {
+          "filename": "part-00000-adbcd9e2-7a41-4a09-9d6b-a3760413cb45-c000.snappy.parquet",
+          "source": "hdfs://localhost:9000/smart_energy/gold/LARGE/gold_zone_daily/part-00000-adbcd9e2-7a41-4a09-9d6b-a3760413cb45-c000.snappy.parquet",
+          "size_bytes": 23773,
+          "sha256": "248c4883ed8ad5413fb0160edda5087256a93cf85f7592df075f1bd08e815fd6",
+          "checksum_match": true
+        }
+      ],
+      "duration_seconds": 0.749,
+      "status": "PASS"
+    },
+    {
+      "dataset": "gold_customer_daily",
+      "hdfs_path": "hdfs://localhost:9000/smart_energy/gold/LARGE/gold_customer_daily",
+      "hdfs_rows": 180,
+      "serving_rows": 180,
+      "columns": 12,
+      "parquet_files": 1,
+      "size_bytes": 12669,
+      "size_mib": 0.0121,
+      "schema_match": true,
+      "checksum_match": true,
+      "files": [
+        {
+          "filename": "part-00000-2dfbab99-a922-4a2d-86fa-45cedb88f448-c000.snappy.parquet",
+          "source": "hdfs://localhost:9000/smart_energy/gold/LARGE/gold_customer_daily/part-00000-2dfbab99-a922-4a2d-86fa-45cedb88f448-c000.snappy.parquet",
+          "size_bytes": 12669,
+          "sha256": "948ab2f5dca1e128a6649cc024dfde2712a2c9b6c9064c98bdc0fe8c88e86d7f",
+          "checksum_match": true
+        }
+      ],
+      "duration_seconds": 0.732,
+      "status": "PASS"
+    },
+    {
+      "dataset": "gold_meter_daily",
+      "hdfs_path": "hdfs://localhost:9000/smart_energy/gold/LARGE/gold_meter_daily",
+      "hdfs_rows": 120000,
+      "serving_rows": 120000,
+      "columns": 13,
+      "parquet_files": 1,
+      "size_bytes": 1605761,
+      "size_mib": 1.5314,
+      "schema_match": true,
+      "checksum_match": true,
+      "files": [
+        {
+          "filename": "part-00000-4c8ae4c9-e409-4506-863c-829e764452cc-c000.snappy.parquet",
+          "source": "hdfs://localhost:9000/smart_energy/gold/LARGE/gold_meter_daily/part-00000-4c8ae4c9-e409-4506-863c-829e764452cc-c000.snappy.parquet",
+          "size_bytes": 1605761,
+          "sha256": "2c6322899611ff181d749559509fce7be024afae843f182826cf3f997d8c0fc8",
+          "checksum_match": true
+        }
+      ],
+      "duration_seconds": 0.762,
+      "status": "PASS"
+    },
+    {
+      "dataset": "gold_zone_interval",
+      "hdfs_path": "hdfs://localhost:9000/smart_energy/gold/LARGE/gold_zone_interval",
+      "hdfs_rows": 28800,
+      "serving_rows": 28800,
+      "columns": 11,
+      "parquet_files": 1,
+      "size_bytes": 649835,
+      "size_mib": 0.6197,
+      "schema_match": true,
+      "checksum_match": true,
+      "files": [
+        {
+          "filename": "part-00000-1dfce010-cf3c-4316-a461-c08641589cbe-c000.snappy.parquet",
+          "source": "hdfs://localhost:9000/smart_energy/gold/LARGE/gold_zone_interval/part-00000-1dfce010-cf3c-4316-a461-c08641589cbe-c000.snappy.parquet",
+          "size_bytes": 649835,
+          "sha256": "2172fa260af0e7665881505503e9aaab36e211729bce0759e681f870d9738d7c",
+          "checksum_match": true
+        }
+      ],
+      "duration_seconds": 0.663,
+      "status": "PASS"
+    },
+    {
+      "dataset": "gold_zone_peak",
+      "hdfs_path": "hdfs://localhost:9000/smart_energy/gold/LARGE/gold_zone_peak",
+      "hdfs_rows": 600,
+      "serving_rows": 600,
+      "columns": 9,
+      "parquet_files": 1,
+      "size_bytes": 14323,
+      "size_mib": 0.0137,
+      "schema_match": true,
+      "checksum_match": true,
+      "files": [
+        {
+          "filename": "part-00000-0ff45d7a-7abd-4cfd-8893-16f439ad01c9-c000.snappy.parquet",
+          "source": "hdfs://localhost:9000/smart_energy/gold/LARGE/gold_zone_peak/part-00000-0ff45d7a-7abd-4cfd-8893-16f439ad01c9-c000.snappy.parquet",
+          "size_bytes": 14323,
+          "sha256": "acc7a6ed0c896e16e9c474ec29145a018618b8dc5f0d8d8346d980278f425bc5",
+          "checksum_match": true
+        }
+      ],
+      "duration_seconds": 0.399,
+      "status": "PASS"
+    },
+    {
+      "dataset": "gold_cost_daily",
+      "hdfs_path": "hdfs://localhost:9000/smart_energy/gold/LARGE/gold_cost_daily",
+      "hdfs_rows": 60,
+      "serving_rows": 60,
+      "columns": 4,
+      "parquet_files": 1,
+      "size_bytes": 2835,
+      "size_mib": 0.0027,
+      "schema_match": true,
+      "checksum_match": true,
+      "files": [
+        {
+          "filename": "part-00000-2f17e27b-f622-4125-bf45-4562ab170380-c000.snappy.parquet",
+          "source": "hdfs://localhost:9000/smart_energy/gold/LARGE/gold_cost_daily/part-00000-2f17e27b-f622-4125-bf45-4562ab170380-c000.snappy.parquet",
+          "size_bytes": 2835,
+          "sha256": "55ab72410a8b180a6985dff311ec1963ce3aa549e6f5998f4c31051d7bc729af",
+          "checksum_match": true
+        }
+      ],
+      "duration_seconds": 0.341,
+      "status": "PASS"
+    },
+    {
+      "dataset": "gold_cost_zone",
+      "hdfs_path": "hdfs://localhost:9000/smart_energy/gold/LARGE/gold_cost_zone",
+      "hdfs_rows": 600,
+      "serving_rows": 600,
+      "columns": 5,
+      "parquet_files": 1,
+      "size_bytes": 13349,
+      "size_mib": 0.0127,
+      "schema_match": true,
+      "checksum_match": true,
+      "files": [
+        {
+          "filename": "part-00000-af4504f0-2dce-45d4-9e3c-655a072aa749-c000.snappy.parquet",
+          "source": "hdfs://localhost:9000/smart_energy/gold/LARGE/gold_cost_zone/part-00000-af4504f0-2dce-45d4-9e3c-655a072aa749-c000.snappy.parquet",
+          "size_bytes": 13349,
+          "sha256": "e089f7e3ba87043aa2e32527fe0d0864b0d784ab91531ce7ed18820678f1e767",
+          "checksum_match": true
+        }
+      ],
+      "duration_seconds": 0.356,
+      "status": "PASS"
+    },
+    {
+      "dataset": "gold_cost_customer",
+      "hdfs_path": "hdfs://localhost:9000/smart_energy/gold/LARGE/gold_cost_customer",
+      "hdfs_rows": 180,
+      "serving_rows": 180,
+      "columns": 5,
+      "parquet_files": 1,
+      "size_bytes": 5844,
+      "size_mib": 0.0056,
+      "schema_match": true,
+      "checksum_match": true,
+      "files": [
+        {
+          "filename": "part-00000-f3067c62-cb33-44a7-9a2b-9bbe36489426-c000.snappy.parquet",
+          "source": "hdfs://localhost:9000/smart_energy/gold/LARGE/gold_cost_customer/part-00000-f3067c62-cb33-44a7-9a2b-9bbe36489426-c000.snappy.parquet",
+          "size_bytes": 5844,
+          "sha256": "e6d3a2ada08dd2d66e435b81d79cff0f4e3ac6e9cef1cfe1ba044862c2f0fbfd",
+          "checksum_match": true
+        }
+      ],
+      "duration_seconds": 0.357,
+      "status": "PASS"
+    },
+    {
+      "dataset": "gold_cost_band",
+      "hdfs_path": "hdfs://localhost:9000/smart_energy/gold/LARGE/gold_cost_band",
+      "hdfs_rows": 540,
+      "serving_rows": 540,
+      "columns": 6,
+      "parquet_files": 1,
+      "size_bytes": 13690,
+      "size_mib": 0.0131,
+      "schema_match": true,
+      "checksum_match": true,
+      "files": [
+        {
+          "filename": "part-00000-813221e8-b36d-435d-af84-5d25c1887128-c000.snappy.parquet",
+          "source": "hdfs://localhost:9000/smart_energy/gold/LARGE/gold_cost_band/part-00000-813221e8-b36d-435d-af84-5d25c1887128-c000.snappy.parquet",
+          "size_bytes": 13690,
+          "sha256": "695a81caf40f35073e42ae01538bc0cbacefac6359fa82be17e76034a739fec9",
+          "checksum_match": true
+        }
+      ],
+      "duration_seconds": 0.454,
+      "status": "PASS"
+    },
+    {
+      "dataset": "gold_anomaly_daily",
+      "hdfs_path": "hdfs://localhost:9000/smart_energy/gold/LARGE/gold_anomaly_daily",
+      "hdfs_rows": 1800,
+      "serving_rows": 1800,
+      "columns": 10,
+      "parquet_files": 1,
+      "size_bytes": 22872,
+      "size_mib": 0.0218,
+      "schema_match": true,
+      "checksum_match": true,
+      "files": [
+        {
+          "filename": "part-00000-d5689353-43a2-4c57-b194-c9f9473fa17a-c000.snappy.parquet",
+          "source": "hdfs://localhost:9000/smart_energy/gold/LARGE/gold_anomaly_daily/part-00000-d5689353-43a2-4c57-b194-c9f9473fa17a-c000.snappy.parquet",
+          "size_bytes": 22872,
+          "sha256": "d8550dbc5b24b8901d7ae1080d7d9287dcb07cdd6e49ebb5f8d75786f351b220",
+          "checksum_match": true
+        }
+      ],
+      "duration_seconds": 0.508,
+      "status": "PASS"
+    },
+    {
+      "dataset": "gold_anomaly_events",
+      "hdfs_path": "hdfs://localhost:9000/smart_energy/gold/LARGE/gold_anomaly_events",
+      "hdfs_rows": 237376,
+      "serving_rows": 237376,
+      "columns": 38,
+      "parquet_files": 6,
+      "size_bytes": 19537288,
+      "size_mib": 18.6322,
+      "schema_match": true,
+      "checksum_match": true,
+      "files": [
+        {
+          "filename": "part-00000-b5ff7a57-88af-45a1-9711-999de0847d5c-c000.snappy.parquet",
+          "source": "hdfs://localhost:9000/smart_energy/gold/LARGE/gold_anomaly_events/part-00000-b5ff7a57-88af-45a1-9711-999de0847d5c-c000.snappy.parquet",
+          "size_bytes": 10285378,
+          "sha256": "b792568df6e2e11b13adeab067d3fd8f84548172cd0cd45086b4d5791b6b4290",
+          "checksum_match": true
+        },
+        {
+          "filename": "part-00001-b5ff7a57-88af-45a1-9711-999de0847d5c-c000.snappy.parquet",
+          "source": "hdfs://localhost:9000/smart_energy/gold/LARGE/gold_anomaly_events/part-00001-b5ff7a57-88af-45a1-9711-999de0847d5c-c000.snappy.parquet",
+          "size_bytes": 2450428,
+          "sha256": "6548846f87f0d0f7503731ccd05582c15f94126de41f3b482c0080cf4ec2bf0a",
+          "checksum_match": true
+        },
+        {
+          "filename": "part-00002-b5ff7a57-88af-45a1-9711-999de0847d5c-c000.snappy.parquet",
+          "source": "hdfs://localhost:9000/smart_energy/gold/LARGE/gold_anomaly_events/part-00002-b5ff7a57-88af-45a1-9711-999de0847d5c-c000.snappy.parquet",
+          "size_bytes": 1852185,
+          "sha256": "030a6a02d7dbf4f33c5ff867d772b69126621eb3c9a68e6d8271c85aa0209a6a",
+          "checksum_match": true
+        },
+        {
+          "filename": "part-00003-b5ff7a57-88af-45a1-9711-999de0847d5c-c000.snappy.parquet",
+          "source": "hdfs://localhost:9000/smart_energy/gold/LARGE/gold_anomaly_events/part-00003-b5ff7a57-88af-45a1-9711-999de0847d5c-c000.snappy.parquet",
+          "size_bytes": 1847247,
+          "sha256": "62a060ededbc94851ba11fa74604b875bb0a7bce37687b65617b00e8b90f2250",
+          "checksum_match": true
+        },
+        {
+          "filename": "part-00004-b5ff7a57-88af-45a1-9711-999de0847d5c-c000.snappy.parquet",
+          "source": "hdfs://localhost:9000/smart_energy/gold/LARGE/gold_anomaly_events/part-00004-b5ff7a57-88af-45a1-9711-999de0847d5c-c000.snappy.parquet",
+          "size_bytes": 1959985,
+          "sha256": "e1cc03f28439e32c241b954881f25c17c5ecf7829fe0f7d7c5af91d863c08f8f",
+          "checksum_match": true
+        },
+        {
+          "filename": "part-00005-b5ff7a57-88af-45a1-9711-999de0847d5c-c000.snappy.parquet",
+          "source": "hdfs://localhost:9000/smart_energy/gold/LARGE/gold_anomaly_events/part-00005-b5ff7a57-88af-45a1-9711-999de0847d5c-c000.snappy.parquet",
+          "size_bytes": 1142065,
+          "sha256": "efca2e408e72219afe2936f6530750872bd4ace207c6124b2063fc46322b53c7",
+          "checksum_match": true
+        }
+      ],
+      "duration_seconds": 1.026,
+      "status": "PASS"
+    },
+    {
+      "dataset": "gold_anomaly_metrics",
+      "hdfs_path": "hdfs://localhost:9000/smart_energy/gold/LARGE/gold_anomaly_metrics",
+      "hdfs_rows": 4,
+      "serving_rows": 4,
+      "columns": 9,
+      "parquet_files": 4,
+      "size_bytes": 10287,
+      "size_mib": 0.0098,
+      "schema_match": true,
+      "checksum_match": true,
+      "files": [
+        {
+          "filename": "part-00000-7264d02b-67c8-4e5b-9662-2c9af1ed3ed5-c000.snappy.parquet",
+          "source": "hdfs://localhost:9000/smart_energy/gold/LARGE/gold_anomaly_metrics/part-00000-7264d02b-67c8-4e5b-9662-2c9af1ed3ed5-c000.snappy.parquet",
+          "size_bytes": 2567,
+          "sha256": "6592f960bac6befa1b60979b69956b43d438b0b786bb3f78d9eac80bbe8ce404",
+          "checksum_match": true
+        },
+        {
+          "filename": "part-00001-7264d02b-67c8-4e5b-9662-2c9af1ed3ed5-c000.snappy.parquet",
+          "source": "hdfs://localhost:9000/smart_energy/gold/LARGE/gold_anomaly_metrics/part-00001-7264d02b-67c8-4e5b-9662-2c9af1ed3ed5-c000.snappy.parquet",
+          "size_bytes": 2567,
+          "sha256": "0f49e832937ccf49d295dac81223d18e632094b68a322c9ce6ef132303326c53",
+          "checksum_match": true
+        },
+        {
+          "filename": "part-00002-7264d02b-67c8-4e5b-9662-2c9af1ed3ed5-c000.snappy.parquet",
+          "source": "hdfs://localhost:9000/smart_energy/gold/LARGE/gold_anomaly_metrics/part-00002-7264d02b-67c8-4e5b-9662-2c9af1ed3ed5-c000.snappy.parquet",
+          "size_bytes": 2587,
+          "sha256": "747d1ed5a73c6313cd70ebe6fe3ad1c19aa76bcdded3018bf7fc4c9445adaa01",
+          "checksum_match": true
+        },
+        {
+          "filename": "part-00003-7264d02b-67c8-4e5b-9662-2c9af1ed3ed5-c000.snappy.parquet",
+          "source": "hdfs://localhost:9000/smart_energy/gold/LARGE/gold_anomaly_metrics/part-00003-7264d02b-67c8-4e5b-9662-2c9af1ed3ed5-c000.snappy.parquet",
+          "size_bytes": 2566,
+          "sha256": "b15dc422a000498eb65d2c7cf7a1a64a92489bf17da4a14ef99da6b56f1d85c6",
+          "checksum_match": true
+        }
+      ],
+      "duration_seconds": 0.493,
+      "status": "PASS"
+    }
+  ],
+  "checksum_match": true,
+  "schema_match": true,
+  "duration_seconds": 18.18,
+  "checked_at_utc": "2026-12-15T19:15:24.369389+00:00"
+}

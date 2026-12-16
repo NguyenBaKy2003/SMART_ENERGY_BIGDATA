@@ -1,0 +1,411 @@
+{
+  "module": "M15.08",
+  "legacy_module": "M07",
+  "profile": "LARGE",
+  "batch_id": "1435fee1-aa84-4f3b-8773-d762b35d4b8f",
+  "storage_mode": "HDFS",
+  "source_path": "hdfs://localhost:9000/smart_energy/silver/LARGE/consumption",
+  "status": "PASS",
+  "initialization_seconds": 5.737,
+  "consumption_batch_id": "a469dbf9-0c1c-4f51-b7bb-88bc96f9a7cc",
+  "write_seconds": 13.896,
+  "filesystem": "hdfs",
+  "source_rows": 5702400,
+  "gold_datasets": {
+    "gold_daily": 60,
+    "gold_zone_daily": 600,
+    "gold_customer_daily": 180,
+    "gold_meter_daily": 120000,
+    "gold_zone_interval": 28800,
+    "gold_zone_peak": 600
+  },
+  "gold_dataset_count": 6,
+  "total_gold_rows": 150240,
+  "coverage": {
+    "expected_readings": 5760000,
+    "observed_readings": 5702400,
+    "missing_readings": 57600,
+    "valid_intervals": 5614998
+  },
+  "missing_rate": 0.01,
+  "reading_coverage": 0.99,
+  "valid_slot_coverage": 0.9748260416666666,
+  "total_consumption_kwh": 64308206.82542345,
+  "energy_reconciliation": {
+    "gold_daily": 64308206.82542299,
+    "gold_zone_daily": 64308206.825423,
+    "gold_customer_daily": 64308206.825422995,
+    "gold_meter_daily": 64308206.8254224
+  },
+  "maximum_zone_peak": {
+    "zone_id": "ZONE_10",
+    "event_date": "2026-11-19",
+    "peak_time_utc": "2026-11-19 11:30:00",
+    "peak_time_local": "2026-11-19 18:30:00",
+    "peak_demand_kw": 8177.492860000002,
+    "valid_meters": 199,
+    "expected_meters": 200,
+    "meter_coverage": 0.995,
+    "zone_capacity_kw": 9285.36
+  },
+  "gold_inventory": {
+    "gold_daily": {
+      "path": "hdfs://localhost:9000/smart_energy/gold/LARGE/gold_daily",
+      "rows": 60,
+      "columns": 11,
+      "grain": [
+        "event_date"
+      ],
+      "parquet_files": 1,
+      "spark_input_partitions": 1,
+      "size_bytes": 6647,
+      "size_mib": 0.0063,
+      "file_count": 2,
+      "directory_count": 1,
+      "space_consumed_bytes": 6647
+    },
+    "gold_zone_daily": {
+      "path": "hdfs://localhost:9000/smart_energy/gold/LARGE/gold_zone_daily",
+      "rows": 600,
+      "columns": 12,
+      "grain": [
+        "event_date",
+        "zone_id"
+      ],
+      "parquet_files": 1,
+      "spark_input_partitions": 1,
+      "size_bytes": 23773,
+      "size_mib": 0.0227,
+      "file_count": 2,
+      "directory_count": 1,
+      "space_consumed_bytes": 23773
+    },
+    "gold_customer_daily": {
+      "path": "hdfs://localhost:9000/smart_energy/gold/LARGE/gold_customer_daily",
+      "rows": 180,
+      "columns": 12,
+      "grain": [
+        "event_date",
+        "customer_type"
+      ],
+      "parquet_files": 1,
+      "spark_input_partitions": 1,
+      "size_bytes": 12669,
+      "size_mib": 0.0121,
+      "file_count": 2,
+      "directory_count": 1,
+      "space_consumed_bytes": 12669
+    },
+    "gold_meter_daily": {
+      "path": "hdfs://localhost:9000/smart_energy/gold/LARGE/gold_meter_daily",
+      "rows": 120000,
+      "columns": 13,
+      "grain": [
+        "meter_id",
+        "event_date"
+      ],
+      "parquet_files": 1,
+      "spark_input_partitions": 1,
+      "size_bytes": 1605761,
+      "size_mib": 1.5314,
+      "file_count": 2,
+      "directory_count": 1,
+      "space_consumed_bytes": 1605761
+    },
+    "gold_zone_interval": {
+      "path": "hdfs://localhost:9000/smart_energy/gold/LARGE/gold_zone_interval",
+      "rows": 28800,
+      "columns": 11,
+      "grain": [
+        "zone_id",
+        "event_time"
+      ],
+      "parquet_files": 1,
+      "spark_input_partitions": 1,
+      "size_bytes": 649835,
+      "size_mib": 0.6197,
+      "file_count": 2,
+      "directory_count": 1,
+      "space_consumed_bytes": 649835
+    },
+    "gold_zone_peak": {
+      "path": "hdfs://localhost:9000/smart_energy/gold/LARGE/gold_zone_peak",
+      "rows": 600,
+      "columns": 9,
+      "grain": [
+        "zone_id",
+        "event_date"
+      ],
+      "parquet_files": 1,
+      "spark_input_partitions": 1,
+      "size_bytes": 14323,
+      "size_mib": 0.0137,
+      "file_count": 2,
+      "directory_count": 1,
+      "space_consumed_bytes": 14323
+    }
+  },
+  "total_gold_bytes": 2313008,
+  "total_gold_mib": 2.2059,
+  "replication": 1,
+  "processing_seconds": 45.65,
+  "duration_seconds": 51.397,
+  "rows_per_second": 124915.35,
+  "executed_checks": 50,
+  "passed": 50,
+  "failed": 0,
+  "checks": [
+    {
+      "check": "SOURCE_EXISTS",
+      "status": "PASS",
+      "detail": "hdfs://localhost:9000/smart_energy/silver/LARGE/consumption"
+    },
+    {
+      "check": "SOURCE_SUCCESS_MARKER",
+      "status": "PASS",
+      "detail": "hdfs://localhost:9000/smart_energy/silver/LARGE/consumption"
+    },
+    {
+      "check": "METER_MASTER_EXISTS",
+      "status": "PASS",
+      "detail": "hdfs://localhost:9000/smart_energy/reference/LARGE/meter.csv"
+    },
+    {
+      "check": "SOURCE_HDFS_SCHEME",
+      "status": "PASS",
+      "detail": "hdfs://localhost:9000/smart_energy/silver/LARGE/consumption"
+    },
+    {
+      "check": "TARGET_HDFS_SCHEME",
+      "status": "PASS",
+      "detail": "All six Gold destinations"
+    },
+    {
+      "check": "CONSUMPTION_ACCEPTANCE",
+      "status": "PASS",
+      "detail": "a469dbf9-0c1c-4f51-b7bb-88bc96f9a7cc"
+    },
+    {
+      "check": "SOURCE_ROWS",
+      "status": "PASS",
+      "detail": "5702400"
+    },
+    {
+      "check": "METER_COUNT",
+      "status": "PASS",
+      "detail": "2000"
+    },
+    {
+      "check": "METER_UNIQUE_KEY",
+      "status": "PASS",
+      "detail": "2000"
+    },
+    {
+      "check": "gold_daily_ROW_COUNT",
+      "status": "PASS",
+      "detail": "60"
+    },
+    {
+      "check": "gold_daily_COLUMN_COUNT",
+      "status": "PASS",
+      "detail": "11"
+    },
+    {
+      "check": "gold_daily_UNIQUE_GRAIN",
+      "status": "PASS",
+      "detail": "['event_date']"
+    },
+    {
+      "check": "gold_daily_SUCCESS_MARKER",
+      "status": "PASS",
+      "detail": "hdfs://localhost:9000/smart_energy/gold/LARGE/gold_daily"
+    },
+    {
+      "check": "gold_daily_REPLICATION",
+      "status": "PASS",
+      "detail": "1 Parquet files"
+    },
+    {
+      "check": "gold_zone_daily_ROW_COUNT",
+      "status": "PASS",
+      "detail": "600"
+    },
+    {
+      "check": "gold_zone_daily_COLUMN_COUNT",
+      "status": "PASS",
+      "detail": "12"
+    },
+    {
+      "check": "gold_zone_daily_UNIQUE_GRAIN",
+      "status": "PASS",
+      "detail": "['event_date', 'zone_id']"
+    },
+    {
+      "check": "gold_zone_daily_SUCCESS_MARKER",
+      "status": "PASS",
+      "detail": "hdfs://localhost:9000/smart_energy/gold/LARGE/gold_zone_daily"
+    },
+    {
+      "check": "gold_zone_daily_REPLICATION",
+      "status": "PASS",
+      "detail": "1 Parquet files"
+    },
+    {
+      "check": "gold_customer_daily_ROW_COUNT",
+      "status": "PASS",
+      "detail": "180"
+    },
+    {
+      "check": "gold_customer_daily_COLUMN_COUNT",
+      "status": "PASS",
+      "detail": "12"
+    },
+    {
+      "check": "gold_customer_daily_UNIQUE_GRAIN",
+      "status": "PASS",
+      "detail": "['event_date', 'customer_type']"
+    },
+    {
+      "check": "gold_customer_daily_SUCCESS_MARKER",
+      "status": "PASS",
+      "detail": "hdfs://localhost:9000/smart_energy/gold/LARGE/gold_customer_daily"
+    },
+    {
+      "check": "gold_customer_daily_REPLICATION",
+      "status": "PASS",
+      "detail": "1 Parquet files"
+    },
+    {
+      "check": "gold_meter_daily_ROW_COUNT",
+      "status": "PASS",
+      "detail": "120000"
+    },
+    {
+      "check": "gold_meter_daily_COLUMN_COUNT",
+      "status": "PASS",
+      "detail": "13"
+    },
+    {
+      "check": "gold_meter_daily_UNIQUE_GRAIN",
+      "status": "PASS",
+      "detail": "['meter_id', 'event_date']"
+    },
+    {
+      "check": "gold_meter_daily_SUCCESS_MARKER",
+      "status": "PASS",
+      "detail": "hdfs://localhost:9000/smart_energy/gold/LARGE/gold_meter_daily"
+    },
+    {
+      "check": "gold_meter_daily_REPLICATION",
+      "status": "PASS",
+      "detail": "1 Parquet files"
+    },
+    {
+      "check": "gold_zone_interval_ROW_COUNT",
+      "status": "PASS",
+      "detail": "28800"
+    },
+    {
+      "check": "gold_zone_interval_COLUMN_COUNT",
+      "status": "PASS",
+      "detail": "11"
+    },
+    {
+      "check": "gold_zone_interval_UNIQUE_GRAIN",
+      "status": "PASS",
+      "detail": "['zone_id', 'event_time']"
+    },
+    {
+      "check": "gold_zone_interval_SUCCESS_MARKER",
+      "status": "PASS",
+      "detail": "hdfs://localhost:9000/smart_energy/gold/LARGE/gold_zone_interval"
+    },
+    {
+      "check": "gold_zone_interval_REPLICATION",
+      "status": "PASS",
+      "detail": "1 Parquet files"
+    },
+    {
+      "check": "gold_zone_peak_ROW_COUNT",
+      "status": "PASS",
+      "detail": "600"
+    },
+    {
+      "check": "gold_zone_peak_COLUMN_COUNT",
+      "status": "PASS",
+      "detail": "9"
+    },
+    {
+      "check": "gold_zone_peak_UNIQUE_GRAIN",
+      "status": "PASS",
+      "detail": "['zone_id', 'event_date']"
+    },
+    {
+      "check": "gold_zone_peak_SUCCESS_MARKER",
+      "status": "PASS",
+      "detail": "hdfs://localhost:9000/smart_energy/gold/LARGE/gold_zone_peak"
+    },
+    {
+      "check": "gold_zone_peak_REPLICATION",
+      "status": "PASS",
+      "detail": "1 Parquet files"
+    },
+    {
+      "check": "gold_daily_ENERGY_RECONCILIATION",
+      "status": "PASS",
+      "detail": "64308206.82542299"
+    },
+    {
+      "check": "gold_zone_daily_ENERGY_RECONCILIATION",
+      "status": "PASS",
+      "detail": "64308206.825423"
+    },
+    {
+      "check": "gold_customer_daily_ENERGY_RECONCILIATION",
+      "status": "PASS",
+      "detail": "64308206.825422995"
+    },
+    {
+      "check": "gold_meter_daily_ENERGY_RECONCILIATION",
+      "status": "PASS",
+      "detail": "64308206.8254224"
+    },
+    {
+      "check": "METER_COVERAGE_RANGE",
+      "status": "PASS",
+      "detail": "0"
+    },
+    {
+      "check": "EXPECTED_READING_COUNT",
+      "status": "PASS",
+      "detail": "5760000"
+    },
+    {
+      "check": "OBSERVED_READING_COUNT",
+      "status": "PASS",
+      "detail": "5702400"
+    },
+    {
+      "check": "READING_COVERAGE_RECONCILIATION",
+      "status": "PASS",
+      "detail": "{'expected_readings': 5760000, 'observed_readings': 5702400, 'missing_readings': 57600, 'valid_intervals': 5614998}"
+    },
+    {
+      "check": "VALID_INTERVAL_RECONCILIATION",
+      "status": "PASS",
+      "detail": "5614998"
+    },
+    {
+      "check": "PEAK_COVERAGE",
+      "status": "PASS",
+      "detail": "0"
+    },
+    {
+      "check": "COINCIDENT_PEAK_RECONCILIATION",
+      "status": "PASS",
+      "detail": "0"
+    }
+  ],
+  "hdfs_manifest_path": "hdfs://localhost:9000/smart_energy/manifests/LARGE/aggregation_1435fee1-aa84-4f3b-8773-d762b35d4b8f.json",
+  "checked_at_utc": "2026-12-15T18:46:29.194542+00:00"
+}

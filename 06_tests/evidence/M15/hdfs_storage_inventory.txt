@@ -1,0 +1,11 @@
+﻿0           0           /smart_energy/benchmarks
+80285029    80285029    /smart_energy/bronze
+21919173    21919173    /smart_energy/gold
+4737668     4737668     /smart_energy/ground_truth
+44540       44540       /smart_energy/manifests
+1290969     1290969     /smart_energy/quarantine
+123092107   123092107   /smart_energy/raw
+76626       76626       /smart_energy/reference
+1232505245  1232505245  /smart_energy/silver
+0           0           /smart_energy/streaming
+6364        6364        /smart_energy/tests

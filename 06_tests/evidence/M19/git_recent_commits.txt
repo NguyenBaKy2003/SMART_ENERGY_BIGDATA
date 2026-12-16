@@ -1,0 +1,2 @@
+﻿9edfd00 | 2026-12-15 22:17:31 +0700 | release: prepare SMART_ENERGY_BIGDATA v1.0.0
+e5e1487 | 2026-12-15 01:15:52 +0700 | feat: Add reference data generator and load profile scripts

@@ -1,0 +1,465 @@
+{
+  "module": "M15.10",
+  "legacy_module": "M09",
+  "profile": "LARGE",
+  "batch_id": "a6b222fc-f359-4c99-93f2-0e02edfde013",
+  "storage_mode": "HDFS",
+  "source_path": "hdfs://localhost:9000/smart_energy/silver/LARGE/consumption",
+  "ground_truth_path": "hdfs://localhost:9000/smart_energy/ground_truth/LARGE/anomaly.parquet",
+  "target_path": "hdfs://localhost:9000/smart_energy/silver/LARGE/anomaly",
+  "baseline_days": 7,
+  "zscore_threshold": 3.0,
+  "minimum_samples": 3,
+  "status": "PASS",
+  "initialization_seconds": 5.525,
+  "consumption_batch_id": "a469dbf9-0c1c-4f51-b7bb-88bc96f9a7cc",
+  "silver_write_seconds": 42.861,
+  "gold_write_seconds": 10.125,
+  "capacity_alerts": 28481,
+  "statistical_alerts": 150537,
+  "power_anomalies": 151974,
+  "baseline_ready_rows": 5406525,
+  "reset_events": 28665,
+  "gap_events": 57021,
+  "late_events": 115200,
+  "filesystem": "hdfs",
+  "source_rows": 5702400,
+  "target_rows": 5702400,
+  "ground_truth_rows": 288000,
+  "ground_truth_distribution": {
+    "LATE": 115200,
+    "RESET": 28800,
+    "DUPLICATE": 57600,
+    "MISSING": 57600,
+    "SPIKE": 28800
+  },
+  "anomaly_distribution": {
+    "GAP": 56737,
+    "STATISTICAL_SPIKE": 123493,
+    "CAPACITY_AND_STATISTICAL": 27044,
+    "RESET": 28665,
+    "NORMAL": 5465024,
+    "CAPACITY_SPIKE": 1437
+  },
+  "evaluation": [
+    {
+      "detector": "RESET_DETECTOR",
+      "truth_type": "RESET",
+      "tp": 28665,
+      "fp": 0,
+      "fn": 135,
+      "tn": 5673600,
+      "precision": 1.0,
+      "recall": 0.9953125,
+      "f1_score": 0.9976507439310885
+    },
+    {
+      "detector": "CAPACITY_SPIKE",
+      "truth_type": "SPIKE",
+      "tp": 28481,
+      "fp": 0,
+      "fn": 319,
+      "tn": 5673600,
+      "precision": 1.0,
+      "recall": 0.9889236111111112,
+      "f1_score": 0.9944309631465931
+    },
+    {
+      "detector": "STATISTICAL_SPIKE",
+      "truth_type": "SPIKE",
+      "tp": 27044,
+      "fp": 123493,
+      "fn": 1756,
+      "tn": 5550107,
+      "precision": 0.1796501856686396,
+      "recall": 0.9390277777777778,
+      "f1_score": 0.3015997814171086
+    },
+    {
+      "detector": "COMBINED_POWER",
+      "truth_type": "SPIKE",
+      "tp": 28481,
+      "fp": 123493,
+      "fn": 319,
+      "tn": 5550107,
+      "precision": 0.18740705647018568,
+      "recall": 0.9889236111111112,
+      "f1_score": 0.3151006228771837
+    }
+  ],
+  "gold_datasets": {
+    "gold_anomaly_daily": 1800,
+    "gold_anomaly_events": 237376,
+    "gold_anomaly_metrics": 4
+  },
+  "gold_dataset_count": 3,
+  "total_gold_rows": 239180,
+  "gold_inventory": {
+    "gold_anomaly_daily": {
+      "path": "hdfs://localhost:9000/smart_energy/gold/LARGE/gold_anomaly_daily",
+      "rows": 1800,
+      "columns": 10,
+      "grain": [
+        "event_date",
+        "zone_id",
+        "customer_type"
+      ],
+      "parquet_files": 1,
+      "size_bytes": 22872,
+      "size_mib": 0.0218,
+      "file_count": 2,
+      "directory_count": 1,
+      "space_consumed_bytes": 22872
+    },
+    "gold_anomaly_events": {
+      "path": "hdfs://localhost:9000/smart_energy/gold/LARGE/gold_anomaly_events",
+      "rows": 237376,
+      "columns": 38,
+      "grain": [
+        "event_id"
+      ],
+      "parquet_files": 6,
+      "size_bytes": 19537288,
+      "size_mib": 18.6322,
+      "file_count": 7,
+      "directory_count": 1,
+      "space_consumed_bytes": 19537288
+    },
+    "gold_anomaly_metrics": {
+      "path": "hdfs://localhost:9000/smart_energy/gold/LARGE/gold_anomaly_metrics",
+      "rows": 4,
+      "columns": 9,
+      "grain": [
+        "detector"
+      ],
+      "parquet_files": 4,
+      "size_bytes": 10287,
+      "size_mib": 0.0098,
+      "file_count": 5,
+      "directory_count": 1,
+      "space_consumed_bytes": 10287
+    }
+  },
+  "total_gold_bytes": 19570447,
+  "total_gold_mib": 18.6638,
+  "date_partitions": 60,
+  "silver_parquet_files": 60,
+  "silver_storage": {
+    "size_bytes": 477720570,
+    "size_mib": 455.5898,
+    "file_count": 61,
+    "directory_count": 61,
+    "space_consumed_bytes": 477720570
+  },
+  "replication": 1,
+  "processing_seconds": 115.541,
+  "duration_seconds": 121.081,
+  "rows_per_second": 49353.87,
+  "executed_checks": 60,
+  "passed": 60,
+  "failed": 0,
+  "checks": [
+    {
+      "check": "SOURCE_EXISTS",
+      "status": "PASS",
+      "detail": "hdfs://localhost:9000/smart_energy/silver/LARGE/consumption"
+    },
+    {
+      "check": "SOURCE_SUCCESS_MARKER",
+      "status": "PASS",
+      "detail": "hdfs://localhost:9000/smart_energy/silver/LARGE/consumption"
+    },
+    {
+      "check": "GROUND_TRUTH_EXISTS",
+      "status": "PASS",
+      "detail": "hdfs://localhost:9000/smart_energy/ground_truth/LARGE/anomaly.parquet"
+    },
+    {
+      "check": "HDFS_SCHEME",
+      "status": "PASS",
+      "detail": "All input/output paths use HDFS"
+    },
+    {
+      "check": "CONSUMPTION_ACCEPTANCE",
+      "status": "PASS",
+      "detail": "a469dbf9-0c1c-4f51-b7bb-88bc96f9a7cc"
+    },
+    {
+      "check": "SOURCE_ROWS",
+      "status": "PASS",
+      "detail": "5702400"
+    },
+    {
+      "check": "ROW_RECONCILIATION",
+      "status": "PASS",
+      "detail": "5702400"
+    },
+    {
+      "check": "ANOMALY_COLUMN_COUNT",
+      "status": "PASS",
+      "detail": "38"
+    },
+    {
+      "check": "UNIQUE_EVENT_ID",
+      "status": "PASS",
+      "detail": "5702400"
+    },
+    {
+      "check": "QUALITY_EXCLUSION",
+      "status": "PASS",
+      "detail": "Violations=0"
+    },
+    {
+      "check": "BASELINE_READINESS",
+      "status": "PASS",
+      "detail": "Violations=0"
+    },
+    {
+      "check": "BASELINE_MINIMUM_SAMPLES",
+      "status": "PASS",
+      "detail": "Violations=0"
+    },
+    {
+      "check": "COMBINED_ALERT_CONSISTENCY",
+      "status": "PASS",
+      "detail": "Violations=0"
+    },
+    {
+      "check": "NULL_ANOMALY_TYPE",
+      "status": "PASS",
+      "detail": "Violations=0"
+    },
+    {
+      "check": "CAPACITY_ALERT_RECONCILIATION",
+      "status": "PASS",
+      "detail": "28481"
+    },
+    {
+      "check": "ANOMALY_TYPE_RECONCILIATION",
+      "status": "PASS",
+      "detail": "{'GAP': 56737, 'STATISTICAL_SPIKE': 123493, 'CAPACITY_AND_STATISTICAL': 27044, 'RESET': 28665, 'NORMAL': 5465024, 'CAPACITY_SPIKE': 1437}"
+    },
+    {
+      "check": "GROUND_TRUTH_ROWS",
+      "status": "PASS",
+      "detail": "288000"
+    },
+    {
+      "check": "RESET_DETECTOR_METRIC_RANGE",
+      "status": "PASS",
+      "detail": "Precision / Recall / F1"
+    },
+    {
+      "check": "RESET_DETECTOR_TRUTH_RECONCILIATION",
+      "status": "PASS",
+      "detail": "28800"
+    },
+    {
+      "check": "RESET_DETECTOR_METRIC_FORMULA",
+      "status": "PASS",
+      "detail": "F1=0.997651"
+    },
+    {
+      "check": "CAPACITY_SPIKE_METRIC_RANGE",
+      "status": "PASS",
+      "detail": "Precision / Recall / F1"
+    },
+    {
+      "check": "CAPACITY_SPIKE_TRUTH_RECONCILIATION",
+      "status": "PASS",
+      "detail": "28800"
+    },
+    {
+      "check": "CAPACITY_SPIKE_METRIC_FORMULA",
+      "status": "PASS",
+      "detail": "F1=0.994431"
+    },
+    {
+      "check": "STATISTICAL_SPIKE_METRIC_RANGE",
+      "status": "PASS",
+      "detail": "Precision / Recall / F1"
+    },
+    {
+      "check": "STATISTICAL_SPIKE_TRUTH_RECONCILIATION",
+      "status": "PASS",
+      "detail": "28800"
+    },
+    {
+      "check": "STATISTICAL_SPIKE_METRIC_FORMULA",
+      "status": "PASS",
+      "detail": "F1=0.301600"
+    },
+    {
+      "check": "COMBINED_POWER_METRIC_RANGE",
+      "status": "PASS",
+      "detail": "Precision / Recall / F1"
+    },
+    {
+      "check": "COMBINED_POWER_TRUTH_RECONCILIATION",
+      "status": "PASS",
+      "detail": "28800"
+    },
+    {
+      "check": "COMBINED_POWER_METRIC_FORMULA",
+      "status": "PASS",
+      "detail": "F1=0.315101"
+    },
+    {
+      "check": "gold_anomaly_daily_ROW_COUNT",
+      "status": "PASS",
+      "detail": "1800"
+    },
+    {
+      "check": "gold_anomaly_daily_COLUMN_COUNT",
+      "status": "PASS",
+      "detail": "10"
+    },
+    {
+      "check": "gold_anomaly_daily_UNIQUE_GRAIN",
+      "status": "PASS",
+      "detail": "['event_date', 'zone_id', 'customer_type']"
+    },
+    {
+      "check": "gold_anomaly_daily_SUCCESS_MARKER",
+      "status": "PASS",
+      "detail": "hdfs://localhost:9000/smart_energy/gold/LARGE/gold_anomaly_daily"
+    },
+    {
+      "check": "gold_anomaly_daily_REPLICATION",
+      "status": "PASS",
+      "detail": "1"
+    },
+    {
+      "check": "gold_anomaly_events_ROW_COUNT",
+      "status": "PASS",
+      "detail": "237376"
+    },
+    {
+      "check": "gold_anomaly_events_COLUMN_COUNT",
+      "status": "PASS",
+      "detail": "38"
+    },
+    {
+      "check": "gold_anomaly_events_UNIQUE_GRAIN",
+      "status": "PASS",
+      "detail": "['event_id']"
+    },
+    {
+      "check": "gold_anomaly_events_SUCCESS_MARKER",
+      "status": "PASS",
+      "detail": "hdfs://localhost:9000/smart_energy/gold/LARGE/gold_anomaly_events"
+    },
+    {
+      "check": "gold_anomaly_events_REPLICATION",
+      "status": "PASS",
+      "detail": "6"
+    },
+    {
+      "check": "gold_anomaly_metrics_ROW_COUNT",
+      "status": "PASS",
+      "detail": "4"
+    },
+    {
+      "check": "gold_anomaly_metrics_COLUMN_COUNT",
+      "status": "PASS",
+      "detail": "9"
+    },
+    {
+      "check": "gold_anomaly_metrics_UNIQUE_GRAIN",
+      "status": "PASS",
+      "detail": "['detector']"
+    },
+    {
+      "check": "gold_anomaly_metrics_SUCCESS_MARKER",
+      "status": "PASS",
+      "detail": "hdfs://localhost:9000/smart_energy/gold/LARGE/gold_anomaly_metrics"
+    },
+    {
+      "check": "gold_anomaly_metrics_REPLICATION",
+      "status": "PASS",
+      "detail": "4"
+    },
+    {
+      "check": "GOLD_DAILY_ROW_RECONCILIATION",
+      "status": "PASS",
+      "detail": "5702400"
+    },
+    {
+      "check": "GOLD_DAILY_CAPACITY_ALERTS",
+      "status": "PASS",
+      "detail": "28481"
+    },
+    {
+      "check": "GOLD_DAILY_STATISTICAL_ALERTS",
+      "status": "PASS",
+      "detail": "150537"
+    },
+    {
+      "check": "GOLD_DAILY_POWER_ANOMALIES",
+      "status": "PASS",
+      "detail": "151974"
+    },
+    {
+      "check": "GOLD_DAILY_RESET_EVENTS",
+      "status": "PASS",
+      "detail": "28665"
+    },
+    {
+      "check": "GOLD_DAILY_GAP_EVENTS",
+      "status": "PASS",
+      "detail": "57021"
+    },
+    {
+      "check": "GOLD_DAILY_LATE_EVENTS",
+      "status": "PASS",
+      "detail": "115200"
+    },
+    {
+      "check": "GOLD_EVENT_RECONCILIATION",
+      "status": "PASS",
+      "detail": "237376"
+    },
+    {
+      "check": "EVALUATION_DETECTOR_COUNT",
+      "status": "PASS",
+      "detail": "4"
+    },
+    {
+      "check": "RESET_DETECTOR_READBACK",
+      "status": "PASS",
+      "detail": "RESET_DETECTOR"
+    },
+    {
+      "check": "CAPACITY_SPIKE_READBACK",
+      "status": "PASS",
+      "detail": "CAPACITY_SPIKE"
+    },
+    {
+      "check": "STATISTICAL_SPIKE_READBACK",
+      "status": "PASS",
+      "detail": "STATISTICAL_SPIKE"
+    },
+    {
+      "check": "COMBINED_POWER_READBACK",
+      "status": "PASS",
+      "detail": "COMBINED_POWER"
+    },
+    {
+      "check": "SILVER_DATE_PARTITIONS",
+      "status": "PASS",
+      "detail": "60"
+    },
+    {
+      "check": "SILVER_REPLICATION",
+      "status": "PASS",
+      "detail": "60"
+    },
+    {
+      "check": "SILVER_SUCCESS_MARKER",
+      "status": "PASS",
+      "detail": "hdfs://localhost:9000/smart_energy/silver/LARGE/anomaly"
+    }
+  ],
+  "hdfs_manifest_path": "hdfs://localhost:9000/smart_energy/manifests/LARGE/anomaly_a6b222fc-f359-4c99-93f2-0e02edfde013.json",
+  "checked_at_utc": "2026-12-15T19:02:57.411759+00:00"
+}

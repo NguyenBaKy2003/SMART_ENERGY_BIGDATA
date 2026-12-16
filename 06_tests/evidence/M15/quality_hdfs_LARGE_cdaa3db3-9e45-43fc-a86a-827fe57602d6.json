@@ -1,0 +1,45 @@
+{
+  "module": "M15.06",
+  "legacy_module": "M05",
+  "profile": "LARGE",
+  "storage_mode": "HDFS",
+  "batch_id": "cdaa3db3-9e45-43fc-a86a-827fe57602d6",
+  "source_path": "hdfs://localhost:9000/smart_energy/bronze/LARGE/reading",
+  "quality_path": "hdfs://localhost:9000/smart_energy/silver/LARGE/quality",
+  "quarantine_path": "hdfs://localhost:9000/smart_energy/quarantine/LARGE/reading",
+  "status": "FAIL",
+  "initialization_seconds": 5.586,
+  "error": "Output already exists: hdfs://localhost:9000/smart_energy/silver/LARGE/quality",
+  "checks": [
+    {
+      "check": "BRONZE_EXISTS",
+      "status": "PASS",
+      "detail": "hdfs://localhost:9000/smart_energy/bronze/LARGE/reading"
+    },
+    {
+      "check": "BRONZE_SUCCESS_MARKER",
+      "status": "PASS",
+      "detail": "hdfs://localhost:9000/smart_energy/bronze/LARGE/reading"
+    },
+    {
+      "check": "METER_MASTER_EXISTS",
+      "status": "PASS",
+      "detail": "hdfs://localhost:9000/smart_energy/reference/LARGE/meter.csv"
+    },
+    {
+      "check": "HDFS_SOURCE_SCHEME",
+      "status": "PASS",
+      "detail": "hdfs://localhost:9000/smart_energy/bronze/LARGE/reading"
+    },
+    {
+      "check": "HDFS_OUTPUT_SCHEME",
+      "status": "PASS",
+      "detail": "Silver and Quarantine"
+    }
+  ],
+  "executed_checks": 5,
+  "passed": 5,
+  "failed": 0,
+  "duration_seconds": 6.064,
+  "checked_at_utc": "2026-12-15T18:39:03.399712+00:00"
+}

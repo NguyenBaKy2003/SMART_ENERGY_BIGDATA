@@ -1,0 +1,835 @@
+﻿{
+    "project":  "SMART_ENERGY_BIGDATA",
+    "module":  "M18",
+    "streaming_version":  "2.0.0",
+    "benchmark_run_id":  "4dde301d096a4a529ba4adbd5223ade2",
+    "reliability_run_id":  "cac471fc9640400aa1acafcac12b28ce",
+    "source_storage":  "HDFS",
+    "streaming_storage":  "LOCAL",
+    "source_path":  "hdfs://localhost:9000/smart_energy/benchmarks/generator_v2/LARGE/raw/reading.parquet",
+    "streaming_type":  "FILE_BASED_STRUCTURED_STREAMING",
+    "scenarios":  2,
+    "target_rates":  [
+                         100,
+                         1000
+                     ],
+    "input_events_per_scenario":  12000,
+    "unique_events_per_scenario":  11894,
+    "duplicate_rows_per_scenario":  106,
+    "benchmark_checks":  16,
+    "independently_reconciled_scenarios":  2,
+    "identical_replay_input":  true,
+    "identical_output_event_ids":  true,
+    "reliability_tests":  3,
+    "reliability_checks":  30,
+    "watermark_boundary_test":  "PASS",
+    "checkpoint_restart_test":  "PASS",
+    "fault_recovery_test":  "PASS",
+    "generated_charts":  7,
+    "performance":  [
+                        {
+                            "target_rate":  100,
+                            "published_events":  12000,
+                            "consumed_input_rows":  12000,
+                            "processed_unique_events":  11894,
+                            "expected_duplicate_rows":  106,
+                            "source_late_events":  183,
+                            "watermark_dropped_rows":  0,
+                            "actual_replay_rate":  99.9997210841,
+                            "effective_throughput":  94.329773473,
+                            "mean_latency_ms":  4964.8958298302,
+                            "p50_latency_ms":  4896.0,
+                            "p95_latency_ms":  7391.0,
+                            "p99_latency_ms":  8365.0,
+                            "max_latency_ms":  8572,
+                            "max_observed_backlog":  1000,
+                            "final_observed_backlog":  0,
+                            "replay_seconds":  120.0003347,
+                            "drain_seconds":  6.0892243,
+                            "total_seconds":  126.0895639,
+                            "status":  "PASS"
+                        },
+                        {
+                            "target_rate":  1000,
+                            "published_events":  12000,
+                            "consumed_input_rows":  12000,
+                            "processed_unique_events":  11894,
+                            "expected_duplicate_rows":  106,
+                            "source_late_events":  183,
+                            "watermark_dropped_rows":  0,
+                            "actual_replay_rate":  999.9510773934,
+                            "effective_throughput":  651.27658232,
+                            "mean_latency_ms":  4909.7622330587,
+                            "p50_latency_ms":  4966.0,
+                            "p95_latency_ms":  6532.0,
+                            "p99_latency_ms":  6532.0,
+                            "max_latency_ms":  6532,
+                            "max_observed_backlog":  7000,
+                            "final_observed_backlog":  0,
+                            "replay_seconds":  12.0005871,
+                            "drain_seconds":  6.2620044,
+                            "total_seconds":  18.2625943,
+                            "status":  "PASS"
+                        }
+                    ],
+    "reliability":  [
+                        {
+                            "test":  "watermark_boundary",
+                            "executed_checks":  11,
+                            "passed_checks":  11,
+                            "failed_checks":  0,
+                            "checks":  {
+                                           "STAGE1_EXPECTED_IDS":  true,
+                                           "SAME_BATCH_DEDUPLICATION":  true,
+                                           "WATERMARK_ADVANCED":  true,
+                                           "LATE_WITHIN_WATERMARK_ACCEPTED":  true,
+                                           "LATE_OUTSIDE_WATERMARK_DROPPED":  true,
+                                           "CROSS_BATCH_DEDUPLICATION":  true,
+                                           "EXPECTED_OUTPUT_IDS":  true,
+                                           "SOURCE_READ_RECONCILIATION":  true,
+                                           "WATERMARK_DROP_METRIC":  true,
+                                           "INPUT_OUTPUT_RECONCILIATION":  true,
+                                           "DUPLICATE_DROP_METRIC":  true
+                                       },
+                            "details":  {
+                                            "input_events":  6,
+                                            "output_events":  3,
+                                            "output_ids":  [
+                                                               1,
+                                                               2,
+                                                               3
+                                                           ],
+                                            "expected_duplicate_drops":  2,
+                                            "watermark":  "2026-10-01T10:00:00+00:00",
+                                            "progress_metrics":  {
+                                                                     "consumed_rows":  6,
+                                                                     "watermark_drops":  1,
+                                                                     "duplicate_metric_available":  true,
+                                                                     "duplicate_drops":  2
+                                                                 }
+                                        },
+                            "runtime_directory":  "04_data\\_stream_benchmark\\reliability\\cac471fc9640400aa1acafcac12b28ce\\watermark_boundary",
+                            "checked_at_utc":  "2026-12-16T02:17:33.360335+00:00",
+                            "status":  "PASS"
+                        },
+                        {
+                            "test":  "checkpoint_restart",
+                            "executed_checks":  10,
+                            "passed_checks":  10,
+                            "failed_checks":  0,
+                            "checks":  {
+                                           "INITIAL_EVENTS_PROCESSED":  true,
+                                           "CHECKPOINT_METADATA_EXISTS":  true,
+                                           "QUERY_ID_PRESERVED":  true,
+                                           "NEW_RUN_ID":  true,
+                                           "NO_INPUT_RESTART_PRESERVES_SINK":  true,
+                                           "OLD_BATCH_FILES_PRESERVED":  true,
+                                           "DEDUP_STATE_RECOVERED":  true,
+                                           "NEW_EVENT_PROCESSED":  true,
+                                           "EXPECTED_FINAL_IDS":  true,
+                                           "SOURCE_PROGRESS_RECONCILIATION":  true
+                                       },
+                            "details":  {
+                                            "query_id_a":  "4454512a-936c-4d73-ad19-5b219e9b361c",
+                                            "query_id_b":  "4454512a-936c-4d73-ad19-5b219e9b361c",
+                                            "run_id_a":  "d23a1577-a440-46f6-af1e-e90693fe8760",
+                                            "run_id_b":  "e821bb94-c326-4d8d-91ea-4981795e44f1",
+                                            "input_events":  4,
+                                            "output_ids":  [
+                                                               101,
+                                                               102,
+                                                               103
+                                                           ],
+                                            "original_sink_files":  {
+                                                                        "batch_0000000000.json":  "d58828f98bd46c882f8330f71d9cb7db5274258607644fbd08e3a84c97782ec2",
+                                                                        "batch_0000000001.json":  "ce5e0f0d628762c2cdf3d33adbfbd4f590acd6fd025cd7b89336e6c82b18067c"
+                                                                    },
+                                            "final_sink_files":  {
+                                                                     "batch_0000000000.json":  "d58828f98bd46c882f8330f71d9cb7db5274258607644fbd08e3a84c97782ec2",
+                                                                     "batch_0000000001.json":  "ce5e0f0d628762c2cdf3d33adbfbd4f590acd6fd025cd7b89336e6c82b18067c",
+                                                                     "batch_0000000002.json":  "6e4bca17d625a5d89c182dbb74065b16335772d4b18d2dae2840e2d2eef46243",
+                                                                     "batch_0000000003.json":  "a48b4a6c19125e4b5014aa4dedd68acf711d58692d71d6fe792112a8fca6940f"
+                                                                 },
+                                            "metrics_a":  {
+                                                              "consumed_rows":  2,
+                                                              "watermark_drops":  0,
+                                                              "duplicate_metric_available":  true,
+                                                              "duplicate_drops":  0
+                                                          },
+                                            "metrics_b":  {
+                                                              "consumed_rows":  2,
+                                                              "watermark_drops":  0,
+                                                              "duplicate_metric_available":  true,
+                                                              "duplicate_drops":  1
+                                                          }
+                                        },
+                            "runtime_directory":  "04_data\\_stream_benchmark\\reliability\\cac471fc9640400aa1acafcac12b28ce\\checkpoint_restart",
+                            "checked_at_utc":  "2026-12-16T02:17:50.540077+00:00",
+                            "status":  "PASS"
+                        },
+                        {
+                            "test":  "fault_recovery",
+                            "executed_checks":  9,
+                            "passed_checks":  9,
+                            "failed_checks":  0,
+                            "checks":  {
+                                           "EXPECTED_FAILURE_OBSERVED":  true,
+                                           "SINK_WRITTEN_BEFORE_FAILURE":  true,
+                                           "FAILED_BATCH_NOT_COMMITTED":  true,
+                                           "FAILED_BATCH_REPLAYED":  true,
+                                           "REPLAYED_BATCH_COMMITTED":  true,
+                                           "ORIGINAL_SINK_SHA256_PRESERVED":  true,
+                                           "NO_DUPLICATE_AFTER_REPLAY":  true,
+                                           "NEW_EVENT_AFTER_RECOVERY":  true,
+                                           "EXPECTED_FINAL_OUTPUT":  true
+                                       },
+                            "details":  {
+                                            "injected_failure":  "M18_INJECTED_POST_SINK_FAILURE",
+                                            "failure_message":  "[STREAM_FAILED] Query [id = a4148345-3830-4767-bde4-32b608979afb, runId = b83bef2c-a6e2-4b08-be6a-4babd3ad7270] terminated with exception: An exception was raised by the Python Proxy. Return Message: Traceback (most recent call last):\n  File \"C:\\Hoc_Tap_TLU\\BigData\\SMART_ENERGY_BIGDATA\\.venv\\Lib\\site-packages\\py4j\\clientserver.py\", line 617, in _call_proxy\n    return_value = getattr(self.pool[obj_id], method)(*params)\n                   ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"C:\\Hoc_Tap_TLU\\BigData\\SMART_ENERGY_BIGDATA\\.venv\\Lib\\site-packages\\pyspark\\sql\\utils.py\", line 120, in call\n    raise e\n  File \"C:\\Hoc_Tap_TLU\\BigData\\SMART_ENERGY_BIGDATA\\.venv\\Lib\\site-packages\\pyspark\\sql\\utils.py\", line 117, in call\n    self.func(DataFrame(jdf, wrapped_session_jdf), batch_id)\n  File \"C:\\Hoc_Tap_TLU\\BigData\\SMART_ENERGY_BIGDATA\\06_tests\\integration\\test_streaming_reliability.py\", line 777, in failing_writer\n    raise RuntimeError(marker)\nRuntimeError: M18_INJECTED_POST_SINK_FAILURE\n",
+                                            "failed_batch_id":  0,
+                                            "committed_before_restart":  false,
+                                            "committed_after_restart":  true,
+                                            "sink_sha256_before":  "ad7ef1a2b03ce2cdaea2fef47b5b8f341388cd895dcd5e63d6e8448727564296",
+                                            "sink_sha256_after":  "ad7ef1a2b03ce2cdaea2fef47b5b8f341388cd895dcd5e63d6e8448727564296",
+                                            "output_ids":  [
+                                                               201,
+                                                               202
+                                                           ]
+                                        },
+                            "runtime_directory":  "04_data\\_stream_benchmark\\reliability\\cac471fc9640400aa1acafcac12b28ce\\fault_recovery",
+                            "checked_at_utc":  "2026-12-16T02:18:05.357680+00:00",
+                            "status":  "PASS"
+                        }
+                    ],
+    "acceptance_checks":  122,
+    "acceptance_passed":  122,
+    "acceptance_failed":  0,
+    "checks":  [
+                   {
+                       "check":  "FILE_EXISTS_M15_final_acceptance.json",
+                       "detail":  "",
+                       "status":  "PASS"
+                   },
+                   {
+                       "check":  "MANIFEST_PASS_M15_final_acceptance.json",
+                       "detail":  "",
+                       "status":  "PASS"
+                   },
+                   {
+                       "check":  "FILE_EXISTS_M16_final_acceptance.json",
+                       "detail":  "",
+                       "status":  "PASS"
+                   },
+                   {
+                       "check":  "MANIFEST_PASS_M16_final_acceptance.json",
+                       "detail":  "",
+                       "status":  "PASS"
+                   },
+                   {
+                       "check":  "FILE_EXISTS_M17_final_acceptance.json",
+                       "detail":  "",
+                       "status":  "PASS"
+                   },
+                   {
+                       "check":  "MANIFEST_PASS_M17_final_acceptance.json",
+                       "detail":  "",
+                       "status":  "PASS"
+                   },
+                   {
+                       "check":  "FILE_EXISTS_streaming_benchmark_ALL.json",
+                       "detail":  "",
+                       "status":  "PASS"
+                   },
+                   {
+                       "check":  "MANIFEST_PASS_streaming_benchmark_ALL.json",
+                       "detail":  "",
+                       "status":  "PASS"
+                   },
+                   {
+                       "check":  "FILE_EXISTS_streaming_reliability.json",
+                       "detail":  "",
+                       "status":  "PASS"
+                   },
+                   {
+                       "check":  "MANIFEST_PASS_streaming_reliability.json",
+                       "detail":  "",
+                       "status":  "PASS"
+                   },
+                   {
+                       "check":  "FILE_EXISTS_streaming_performance_analysis.json",
+                       "detail":  "",
+                       "status":  "PASS"
+                   },
+                   {
+                       "check":  "MANIFEST_PASS_streaming_performance_analysis.json",
+                       "detail":  "",
+                       "status":  "PASS"
+                   },
+                   {
+                       "check":  "BENCHMARK_RUN_LINEAGE",
+                       "detail":  "",
+                       "status":  "PASS"
+                   },
+                   {
+                       "check":  "RELIABILITY_RUN_LINEAGE",
+                       "detail":  "",
+                       "status":  "PASS"
+                   },
+                   {
+                       "check":  "BENCHMARK_SCOPE",
+                       "detail":  "",
+                       "status":  "PASS"
+                   },
+                   {
+                       "check":  "HDFS_SOURCE_LINEAGE",
+                       "detail":  "",
+                       "status":  "PASS"
+                   },
+                   {
+                       "check":  "STREAMING_STORAGE",
+                       "detail":  "",
+                       "status":  "PASS"
+                   },
+                   {
+                       "check":  "IDENTICAL_REPLAY_INPUT",
+                       "detail":  "",
+                       "status":  "PASS"
+                   },
+                   {
+                       "check":  "IDENTICAL_OUTPUT_IDS",
+                       "detail":  "",
+                       "status":  "PASS"
+                   },
+                   {
+                       "check":  "SCENARIO_COUNT",
+                       "detail":  "",
+                       "status":  "PASS"
+                   },
+                   {
+                       "check":  "EXPECTED_RATES",
+                       "detail":  "",
+                       "status":  "PASS"
+                   },
+                   {
+                       "check":  "INPUT_SHA256_MATCH",
+                       "detail":  "",
+                       "status":  "PASS"
+                   },
+                   {
+                       "check":  "OUTPUT_SHA256_MATCH",
+                       "detail":  "",
+                       "status":  "PASS"
+                   },
+                   {
+                       "check":  "RATE_100_STATUS",
+                       "detail":  "",
+                       "status":  "PASS"
+                   },
+                   {
+                       "check":  "RATE_100_VALIDATION",
+                       "detail":  "",
+                       "status":  "PASS"
+                   },
+                   {
+                       "check":  "RATE_100_PUBLISHED_COUNT",
+                       "detail":  "",
+                       "status":  "PASS"
+                   },
+                   {
+                       "check":  "RATE_100_FILE_COUNT",
+                       "detail":  "",
+                       "status":  "PASS"
+                   },
+                   {
+                       "check":  "RATE_100_SINK_RECONCILIATION",
+                       "detail":  "",
+                       "status":  "PASS"
+                   },
+                   {
+                       "check":  "RATE_100_DUPLICATE_RECONCILIATION",
+                       "detail":  "",
+                       "status":  "PASS"
+                   },
+                   {
+                       "check":  "RATE_100_NO_UNEXPECTED_LOSS",
+                       "detail":  "",
+                       "status":  "PASS"
+                   },
+                   {
+                       "check":  "RATE_100_SOURCE_LATE_EVENTS",
+                       "detail":  "",
+                       "status":  "PASS"
+                   },
+                   {
+                       "check":  "RATE_100_REPLAY_RATE_TOLERANCE",
+                       "detail":  "",
+                       "status":  "PASS"
+                   },
+                   {
+                       "check":  "RATE_100_BACKLOG_DRAINED",
+                       "detail":  "",
+                       "status":  "PASS"
+                   },
+                   {
+                       "check":  "RATE_100_LATENCY_SAMPLES",
+                       "detail":  "",
+                       "status":  "PASS"
+                   },
+                   {
+                       "check":  "RATE_100_LATENCY_ORDER",
+                       "detail":  "",
+                       "status":  "PASS"
+                   },
+                   {
+                       "check":  "RATE_100_THROUGHPUT",
+                       "detail":  "",
+                       "status":  "PASS"
+                   },
+                   {
+                       "check":  "RATE_100_EVIDENCE_evidence\\event_latency.csv",
+                       "detail":  "",
+                       "status":  "PASS"
+                   },
+                   {
+                       "check":  "RATE_100_EVIDENCE_evidence\\backlog_metrics.csv",
+                       "detail":  "",
+                       "status":  "PASS"
+                   },
+                   {
+                       "check":  "RATE_100_EVIDENCE_evidence\\publication_metrics.csv",
+                       "detail":  "",
+                       "status":  "PASS"
+                   },
+                   {
+                       "check":  "RATE_100_EVIDENCE_evidence\\microbatch_metrics.csv",
+                       "detail":  "",
+                       "status":  "PASS"
+                   },
+                   {
+                       "check":  "RATE_100_EVIDENCE_evidence\\streaming_progress.json",
+                       "detail":  "",
+                       "status":  "PASS"
+                   },
+                   {
+                       "check":  "RATE_100_EVIDENCE_evidence\\scenario_manifest.json",
+                       "detail":  "",
+                       "status":  "PASS"
+                   },
+                   {
+                       "check":  "RATE_100_EVIDENCE_checkpoint\\metadata",
+                       "detail":  "",
+                       "status":  "PASS"
+                   },
+                   {
+                       "check":  "RATE_1000_STATUS",
+                       "detail":  "",
+                       "status":  "PASS"
+                   },
+                   {
+                       "check":  "RATE_1000_VALIDATION",
+                       "detail":  "",
+                       "status":  "PASS"
+                   },
+                   {
+                       "check":  "RATE_1000_PUBLISHED_COUNT",
+                       "detail":  "",
+                       "status":  "PASS"
+                   },
+                   {
+                       "check":  "RATE_1000_FILE_COUNT",
+                       "detail":  "",
+                       "status":  "PASS"
+                   },
+                   {
+                       "check":  "RATE_1000_SINK_RECONCILIATION",
+                       "detail":  "",
+                       "status":  "PASS"
+                   },
+                   {
+                       "check":  "RATE_1000_DUPLICATE_RECONCILIATION",
+                       "detail":  "",
+                       "status":  "PASS"
+                   },
+                   {
+                       "check":  "RATE_1000_NO_UNEXPECTED_LOSS",
+                       "detail":  "",
+                       "status":  "PASS"
+                   },
+                   {
+                       "check":  "RATE_1000_SOURCE_LATE_EVENTS",
+                       "detail":  "",
+                       "status":  "PASS"
+                   },
+                   {
+                       "check":  "RATE_1000_REPLAY_RATE_TOLERANCE",
+                       "detail":  "",
+                       "status":  "PASS"
+                   },
+                   {
+                       "check":  "RATE_1000_BACKLOG_DRAINED",
+                       "detail":  "",
+                       "status":  "PASS"
+                   },
+                   {
+                       "check":  "RATE_1000_LATENCY_SAMPLES",
+                       "detail":  "",
+                       "status":  "PASS"
+                   },
+                   {
+                       "check":  "RATE_1000_LATENCY_ORDER",
+                       "detail":  "",
+                       "status":  "PASS"
+                   },
+                   {
+                       "check":  "RATE_1000_THROUGHPUT",
+                       "detail":  "",
+                       "status":  "PASS"
+                   },
+                   {
+                       "check":  "RATE_1000_EVIDENCE_evidence\\event_latency.csv",
+                       "detail":  "",
+                       "status":  "PASS"
+                   },
+                   {
+                       "check":  "RATE_1000_EVIDENCE_evidence\\backlog_metrics.csv",
+                       "detail":  "",
+                       "status":  "PASS"
+                   },
+                   {
+                       "check":  "RATE_1000_EVIDENCE_evidence\\publication_metrics.csv",
+                       "detail":  "",
+                       "status":  "PASS"
+                   },
+                   {
+                       "check":  "RATE_1000_EVIDENCE_evidence\\microbatch_metrics.csv",
+                       "detail":  "",
+                       "status":  "PASS"
+                   },
+                   {
+                       "check":  "RATE_1000_EVIDENCE_evidence\\streaming_progress.json",
+                       "detail":  "",
+                       "status":  "PASS"
+                   },
+                   {
+                       "check":  "RATE_1000_EVIDENCE_evidence\\scenario_manifest.json",
+                       "detail":  "",
+                       "status":  "PASS"
+                   },
+                   {
+                       "check":  "RATE_1000_EVIDENCE_checkpoint\\metadata",
+                       "detail":  "",
+                       "status":  "PASS"
+                   },
+                   {
+                       "check":  "RELIABILITY_TEST_COUNT",
+                       "detail":  "",
+                       "status":  "PASS"
+                   },
+                   {
+                       "check":  "RELIABILITY_CHECKS",
+                       "detail":  "",
+                       "status":  "PASS"
+                   },
+                   {
+                       "check":  "RELIABILITY_watermark_boundary_EXISTS",
+                       "detail":  "",
+                       "status":  "PASS"
+                   },
+                   {
+                       "check":  "RELIABILITY_watermark_boundary_PASS",
+                       "detail":  "",
+                       "status":  "PASS"
+                   },
+                   {
+                       "check":  "RELIABILITY_watermark_boundary_STAGE1_EXPECTED_IDS",
+                       "detail":  "",
+                       "status":  "PASS"
+                   },
+                   {
+                       "check":  "RELIABILITY_watermark_boundary_SAME_BATCH_DEDUPLICATION",
+                       "detail":  "",
+                       "status":  "PASS"
+                   },
+                   {
+                       "check":  "RELIABILITY_watermark_boundary_WATERMARK_ADVANCED",
+                       "detail":  "",
+                       "status":  "PASS"
+                   },
+                   {
+                       "check":  "RELIABILITY_watermark_boundary_LATE_WITHIN_WATERMARK_ACCEPTED",
+                       "detail":  "",
+                       "status":  "PASS"
+                   },
+                   {
+                       "check":  "RELIABILITY_watermark_boundary_LATE_OUTSIDE_WATERMARK_DROPPED",
+                       "detail":  "",
+                       "status":  "PASS"
+                   },
+                   {
+                       "check":  "RELIABILITY_watermark_boundary_CROSS_BATCH_DEDUPLICATION",
+                       "detail":  "",
+                       "status":  "PASS"
+                   },
+                   {
+                       "check":  "RELIABILITY_watermark_boundary_EXPECTED_OUTPUT_IDS",
+                       "detail":  "",
+                       "status":  "PASS"
+                   },
+                   {
+                       "check":  "RELIABILITY_watermark_boundary_SOURCE_READ_RECONCILIATION",
+                       "detail":  "",
+                       "status":  "PASS"
+                   },
+                   {
+                       "check":  "RELIABILITY_watermark_boundary_WATERMARK_DROP_METRIC",
+                       "detail":  "",
+                       "status":  "PASS"
+                   },
+                   {
+                       "check":  "RELIABILITY_watermark_boundary_INPUT_OUTPUT_RECONCILIATION",
+                       "detail":  "",
+                       "status":  "PASS"
+                   },
+                   {
+                       "check":  "RELIABILITY_watermark_boundary_DUPLICATE_DROP_METRIC",
+                       "detail":  "",
+                       "status":  "PASS"
+                   },
+                   {
+                       "check":  "RELIABILITY_checkpoint_restart_EXISTS",
+                       "detail":  "",
+                       "status":  "PASS"
+                   },
+                   {
+                       "check":  "RELIABILITY_checkpoint_restart_PASS",
+                       "detail":  "",
+                       "status":  "PASS"
+                   },
+                   {
+                       "check":  "RELIABILITY_checkpoint_restart_INITIAL_EVENTS_PROCESSED",
+                       "detail":  "",
+                       "status":  "PASS"
+                   },
+                   {
+                       "check":  "RELIABILITY_checkpoint_restart_CHECKPOINT_METADATA_EXISTS",
+                       "detail":  "",
+                       "status":  "PASS"
+                   },
+                   {
+                       "check":  "RELIABILITY_checkpoint_restart_QUERY_ID_PRESERVED",
+                       "detail":  "",
+                       "status":  "PASS"
+                   },
+                   {
+                       "check":  "RELIABILITY_checkpoint_restart_NEW_RUN_ID",
+                       "detail":  "",
+                       "status":  "PASS"
+                   },
+                   {
+                       "check":  "RELIABILITY_checkpoint_restart_NO_INPUT_RESTART_PRESERVES_SINK",
+                       "detail":  "",
+                       "status":  "PASS"
+                   },
+                   {
+                       "check":  "RELIABILITY_checkpoint_restart_OLD_BATCH_FILES_PRESERVED",
+                       "detail":  "",
+                       "status":  "PASS"
+                   },
+                   {
+                       "check":  "RELIABILITY_checkpoint_restart_DEDUP_STATE_RECOVERED",
+                       "detail":  "",
+                       "status":  "PASS"
+                   },
+                   {
+                       "check":  "RELIABILITY_checkpoint_restart_NEW_EVENT_PROCESSED",
+                       "detail":  "",
+                       "status":  "PASS"
+                   },
+                   {
+                       "check":  "RELIABILITY_checkpoint_restart_EXPECTED_FINAL_IDS",
+                       "detail":  "",
+                       "status":  "PASS"
+                   },
+                   {
+                       "check":  "RELIABILITY_checkpoint_restart_SOURCE_PROGRESS_RECONCILIATION",
+                       "detail":  "",
+                       "status":  "PASS"
+                   },
+                   {
+                       "check":  "RELIABILITY_fault_recovery_EXISTS",
+                       "detail":  "",
+                       "status":  "PASS"
+                   },
+                   {
+                       "check":  "RELIABILITY_fault_recovery_PASS",
+                       "detail":  "",
+                       "status":  "PASS"
+                   },
+                   {
+                       "check":  "RELIABILITY_fault_recovery_EXPECTED_FAILURE_OBSERVED",
+                       "detail":  "",
+                       "status":  "PASS"
+                   },
+                   {
+                       "check":  "RELIABILITY_fault_recovery_SINK_WRITTEN_BEFORE_FAILURE",
+                       "detail":  "",
+                       "status":  "PASS"
+                   },
+                   {
+                       "check":  "RELIABILITY_fault_recovery_FAILED_BATCH_NOT_COMMITTED",
+                       "detail":  "",
+                       "status":  "PASS"
+                   },
+                   {
+                       "check":  "RELIABILITY_fault_recovery_FAILED_BATCH_REPLAYED",
+                       "detail":  "",
+                       "status":  "PASS"
+                   },
+                   {
+                       "check":  "RELIABILITY_fault_recovery_REPLAYED_BATCH_COMMITTED",
+                       "detail":  "",
+                       "status":  "PASS"
+                   },
+                   {
+                       "check":  "RELIABILITY_fault_recovery_ORIGINAL_SINK_SHA256_PRESERVED",
+                       "detail":  "",
+                       "status":  "PASS"
+                   },
+                   {
+                       "check":  "RELIABILITY_fault_recovery_NO_DUPLICATE_AFTER_REPLAY",
+                       "detail":  "",
+                       "status":  "PASS"
+                   },
+                   {
+                       "check":  "RELIABILITY_fault_recovery_NEW_EVENT_AFTER_RECOVERY",
+                       "detail":  "",
+                       "status":  "PASS"
+                   },
+                   {
+                       "check":  "RELIABILITY_fault_recovery_EXPECTED_FINAL_OUTPUT",
+                       "detail":  "",
+                       "status":  "PASS"
+                   },
+                   {
+                       "check":  "WATERMARK_EXPECTED_IDS",
+                       "detail":  "",
+                       "status":  "PASS"
+                   },
+                   {
+                       "check":  "WATERMARK_DROPPED_EVENTS",
+                       "detail":  "",
+                       "status":  "PASS"
+                   },
+                   {
+                       "check":  "WATERMARK_INPUT_OUTPUT_BALANCE",
+                       "detail":  "",
+                       "status":  "PASS"
+                   },
+                   {
+                       "check":  "CHECKPOINT_QUERY_ID_PRESERVED",
+                       "detail":  "",
+                       "status":  "PASS"
+                   },
+                   {
+                       "check":  "CHECKPOINT_NEW_RUN_ID",
+                       "detail":  "",
+                       "status":  "PASS"
+                   },
+                   {
+                       "check":  "CHECKPOINT_FINAL_IDS",
+                       "detail":  "",
+                       "status":  "PASS"
+                   },
+                   {
+                       "check":  "FAULT_BATCH_NOT_COMMITTED",
+                       "detail":  "",
+                       "status":  "PASS"
+                   },
+                   {
+                       "check":  "FAULT_BATCH_RECOVERED",
+                       "detail":  "",
+                       "status":  "PASS"
+                   },
+                   {
+                       "check":  "FAULT_SINK_SHA256_PRESERVED",
+                       "detail":  "",
+                       "status":  "PASS"
+                   },
+                   {
+                       "check":  "FAULT_FINAL_IDS",
+                       "detail":  "",
+                       "status":  "PASS"
+                   },
+                   {
+                       "check":  "INDEPENDENT_SCENARIO_RECONCILIATION",
+                       "detail":  "",
+                       "status":  "PASS"
+                   },
+                   {
+                       "check":  "ANALYSIS_RELIABILITY_LINEAGE",
+                       "detail":  "",
+                       "status":  "PASS"
+                   },
+                   {
+                       "check":  "PERFORMANCE_SUMMARY_CSV",
+                       "detail":  "",
+                       "status":  "PASS"
+                   },
+                   {
+                       "check":  "CHART_INVENTORY",
+                       "detail":  "",
+                       "status":  "PASS"
+                   },
+                   {
+                       "check":  "CHART_01_streaming_throughput.html",
+                       "detail":  "",
+                       "status":  "PASS"
+                   },
+                   {
+                       "check":  "CHART_02_streaming_latency.html",
+                       "detail":  "",
+                       "status":  "PASS"
+                   },
+                   {
+                       "check":  "CHART_03_streaming_backlog.html",
+                       "detail":  "",
+                       "status":  "PASS"
+                   },
+                   {
+                       "check":  "CHART_04_latency_distribution.html",
+                       "detail":  "",
+                       "status":  "PASS"
+                   },
+                   {
+                       "check":  "CHART_05_microbatch_runtime.html",
+                       "detail":  "",
+                       "status":  "PASS"
+                   },
+                   {
+                       "check":  "CHART_06_state_store_memory.html",
+                       "detail":  "",
+                       "status":  "PASS"
+                   },
+                   {
+                       "check":  "CHART_07_streaming_reconciliation.html",
+                       "detail":  "",
+                       "status":  "PASS"
+                   }
+               ],
+    "limitations":  [
+                        "File-based streaming, not Kafka",
+                        "Bounded 12000-event scenarios",
+                        "Local single-machine Spark",
+                        "Backlog sampled at publication boundaries",
+                        "Latency measured before atomic sink commit",
+                        "Replay rates executed once each",
+                        "Sink instrumentation collects bounded batches",
+                        "No sustained 1000 events/s processing proof",
+                        "No physical node failure test",
+                        "No malformed JSON reliability test",
+                        "File streaming substitution subject to academic approval"
+                    ],
+    "duration_seconds":  0.724,
+    "checked_at_utc":  "2026-12-16T02:19:38.7233766Z",
+    "status":  "PASS"
+}

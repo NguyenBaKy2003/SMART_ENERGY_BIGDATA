@@ -1,6 +1,6 @@
 project:
   name: SMART_ENERGY_BIGDATA
-  version: "1.0.0"
+  version: "1.1.0"
   timezone: Asia/Ho_Chi_Minh
   storage_timezone: UTC
   random_seed: 42
@@ -15,6 +15,7 @@ simulation:
     INDUSTRIAL: 0.15
 
 profiles:
+
   DEV:
     meters: 20
     days: 7
@@ -23,6 +24,16 @@ profiles:
   TEST:
     meters: 200
     days: 14
+    interval_minutes: 30
+
+  SMALL:
+    meters: 200
+    days: 60
+    interval_minutes: 30
+
+  MEDIUM:
+    meters: 1000
+    days: 60
     interval_minutes: 30
 
   LARGE:
@@ -47,3 +58,22 @@ business_rules:
 streaming:
   events_per_second: 1000
   trigger_seconds: 5
+
+benchmark:
+  profiles:
+    - SMALL
+    - MEDIUM
+    - LARGE
+
+  runs_per_configuration: 3
+
+  warmup_runs: 1
+
+  expected_scale_ratios:
+    SMALL: 0.10
+    MEDIUM: 0.50
+    LARGE: 1.00
+
+  strategies:
+    - BASELINE
+    - OPTIMIZED

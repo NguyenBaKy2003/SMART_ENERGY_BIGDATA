@@ -1,0 +1,27 @@
+﻿{
+    "module":  "M15.13",
+    "profile":  "LARGE",
+    "upstream_manifests":  11,
+    "expected_datasets":  20,
+    "passed_datasets":  20,
+    "failed_datasets":  0,
+    "gold_datasets":  13,
+    "core_datasets":  7,
+    "local_rows":  34778000,
+    "hdfs_rows":  34778000,
+    "combined_logical_rows":  69556000,
+    "mismatched_rows":  0,
+    "dataset_runtime_seconds":  178.486,
+    "timestamp_validation":  "PASS",
+    "hdfs_health":  "PASS",
+    "maximum_zone_peak":  {
+                              "zone_id":  "ZONE_10",
+                              "event_date":  "2026-11-19",
+                              "peak_time_utc":  "2026-11-19T04:30:00Z",
+                              "peak_time_local":  "2026-11-19T11:30:00+07:00",
+                              "peak_demand_kw":  8177.492860000002,
+                              "meter_coverage":  0.995
+                          },
+    "checked_at_utc":  "2026-12-15T19:53:41.7541471Z",
+    "status":  "PASS"
+}

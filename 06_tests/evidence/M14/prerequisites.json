@@ -1,0 +1,34 @@
+﻿{
+    "Docker":  "Docker version 28.4.0, build d8eb465",
+    "DockerCompose":  "Docker Compose version v2.39.4-desktop.1",
+    "DockerOS":  "linux",
+    "Python":  "Python 3.11.9",
+    "PySpark":  "3.5.3",
+    "JavaPath":  "C:\\Program Files\\Eclipse Adoptium\\jdk-11.0.32.101-hotspot\\bin\\java.exe",
+    "JavaVersion":  "openjdk version \"11.0.32.1\" 2026-08-18",
+    "HadoopHome":  "C:\\hadoop",
+    "Ports":  [
+                  {
+                      "Port":  9000,
+                      "Status":  "IN_USE"
+                  },
+                  {
+                      "Port":  9870,
+                      "Status":  "IN_USE"
+                  },
+                  {
+                      "Port":  9864,
+                      "Status":  "IN_USE"
+                  },
+                  {
+                      "Port":  9866,
+                      "Status":  "IN_USE"
+                  },
+                  {
+                      "Port":  9867,
+                      "Status":  "IN_USE"
+                  }
+              ],
+    "CheckedAt":  "2026-12-16 00:39:04",
+    "Status":  "REVIEW_REQUIRED"
+}

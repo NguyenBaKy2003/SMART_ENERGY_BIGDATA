@@ -1,0 +1,445 @@
+﻿{
+    "project":  "SMART_ENERGY_BIGDATA",
+    "version":  "1.1.0",
+    "module":  "M15.14",
+    "profile":  "LARGE",
+    "acceptance_scope":  "HDFS_BATCH_DATA_LAKE",
+    "infrastructure":  {
+                           "namenodes":  1,
+                           "spark_version":  "3.5.3",
+                           "storage":  "HDFS",
+                           "datanodes":  1,
+                           "fault_tolerance_tested":  false,
+                           "replication":  1,
+                           "spark_execution_mode":  "local[4]",
+                           "hadoop_version":  "3.3.4"
+                       },
+    "data_volume":  {
+                        "valid_intervals":  5614998,
+                        "quarantine_rows":  57600,
+                        "gold_rows":  390800,
+                        "raw_rows":  5760000,
+                        "clean_rows":  5702400,
+                        "serving_parquet_files":  21,
+                        "gold_datasets":  13
+                    },
+    "storage_inventory":  {
+                              "total_bytes":  1463957721,
+                              "total_mib":  1396.1389,
+                              "total_files":  376,
+                              "total_directories":  351,
+                              "total_gib":  1.3634,
+                              "serving_mib":  20.9038,
+                              "layers":  [
+                                             {
+                                                 "layer":  "benchmarks",
+                                                 "path":  "/smart_energy/benchmarks",
+                                                 "logical_bytes":  0,
+                                                 "physical_bytes":  0,
+                                                 "size_mib":  0
+                                             },
+                                             {
+                                                 "layer":  "bronze",
+                                                 "path":  "/smart_energy/bronze",
+                                                 "logical_bytes":  80285029,
+                                                 "physical_bytes":  80285029,
+                                                 "size_mib":  76.5658
+                                             },
+                                             {
+                                                 "layer":  "gold",
+                                                 "path":  "/smart_energy/gold",
+                                                 "logical_bytes":  21919173,
+                                                 "physical_bytes":  21919173,
+                                                 "size_mib":  20.9038
+                                             },
+                                             {
+                                                 "layer":  "ground_truth",
+                                                 "path":  "/smart_energy/ground_truth",
+                                                 "logical_bytes":  4737668,
+                                                 "physical_bytes":  4737668,
+                                                 "size_mib":  4.5182
+                                             },
+                                             {
+                                                 "layer":  "manifests",
+                                                 "path":  "/smart_energy/manifests",
+                                                 "logical_bytes":  44540,
+                                                 "physical_bytes":  44540,
+                                                 "size_mib":  0.0425
+                                             },
+                                             {
+                                                 "layer":  "quarantine",
+                                                 "path":  "/smart_energy/quarantine",
+                                                 "logical_bytes":  1290969,
+                                                 "physical_bytes":  1290969,
+                                                 "size_mib":  1.2312
+                                             },
+                                             {
+                                                 "layer":  "raw",
+                                                 "path":  "/smart_energy/raw",
+                                                 "logical_bytes":  123092107,
+                                                 "physical_bytes":  123092107,
+                                                 "size_mib":  117.3898
+                                             },
+                                             {
+                                                 "layer":  "reference",
+                                                 "path":  "/smart_energy/reference",
+                                                 "logical_bytes":  76626,
+                                                 "physical_bytes":  76626,
+                                                 "size_mib":  0.0731
+                                             },
+                                             {
+                                                 "layer":  "silver",
+                                                 "path":  "/smart_energy/silver",
+                                                 "logical_bytes":  1232505245,
+                                                 "physical_bytes":  1232505245,
+                                                 "size_mib":  1175.4086
+                                             },
+                                             {
+                                                 "layer":  "streaming",
+                                                 "path":  "/smart_energy/streaming",
+                                                 "logical_bytes":  0,
+                                                 "physical_bytes":  0,
+                                                 "size_mib":  0
+                                             },
+                                             {
+                                                 "layer":  "tests",
+                                                 "path":  "/smart_energy/tests",
+                                                 "logical_bytes":  6364,
+                                                 "physical_bytes":  6364,
+                                                 "size_mib":  0.0061
+                                             }
+                                         ]
+                          },
+    "business_kpis":  {
+                          "power_anomalies":  151974,
+                          "total_consumption_kwh":  64308206.82542345,
+                          "valid_slot_coverage":  0.9748260416666666,
+                          "missing_readings":  57600,
+                          "reading_coverage":  0.99,
+                          "observed_readings":  5702400,
+                          "maximum_zone_peak":  {
+                                                    "zone_id":  "ZONE_10",
+                                                    "event_date":  "2026-11-19",
+                                                    "peak_time_utc":  "2026-11-19T04:30:00Z",
+                                                    "peak_time_local":  "2026-11-19T11:30:00+07:00",
+                                                    "peak_demand_kw":  8177.492860000002,
+                                                    "meter_coverage":  0.995
+                                                },
+                          "total_estimated_cost_vnd":  142569989410.61166,
+                          "capacity_detector":  {
+                                                    "detector":  "CAPACITY_SPIKE",
+                                                    "truth_type":  "SPIKE",
+                                                    "tp":  28481,
+                                                    "fp":  0,
+                                                    "fn":  319,
+                                                    "tn":  5673600,
+                                                    "precision":  1.0,
+                                                    "recall":  0.9889236111111112,
+                                                    "f1_score":  0.9944309631465931
+                                                },
+                          "capacity_alerts":  28481,
+                          "expected_readings":  5760000,
+                          "statistical_alerts":  150537
+                      },
+    "acceptance":  {
+                       "mismatched_rows":  0,
+                       "duckdb_tests":  43,
+                       "final_failed":  0,
+                       "final_checks":  55,
+                       "dashboard_tests":  32,
+                       "hdfs_health":  "HEALTHY",
+                       "final_passed":  55,
+                       "timestamp_tests":  7,
+                       "reconciled_datasets":  20,
+                       "upstream_manifests":  11
+                   },
+    "limitations":  [
+                        "Single-node HDFS with replication 1",
+                        "Spark local mode, not distributed cluster",
+                        "Synthetic electricity data only",
+                        "Estimated costs are not real invoices",
+                        "Streaming currently uses LOCAL storage",
+                        "Controlled S/M/L benchmark pending",
+                        "Advanced streaming benchmark pending"
+                    ],
+    "checks":  [
+                   {
+                       "check":  "MANIFEST_storage_manifest.json",
+                       "status":  "PASS",
+                       "detail":  "PASS"
+                   },
+                   {
+                       "check":  "MANIFEST_bronze_hdfs_LARGE.json",
+                       "status":  "PASS",
+                       "detail":  "PASS"
+                   },
+                   {
+                       "check":  "MANIFEST_quality_hdfs_LARGE.json",
+                       "status":  "PASS",
+                       "detail":  "PASS"
+                   },
+                   {
+                       "check":  "MANIFEST_consumption_hdfs_LARGE.json",
+                       "status":  "PASS",
+                       "detail":  "PASS"
+                   },
+                   {
+                       "check":  "MANIFEST_aggregation_hdfs_LARGE.json",
+                       "status":  "PASS",
+                       "detail":  "PASS"
+                   },
+                   {
+                       "check":  "MANIFEST_cost_hdfs_LARGE.json",
+                       "status":  "PASS",
+                       "detail":  "PASS"
+                   },
+                   {
+                       "check":  "MANIFEST_anomaly_hdfs_LARGE.json",
+                       "status":  "PASS",
+                       "detail":  "PASS"
+                   },
+                   {
+                       "check":  "MANIFEST_serving_export_LARGE.json",
+                       "status":  "PASS",
+                       "detail":  "PASS"
+                   },
+                   {
+                       "check":  "MANIFEST_serving_integration_LARGE.json",
+                       "status":  "PASS",
+                       "detail":  "PASS"
+                   },
+                   {
+                       "check":  "MANIFEST_serving_metadata_LARGE.json",
+                       "status":  "PASS",
+                       "detail":  "PASS"
+                   },
+                   {
+                       "check":  "MANIFEST_dashboard_hdfs_manifest.json",
+                       "status":  "PASS",
+                       "detail":  "PASS"
+                   },
+                   {
+                       "check":  "MANIFEST_full_reconciliation_gold_LARGE.json",
+                       "status":  "PASS",
+                       "detail":  "PASS"
+                   },
+                   {
+                       "check":  "MANIFEST_full_reconciliation_core_LARGE.json",
+                       "status":  "PASS",
+                       "detail":  "PASS"
+                   },
+                   {
+                       "check":  "MANIFEST_timestamp_validation_LARGE.json",
+                       "status":  "PASS",
+                       "detail":  "PASS"
+                   },
+                   {
+                       "check":  "MANIFEST_hdfs_health_manifest.json",
+                       "status":  "PASS",
+                       "detail":  "PASS"
+                   },
+                   {
+                       "check":  "MANIFEST_full_reconciliation_summary.json",
+                       "status":  "PASS",
+                       "detail":  "PASS"
+                   },
+                   {
+                       "check":  "QUALITY_BRONZE_LINEAGE",
+                       "status":  "PASS",
+                       "detail":  "825e0081-9c66-485a-913a-6fa43efae4c4"
+                   },
+                   {
+                       "check":  "CONSUMPTION_QUALITY_LINEAGE",
+                       "status":  "PASS",
+                       "detail":  "7cf30a96-b284-4c34-a1e2-f3a1877311cf"
+                   },
+                   {
+                       "check":  "AGGREGATION_CONSUMPTION_LINEAGE",
+                       "status":  "PASS",
+                       "detail":  "a469dbf9-0c1c-4f51-b7bb-88bc96f9a7cc"
+                   },
+                   {
+                       "check":  "COST_CONSUMPTION_LINEAGE",
+                       "status":  "PASS",
+                       "detail":  "a469dbf9-0c1c-4f51-b7bb-88bc96f9a7cc"
+                   },
+                   {
+                       "check":  "ANOMALY_CONSUMPTION_LINEAGE",
+                       "status":  "PASS",
+                       "detail":  "a469dbf9-0c1c-4f51-b7bb-88bc96f9a7cc"
+                   },
+                   {
+                       "check":  "DUCKDB_SERVING_LINEAGE",
+                       "status":  "PASS",
+                       "detail":  "19f41b440dc34262916f175c06558941"
+                   },
+                   {
+                       "check":  "METADATA_SERVING_LINEAGE",
+                       "status":  "PASS",
+                       "detail":  "19f41b440dc34262916f175c06558941"
+                   },
+                   {
+                       "check":  "RAW_SOURCE_VOLUME",
+                       "status":  "PASS",
+                       "detail":  "5760000"
+                   },
+                   {
+                       "check":  "CLEAN_ROW_VOLUME",
+                       "status":  "PASS",
+                       "detail":  "5702400"
+                   },
+                   {
+                       "check":  "QUARANTINE_VOLUME",
+                       "status":  "PASS",
+                       "detail":  "57600"
+                   },
+                   {
+                       "check":  "QUALITY_ROW_BALANCE",
+                       "status":  "PASS",
+                       "detail":  "Input = Clean + Quarantine"
+                   },
+                   {
+                       "check":  "CONSUMPTION_ROW_VOLUME",
+                       "status":  "PASS",
+                       "detail":  "5702400"
+                   },
+                   {
+                       "check":  "COST_ROW_VOLUME",
+                       "status":  "PASS",
+                       "detail":  "5702400"
+                   },
+                   {
+                       "check":  "ANOMALY_ROW_VOLUME",
+                       "status":  "PASS",
+                       "detail":  "5702400"
+                   },
+                   {
+                       "check":  "VALID_INTERVAL_COUNT",
+                       "status":  "PASS",
+                       "detail":  "5614998"
+                   },
+                   {
+                       "check":  "GOLD_DATASET_COUNT",
+                       "status":  "PASS",
+                       "detail":  "13"
+                   },
+                   {
+                       "check":  "GOLD_ROW_VOLUME",
+                       "status":  "PASS",
+                       "detail":  "390800"
+                   },
+                   {
+                       "check":  "SERVING_ROW_VOLUME",
+                       "status":  "PASS",
+                       "detail":  "390800"
+                   },
+                   {
+                       "check":  "SERVING_DATASET_COUNT",
+                       "status":  "PASS",
+                       "detail":  "13"
+                   },
+                   {
+                       "check":  "SERVING_CHECKSUM",
+                       "status":  "PASS",
+                       "detail":  "SHA256"
+                   },
+                   {
+                       "check":  "SERVING_SCHEMA",
+                       "status":  "PASS",
+                       "detail":  "Schema readback"
+                   },
+                   {
+                       "check":  "DUCKDB_INTEGRATION",
+                       "status":  "PASS",
+                       "detail":  "43/43"
+                   },
+                   {
+                       "check":  "DASHBOARD_INTEGRATION",
+                       "status":  "PASS",
+                       "detail":  "32/32"
+                   },
+                   {
+                       "check":  "GOLD_RECONCILIATION",
+                       "status":  "PASS",
+                       "detail":  "13/13"
+                   },
+                   {
+                       "check":  "CORE_RECONCILIATION",
+                       "status":  "PASS",
+                       "detail":  "7/7"
+                   },
+                   {
+                       "check":  "FULL_RECONCILIATION",
+                       "status":  "PASS",
+                       "detail":  "20/20 - Zero mismatched rows"
+                   },
+                   {
+                       "check":  "TIMESTAMP_VALIDATION",
+                       "status":  "PASS",
+                       "detail":  "7/7"
+                   },
+                   {
+                       "check":  "ENERGY_AGGREGATION",
+                       "status":  "PASS",
+                       "detail":  "64308206.82542345"
+                   },
+                   {
+                       "check":  "ENERGY_COST_RECONCILIATION",
+                       "status":  "PASS",
+                       "detail":  "64308206.825423375"
+                   },
+                   {
+                       "check":  "COSTED_ENERGY_BALANCE",
+                       "status":  "PASS",
+                       "detail":  "Observed = Costed + Uncosted"
+                   },
+                   {
+                       "check":  "COSTED_INTERVALS",
+                       "status":  "PASS",
+                       "detail":  "5614998"
+                   },
+                   {
+                       "check":  "CAPACITY_ALERTS_RECONCILIATION",
+                       "status":  "PASS",
+                       "detail":  "28481"
+                   },
+                   {
+                       "check":  "READING_COVERAGE",
+                       "status":  "PASS",
+                       "detail":  "0.99"
+                   },
+                   {
+                       "check":  "HDFS_HEALTHY",
+                       "status":  "PASS",
+                       "detail":  "/smart_energy"
+                   },
+                   {
+                       "check":  "HDFS_ZERO_MISSING_BLOCKS",
+                       "status":  "PASS",
+                       "detail":  "0"
+                   },
+                   {
+                       "check":  "HDFS_ZERO_CORRUPT_BLOCKS",
+                       "status":  "PASS",
+                       "detail":  "0"
+                   },
+                   {
+                       "check":  "HDFS_ZERO_UNDER_REPLICATED",
+                       "status":  "PASS",
+                       "detail":  "0"
+                   },
+                   {
+                       "check":  "HDFS_STORAGE_INVENTORY",
+                       "status":  "PASS",
+                       "detail":  "1463957721 bytes"
+                   },
+                   {
+                       "check":  "CAPACITY_DETECTOR_INVENTORY",
+                       "status":  "PASS",
+                       "detail":  "CAPACITY_SPIKE"
+                   }
+               ],
+    "duration_seconds":  7.884,
+    "checked_at_utc":  "2026-12-15T20:00:24.2639941Z",
+    "status":  "PASS"
+}

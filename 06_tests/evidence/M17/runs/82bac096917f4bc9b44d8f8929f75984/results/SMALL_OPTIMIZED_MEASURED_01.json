@@ -1,0 +1,272 @@
+[
+  {
+    "zone_id": "ZONE_01",
+    "customer_type": "COMMERCIAL",
+    "reading_count": 20142,
+    "active_meters": 7,
+    "min_register_kwh": 0.0,
+    "max_register_kwh": 9898.359241,
+    "avg_register_kwh": 1389.4711004297967
+  },
+  {
+    "zone_id": "ZONE_01",
+    "customer_type": "INDUSTRIAL",
+    "reading_count": 5750,
+    "active_meters": 2,
+    "min_register_kwh": 0.0,
+    "max_register_kwh": 14518.961572,
+    "avg_register_kwh": 4342.771612146088
+  },
+  {
+    "zone_id": "ZONE_01",
+    "customer_type": "RESIDENTIAL",
+    "reading_count": 31651,
+    "active_meters": 11,
+    "min_register_kwh": 0.0,
+    "max_register_kwh": 9735.905669,
+    "avg_register_kwh": 585.3504859680576
+  },
+  {
+    "zone_id": "ZONE_02",
+    "customer_type": "COMMERCIAL",
+    "reading_count": 11469,
+    "active_meters": 4,
+    "min_register_kwh": 0.0,
+    "max_register_kwh": 8741.671022,
+    "avg_register_kwh": 1496.6824580062746
+  },
+  {
+    "zone_id": "ZONE_02",
+    "customer_type": "INDUSTRIAL",
+    "reading_count": 17293,
+    "active_meters": 6,
+    "min_register_kwh": 0.0,
+    "max_register_kwh": 44334.947335,
+    "avg_register_kwh": 9947.034635362923
+  },
+  {
+    "zone_id": "ZONE_02",
+    "customer_type": "RESIDENTIAL",
+    "reading_count": 28814,
+    "active_meters": 10,
+    "min_register_kwh": 0.0,
+    "max_register_kwh": 9483.000119,
+    "avg_register_kwh": 601.5781408911289
+  },
+  {
+    "zone_id": "ZONE_03",
+    "customer_type": "COMMERCIAL",
+    "reading_count": 14374,
+    "active_meters": 5,
+    "min_register_kwh": 0.0,
+    "max_register_kwh": 8770.407848,
+    "avg_register_kwh": 922.3192641512455
+  },
+  {
+    "zone_id": "ZONE_03",
+    "customer_type": "INDUSTRIAL",
+    "reading_count": 2879,
+    "active_meters": 1,
+    "min_register_kwh": 0.0,
+    "max_register_kwh": 39114.066393,
+    "avg_register_kwh": 11358.434052690865
+  },
+  {
+    "zone_id": "ZONE_03",
+    "customer_type": "RESIDENTIAL",
+    "reading_count": 40280,
+    "active_meters": 14,
+    "min_register_kwh": 0.0,
+    "max_register_kwh": 9845.065621,
+    "avg_register_kwh": 585.7110702432973
+  },
+  {
+    "zone_id": "ZONE_04",
+    "customer_type": "COMMERCIAL",
+    "reading_count": 11552,
+    "active_meters": 4,
+    "min_register_kwh": 0.0,
+    "max_register_kwh": 8226.803086,
+    "avg_register_kwh": 1365.7278513975932
+  },
+  {
+    "zone_id": "ZONE_04",
+    "customer_type": "INDUSTRIAL",
+    "reading_count": 2879,
+    "active_meters": 1,
+    "min_register_kwh": 0.0,
+    "max_register_kwh": 34323.318599,
+    "avg_register_kwh": 8734.762407875309
+  },
+  {
+    "zone_id": "ZONE_04",
+    "customer_type": "RESIDENTIAL",
+    "reading_count": 43172,
+    "active_meters": 15,
+    "min_register_kwh": 0.0,
+    "max_register_kwh": 9460.275924,
+    "avg_register_kwh": 532.5825013782545
+  },
+  {
+    "zone_id": "ZONE_05",
+    "customer_type": "COMMERCIAL",
+    "reading_count": 17272,
+    "active_meters": 6,
+    "min_register_kwh": 0.0,
+    "max_register_kwh": 10393.256158,
+    "avg_register_kwh": 1413.879388635596
+  },
+  {
+    "zone_id": "ZONE_05",
+    "customer_type": "INDUSTRIAL",
+    "reading_count": 17272,
+    "active_meters": 6,
+    "min_register_kwh": 0.0,
+    "max_register_kwh": 45356.875749,
+    "avg_register_kwh": 9740.740293960522
+  },
+  {
+    "zone_id": "ZONE_05",
+    "customer_type": "RESIDENTIAL",
+    "reading_count": 23063,
+    "active_meters": 8,
+    "min_register_kwh": 0.0,
+    "max_register_kwh": 9325.930471,
+    "avg_register_kwh": 601.3481144820281
+  },
+  {
+    "zone_id": "ZONE_06",
+    "customer_type": "COMMERCIAL",
+    "reading_count": 14415,
+    "active_meters": 5,
+    "min_register_kwh": 0.0,
+    "max_register_kwh": 9465.931287,
+    "avg_register_kwh": 1379.9952924201186
+  },
+  {
+    "zone_id": "ZONE_06",
+    "customer_type": "INDUSTRIAL",
+    "reading_count": 5757,
+    "active_meters": 2,
+    "min_register_kwh": 0.0,
+    "max_register_kwh": 49594.37606,
+    "avg_register_kwh": 10600.047926215562
+  },
+  {
+    "zone_id": "ZONE_06",
+    "customer_type": "RESIDENTIAL",
+    "reading_count": 37465,
+    "active_meters": 13,
+    "min_register_kwh": 0.0,
+    "max_register_kwh": 9610.974492,
+    "avg_register_kwh": 510.55864063445864
+  },
+  {
+    "zone_id": "ZONE_07",
+    "customer_type": "COMMERCIAL",
+    "reading_count": 14412,
+    "active_meters": 5,
+    "min_register_kwh": 0.0,
+    "max_register_kwh": 7473.132024,
+    "avg_register_kwh": 1532.5939402973895
+  },
+  {
+    "zone_id": "ZONE_07",
+    "customer_type": "INDUSTRIAL",
+    "reading_count": 5752,
+    "active_meters": 2,
+    "min_register_kwh": 0.0,
+    "max_register_kwh": 41040.972907,
+    "avg_register_kwh": 10668.296329958985
+  },
+  {
+    "zone_id": "ZONE_07",
+    "customer_type": "RESIDENTIAL",
+    "reading_count": 37490,
+    "active_meters": 13,
+    "min_register_kwh": 0.0,
+    "max_register_kwh": 11042.740272,
+    "avg_register_kwh": 760.9700156091752
+  },
+  {
+    "zone_id": "ZONE_08",
+    "customer_type": "COMMERCIAL",
+    "reading_count": 20172,
+    "active_meters": 7,
+    "min_register_kwh": 0.0,
+    "max_register_kwh": 9402.71976,
+    "avg_register_kwh": 1377.8727540369823
+  },
+  {
+    "zone_id": "ZONE_08",
+    "customer_type": "INDUSTRIAL",
+    "reading_count": 8641,
+    "active_meters": 3,
+    "min_register_kwh": 0.0,
+    "max_register_kwh": 47985.266565,
+    "avg_register_kwh": 9404.266882520995
+  },
+  {
+    "zone_id": "ZONE_08",
+    "customer_type": "RESIDENTIAL",
+    "reading_count": 28804,
+    "active_meters": 10,
+    "min_register_kwh": 0.0,
+    "max_register_kwh": 7815.019928,
+    "avg_register_kwh": 471.2353208949104
+  },
+  {
+    "zone_id": "ZONE_09",
+    "customer_type": "COMMERCIAL",
+    "reading_count": 14389,
+    "active_meters": 5,
+    "min_register_kwh": 0.0,
+    "max_register_kwh": 8756.42125,
+    "avg_register_kwh": 1619.1029597685044
+  },
+  {
+    "zone_id": "ZONE_09",
+    "customer_type": "INDUSTRIAL",
+    "reading_count": 8657,
+    "active_meters": 3,
+    "min_register_kwh": 0.0,
+    "max_register_kwh": 57355.275919,
+    "avg_register_kwh": 15246.668810481004
+  },
+  {
+    "zone_id": "ZONE_09",
+    "customer_type": "RESIDENTIAL",
+    "reading_count": 34580,
+    "active_meters": 12,
+    "min_register_kwh": 0.0,
+    "max_register_kwh": 10440.829072,
+    "avg_register_kwh": 708.0116833655002
+  },
+  {
+    "zone_id": "ZONE_10",
+    "customer_type": "COMMERCIAL",
+    "reading_count": 5771,
+    "active_meters": 2,
+    "min_register_kwh": 0.0,
+    "max_register_kwh": 11340.942956,
+    "avg_register_kwh": 1909.7120449286062
+  },
+  {
+    "zone_id": "ZONE_10",
+    "customer_type": "INDUSTRIAL",
+    "reading_count": 11531,
+    "active_meters": 4,
+    "min_register_kwh": 0.0,
+    "max_register_kwh": 36135.411691,
+    "avg_register_kwh": 9420.528527548098
+  },
+  {
+    "zone_id": "ZONE_10",
+    "customer_type": "RESIDENTIAL",
+    "reading_count": 40302,
+    "active_meters": 14,
+    "min_register_kwh": 0.0,
+    "max_register_kwh": 9080.665125,
+    "avg_register_kwh": 584.6343087912012
+  }
+]

@@ -1,0 +1,124 @@
+{
+  "module": "M15.04",
+  "profile": "LARGE",
+  "expected_checks": 16,
+  "executed_checks": 16,
+  "passed": 16,
+  "failed": 0,
+  "status": "PASS",
+  "error": null,
+  "duration_seconds": 24.78,
+  "metrics": {
+    "raw_rows": 5760000,
+    "unique_events": 5702400,
+    "meters": 2000,
+    "min_event_time": "2026-10-01 00:00:00",
+    "max_event_time": "2026-11-29 23:30:00",
+    "duplicate_rows": 57600,
+    "meter_master_rows": 2000,
+    "tariff_rows": 9,
+    "ground_truth_rows": 288000,
+    "ground_truth_distribution": {
+      "LATE": 115200,
+      "RESET": 28800,
+      "DUPLICATE": 57600,
+      "MISSING": 57600,
+      "SPIKE": 28800
+    },
+    "invalid_rows": 0,
+    "unknown_meters": 0,
+    "spark_input_partitions": 4,
+    "storage": {
+      "size_bytes": 123092107,
+      "size_mib": 117.3898,
+      "file_count": 1,
+      "directory_count": 0,
+      "space_consumed_bytes": 123092107
+    },
+    "raw_path": "hdfs://localhost:9000/smart_energy/raw/LARGE/reading.parquet",
+    "filesystem": "hdfs"
+  },
+  "checks": [
+    {
+      "check": "HDFS_SCHEME",
+      "detail": "hdfs://localhost:9000/smart_energy/raw/LARGE/reading.parquet",
+      "status": "PASS"
+    },
+    {
+      "check": "RAW_SCHEMA",
+      "detail": "event_id,meter_id,event_time,ingest_time,kwh_total",
+      "status": "PASS"
+    },
+    {
+      "check": "RAW_ROWS",
+      "detail": "5760000",
+      "status": "PASS"
+    },
+    {
+      "check": "UNIQUE_EVENTS",
+      "detail": "5702400",
+      "status": "PASS"
+    },
+    {
+      "check": "DUPLICATE_ROWS",
+      "detail": "57600",
+      "status": "PASS"
+    },
+    {
+      "check": "METERS",
+      "detail": "2000",
+      "status": "PASS"
+    },
+    {
+      "check": "METER_MASTER_COUNT",
+      "detail": "2000",
+      "status": "PASS"
+    },
+    {
+      "check": "METER_MASTER_UNIQUE",
+      "detail": "2000",
+      "status": "PASS"
+    },
+    {
+      "check": "TARIFF_COUNT",
+      "detail": "9",
+      "status": "PASS"
+    },
+    {
+      "check": "TARIFF_UNIQUE_KEY",
+      "detail": "customer_type + time_band",
+      "status": "PASS"
+    },
+    {
+      "check": "GROUND_TRUTH_COUNT",
+      "detail": "288000",
+      "status": "PASS"
+    },
+    {
+      "check": "GROUND_TRUTH_DISTRIBUTION",
+      "detail": "{'LATE': 115200, 'RESET': 28800, 'DUPLICATE': 57600, 'MISSING': 57600, 'SPIKE': 28800}",
+      "status": "PASS"
+    },
+    {
+      "check": "METER_FOREIGN_KEY",
+      "detail": "0",
+      "status": "PASS"
+    },
+    {
+      "check": "RAW_VALUE_VALIDATION",
+      "detail": "0",
+      "status": "PASS"
+    },
+    {
+      "check": "HDFS_PHYSICAL_STORAGE",
+      "detail": "{'size_bytes': 123092107, 'size_mib': 117.3898, 'file_count': 1, 'directory_count': 0, 'space_consumed_bytes': 123092107}",
+      "status": "PASS"
+    },
+    {
+      "check": "RAW_REPLICATION",
+      "detail": "[{'path': 'hdfs://localhost:9000/smart_energy/raw/LARGE/reading.parquet', 'name': 'reading.parquet', 'is_directory': False, 'size_bytes': 123092107, 'replication': 1}]",
+      "status": "PASS"
+    }
+  ],
+  "checked_at_utc": "2026-12-15T18:23:46.257641+00:00"
+}

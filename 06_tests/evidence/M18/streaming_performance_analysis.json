@@ -1,0 +1,97 @@
+{
+  "module": "M18.08",
+  "benchmark_run_id": "4dde301d096a4a529ba4adbd5223ade2",
+  "reliability_run_id": "cac471fc9640400aa1acafcac12b28ce",
+  "scenarios": 2,
+  "independently_reconciled_scenarios": 2,
+  "generated_charts": 7,
+  "charts": [
+    {
+      "file": "01_streaming_throughput.html",
+      "size_bytes": 4566979
+    },
+    {
+      "file": "02_streaming_latency.html",
+      "size_bytes": 4566979
+    },
+    {
+      "file": "03_streaming_backlog.html",
+      "size_bytes": 4568795
+    },
+    {
+      "file": "04_latency_distribution.html",
+      "size_bytes": 4709299
+    },
+    {
+      "file": "05_microbatch_runtime.html",
+      "size_bytes": 4567489
+    },
+    {
+      "file": "06_state_store_memory.html",
+      "size_bytes": 4567444
+    },
+    {
+      "file": "07_streaming_reconciliation.html",
+      "size_bytes": 4567097
+    }
+  ],
+  "performance": [
+    {
+      "target_rate": 100,
+      "published_events": 12000,
+      "consumed_input_rows": 12000,
+      "processed_unique_events": 11894,
+      "expected_duplicate_rows": 106,
+      "source_late_events": 183,
+      "watermark_dropped_rows": 0,
+      "actual_replay_rate": 99.9997210841,
+      "effective_throughput": 94.329773473,
+      "mean_latency_ms": 4964.8958298302,
+      "p50_latency_ms": 4896.0,
+      "p95_latency_ms": 7391.0,
+      "p99_latency_ms": 8365.0,
+      "max_latency_ms": 8572,
+      "max_observed_backlog": 1000,
+      "final_observed_backlog": 0,
+      "replay_seconds": 120.0003347,
+      "drain_seconds": 6.0892243,
+      "total_seconds": 126.0895639,
+      "status": "PASS"
+    },
+    {
+      "target_rate": 1000,
+      "published_events": 12000,
+      "consumed_input_rows": 12000,
+      "processed_unique_events": 11894,
+      "expected_duplicate_rows": 106,
+      "source_late_events": 183,
+      "watermark_dropped_rows": 0,
+      "actual_replay_rate": 999.9510773934,
+      "effective_throughput": 651.27658232,
+      "mean_latency_ms": 4909.7622330587,
+      "p50_latency_ms": 4966.0,
+      "p95_latency_ms": 6532.0,
+      "p99_latency_ms": 6532.0,
+      "max_latency_ms": 6532,
+      "max_observed_backlog": 7000,
+      "final_observed_backlog": 0,
+      "replay_seconds": 12.0005871,
+      "drain_seconds": 6.2620044,
+      "total_seconds": 18.2625943,
+      "status": "PASS"
+    }
+  ],
+  "reliability_tests": 3,
+  "reliability_checks": 30,
+  "limitations": [
+    "File-based streaming, not Kafka",
+    "Bounded 12000-event scenarios",
+    "Local single-machine Spark",
+    "Backlog sampled at publication boundaries",
+    "Latency measured before atomic sink commit",
+    "Replay rates executed once each",
+    "Sink instrumentation collects bounded batches"
+  ],
+  "checked_at_utc": "2026-12-16T02:18:14.565944+00:00",
+  "status": "PASS"
+}

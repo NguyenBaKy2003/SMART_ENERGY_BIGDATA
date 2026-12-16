@@ -1,0 +1,4 @@
+﻿profile,input_rows,raw_size_mib,meter_size_mib,input_partitions,baseline_runs,optimized_runs,baseline_median_seconds,optimized_median_seconds,baseline_median_total_seconds,optimized_median_total_seconds,baseline_mean_seconds,optimized_mean_seconds,baseline_stdev_seconds,optimized_stdev_seconds,baseline_throughput,optimized_throughput,speedup,runtime_reduction_pct,result_equal,status
+SMALL,576000,11.8112,0.0073,3,3,3,1.556162,0.958852,1.891797,1.222829,1.476984,1.015478,0.26472,0.166063,370141.41,600718.36,1.6229,38.3835,True,PASS
+MEDIUM,2880000,58.1775,0.0365,4,3,3,2.057245,1.371121,2.291387,1.690128,2.085246,1.539384,0.061274,0.513282,1399930.49,2100471.07,1.5004,33.3516,True,PASS
+LARGE,5760000,116.6723,0.0728,4,3,3,3.087755,2.517916,3.330607,2.929539,3.168079,2.470233,0.169806,0.716235,1865432.98,2287606.1,1.2263,18.4548,True,PASS

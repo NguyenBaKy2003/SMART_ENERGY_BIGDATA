@@ -1,0 +1,59 @@
+{
+  "module": "M15.13",
+  "test": "Timestamp Validation",
+  "profile": "LARGE",
+  "storage_timezone": "UTC",
+  "business_timezone": "Asia/Ho_Chi_Minh",
+  "expected_checks": 7,
+  "executed_checks": 7,
+  "passed": 7,
+  "failed": 0,
+  "maximum_zone_peak": {
+    "zone_id": "ZONE_10",
+    "event_date": "2026-11-19",
+    "peak_time_utc": "2026-11-19T04:30:00Z",
+    "peak_time_local": "2026-11-19T11:30:00+07:00",
+    "peak_demand_kw": 8177.492860000002,
+    "meter_coverage": 0.995
+  },
+  "checks": [
+    {
+      "check": "SPARK_SESSION_TIMEZONE",
+      "status": "PASS",
+      "detail": "UTC"
+    },
+    {
+      "check": "RAW_MIN_UTC",
+      "status": "PASS",
+      "detail": "2026-09-30T17:00:00Z"
+    },
+    {
+      "check": "RAW_MAX_UTC",
+      "status": "PASS",
+      "detail": "2026-11-29T16:30:00Z"
+    },
+    {
+      "check": "BRONZE_LOCAL_DATE",
+      "status": "PASS",
+      "detail": "Errors=0"
+    },
+    {
+      "check": "PEAK_TIMESTAMP_CONVERSION",
+      "status": "PASS",
+      "detail": "Errors=0"
+    },
+    {
+      "check": "PEAK_LOCAL_DATE",
+      "status": "PASS",
+      "detail": "Errors=0"
+    },
+    {
+      "check": "MAXIMUM_PEAK_VALUE",
+      "status": "PASS",
+      "detail": "8177.492860000002"
+    }
+  ],
+  "error": null,
+  "checked_at_utc": "2026-12-15T19:51:11.143718+00:00",
+  "status": "PASS"
+}

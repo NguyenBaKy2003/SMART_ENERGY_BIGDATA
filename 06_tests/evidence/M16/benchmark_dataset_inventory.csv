@@ -1,0 +1,4 @@
+﻿"profile","generator_version","random_seed","meters","raw_rows","unique_rows","duplicate_rows","missing_rows","ground_truth_rows","raw_size_bytes","raw_size_mib","parquet_files","parquet_row_groups","spark_input_partitions","generation_seconds","status"
+"SMALL","2.0.0","42","200","576000","570240","5760","5760","28800","12384980","11.8112","1","6","3","0.88","PASS"
+"MEDIUM","2.0.0","42","1000","2880000","2851200","28800","28800","144000","61003515","58.1775","1","29","4","3.892","PASS"
+"LARGE","2.0.0","42","2000","5760000","5702400","57600","57600","288000","122339771","116.6723","1","58","4","9.95","PASS"
